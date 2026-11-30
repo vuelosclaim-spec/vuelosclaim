@@ -10,6 +10,7 @@ R261 = {"es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32004R0
         "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261"}
 DOT_REFUND = "https://www.transportation.gov/briefing-room/what-airline-passengers-need-know-about-dots-automatic-refund-rule"
 CURIA_2021 = "https://curia.europa.eu/juris/liste.jsf?num=C-146/20"
+CURIA_ASH = "https://curia.europa.eu/juris/liste.jsf?num=C-12/11"
 
 # Equipaje de mano, comprobado el 16-11-2026 en la web oficial de cada aerolínea.
 # (nombre, gratis bajo el asiento (cm), maleta de cabina (cm, kg), cuándo incluye la maleta ES, EN, fuente)
@@ -348,6 +349,64 @@ NAVIDAD2 = [
     ("Will I get my money back if my airline stops flying?", "You're entitled to a refund within 7 days or an alternative flight under Regulation 261/2004. If the airline doesn't pay, claim in writing, ask your bank about a chargeback if you paid by card and, if insolvency proceedings are opened, submit your claim to the insolvency administrator."),
     ("Am I also owed compensation?", "If you're told less than 14 days ahead and there are no extraordinary circumstances, you may be owed €250, €400 or €600 per passenger depending on distance. Getting paid depends on the airline's situation."),
     ("What if I booked through an agency?", "Claim from the agency too. If it was a package (flight plus hotel, for example), the tour organiser is responsible for the trip being provided."),
+   ],
+  },
+ },
+ {"paths": {"es": "/vuelo-cancelado-mal-tiempo-nieve-niebla/", "en": "/en/flight-cancelled-bad-weather-snow-fog/"},
+  "es": {
+   "title": "Vuelo cancelado por mal tiempo (nieve, niebla, tormenta): tus derechos",
+   "desc": "Vuelo cancelado o retrasado por nieve, niebla o tormenta: qué te debe la aerolínea aunque no haya compensación (hotel, comida, reembolso) y cuándo sí la hay.",
+   "h1": "Vuelo cancelado o retrasado por mal tiempo: qué te corresponde",
+   "lead": "En invierno, la niebla, la nieve y el hielo obligan a cancelar o retrasar vuelos en aeropuertos de toda Europa. El mal tiempo suele librar a la aerolínea de pagar la compensación, pero no de cuidarte ni de llevarte a tu destino o devolverte el dinero.",
+   "body": f"""<h2>Lo que te deben siempre, haga el tiempo que haga</h2>
+<ul><li><strong>Reembolso u otro vuelo</strong>: si te cancelan el vuelo, puedes elegir entre la devolución del billete en 7 días o un vuelo alternativo lo antes posible o en la fecha que prefieras (art. 8 del <a href="{R261["es"]}" rel="noopener">Reglamento (CE) 261/2004</a>).</li>
+<li><strong>Asistencia mientras esperas</strong>: comida y bebida suficientes según la espera, hotel si tienes que pasar la noche, el traslado entre el aeropuerto y el hotel y dos llamadas o correos (art. 9). Si el retraso es de 2, 3 o 4 horas o más (según la distancia del vuelo), también te corresponde la asistencia aunque no te cancelen (art. 6).</li>
+<li>La asistencia no tiene un límite de días ni de importe: el Tribunal de Justicia de la UE lo confirmó con el cierre del espacio aéreo por la nube de ceniza volcánica de 2010 (<a href="{CURIA_ASH}" rel="noopener">asunto C-12/11</a>).</li></ul>
+<h2>¿Y la compensación de 250 a 600 €?</h2>
+<p>Normalmente no: unas condiciones meteorológicas incompatibles con la realización del vuelo son una <a href="/circunstancias-extraordinarias-vuelo/">circunstancia extraordinaria</a> (considerando 14 y art. 5.3 del reglamento). Pero no basta con que haga mal tiempo: la aerolínea tiene que demostrar que fue el tiempo lo que impidió <strong>tu</strong> vuelo y que tomó todas las medidas razonables para evitarlo. Puede que te corresponda la compensación si:</p>
+<ul><li>otros vuelos salieron con normalidad del mismo aeropuerto a esa hora y el tuyo no;</li>
+<li>el tiempo ya había mejorado y el retraso se debe a falta de tripulación o de aviones de la propia aerolínea;</li>
+<li>la aerolínea no te da ningún motivo concreto o el que da no coincide con lo que pasó.</li></ul>
+<h2>Si no te ayudan en el aeropuerto</h2>
+<p>Si la aerolínea no te da comida u hotel, puedes pagarlo tú dentro de lo razonable y reclamarle después el importe. Guarda todos los tickets y facturas.</p>
+<h2>Qué hacer</h2>
+<ol><li>Guarda la tarjeta de embarque, el aviso de cancelación o retraso y los tickets de lo que pagues.</li>
+<li>Pide por escrito el motivo exacto de la cancelación o del retraso.</li>
+<li>Elige reembolso u otro vuelo; si te ofrecen un bono, no tienes obligación de aceptarlo.</li>
+<li><a href="/">Calcula gratis si te corresponde compensación</a> y genera la carta para reclamar tú mismo; también puedes ver <a href="/vuelo-cancelado-que-hacer/">qué hacer si te cancelan el vuelo</a>.</li></ol>""",
+   "faq": [
+    ("¿Me compensan si me cancelan el vuelo por nieve o niebla?", "Normalmente no, porque el mal tiempo que impide volar con seguridad es una circunstancia extraordinaria. Pero tienes derecho igualmente al reembolso o a otro vuelo y a la asistencia (comida, hotel) mientras esperas."),
+    ("¿Tiene que pagarme el hotel la aerolínea si el vuelo se cancela por una tormenta?", "Sí. Si el vuelo entra en el reglamento 261/2004 y tienes que pasar la noche, la aerolínea te debe el hotel y el traslado, aunque la causa sea el tiempo."),
+    ("¿Y si otros vuelos salieron y el mío no?", "Pide por escrito el motivo. Si el tiempo permitía volar y la cancelación se debe a la organización de la aerolínea, puede corresponderte la compensación de 250 a 600 €."),
+    ("¿A qué vuelos se aplican estos derechos?", "A los que salen de un aeropuerto de la UE con cualquier aerolínea y a los que llegan a la UE con una aerolínea europea (art. 3 del reglamento)."),
+   ],
+  },
+  "en": {
+   "title": "Flight cancelled due to bad weather (snow, fog, storms): your rights",
+   "desc": "Flight cancelled or delayed by snow, fog or storms: what the airline owes you even without compensation (hotel, meals, refund) and when compensation is due.",
+   "h1": "Flight cancelled or delayed by bad weather: what you're owed",
+   "lead": "In winter, fog, snow and ice force cancellations and delays at airports across Europe. Bad weather usually lets the airline off paying compensation, but not off looking after you and getting you to your destination or refunding you.",
+   "body": f"""<h2>What you're always owed, whatever the weather</h2>
+<ul><li><strong>Refund or another flight</strong>: if your flight is cancelled, you can choose a refund within 7 days or an alternative flight as soon as possible or on a date that suits you (Art. 8 of <a href="{R261["en"]}" rel="noopener">Regulation (EC) 261/2004</a>).</li>
+<li><strong>Care while you wait</strong>: meals and refreshments in proportion to the wait, a hotel if you have to stay overnight, transport between the airport and the hotel, and two phone calls or emails (Art. 9). If the delay is 2, 3 or 4 hours or more (depending on the flight distance), you're owed care even if the flight isn't cancelled (Art. 6).</li>
+<li>Care has no limit in days or amount: the EU Court of Justice confirmed this after the 2010 volcanic ash airspace closures (<a href="{CURIA_ASH}" rel="noopener">case C-12/11</a>).</li></ul>
+<h2>What about €250–600 compensation?</h2>
+<p>Normally not: weather conditions incompatible with operating the flight are <a href="/en/extraordinary-circumstances-flight-delay/">extraordinary circumstances</a> (recital 14 and Art. 5(3) of the Regulation). But bad weather alone isn't enough: the airline must show the weather is what stopped <strong>your</strong> flight and that it took all reasonable measures to avoid it. You may be owed compensation if:</p>
+<ul><li>other flights left the same airport normally at that time and yours didn't;</li>
+<li>the weather had already improved and the delay is down to the airline's own lack of crew or aircraft;</li>
+<li>the airline gives no specific reason, or the reason doesn't match what happened.</li></ul>
+<h2>If nobody helps you at the airport</h2>
+<p>If the airline doesn't provide meals or a hotel, you can pay for reasonable costs yourself and claim them back afterwards. Keep every receipt.</p>
+<h2>What to do</h2>
+<ol><li>Keep your boarding pass, the cancellation or delay notice and receipts for anything you pay for.</li>
+<li>Ask the airline in writing for the exact reason for the cancellation or delay.</li>
+<li>Choose a refund or another flight; you don't have to accept a voucher.</li>
+<li><a href="/en/">Check for free whether you're owed compensation</a> and generate a letter to claim yourself, or read <a href="/en/flight-cancelled-what-to-do/">what to do if your flight is cancelled</a>.</li></ol>""",
+   "faq": [
+    ("Am I compensated if my flight is cancelled because of snow or fog?", "Normally not, because weather that makes flying unsafe is an extraordinary circumstance. But you're still entitled to a refund or another flight and to care (meals, hotel) while you wait."),
+    ("Does the airline have to pay for my hotel if a storm cancels my flight?", "Yes. If your flight is covered by Regulation 261/2004 and you have to stay overnight, the airline owes you a hotel and transport to it, even when the cause is the weather."),
+    ("What if other flights left and mine didn't?", "Ask for the reason in writing. If the weather allowed flying and the cancellation is down to the airline's own operations, you may be owed €250–600 compensation."),
+    ("Which flights do these rights cover?", "Flights departing an EU airport on any airline, and flights arriving in the EU on a European airline (Art. 3 of the Regulation)."),
    ],
   },
  },
