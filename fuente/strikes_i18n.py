@@ -48,9 +48,9 @@ ROWS = {
         "de": ("26.–29. Nov., ganztägig", "Bodenabfertigung von SATA an den Flughäfen der Azoren (SITAVA und SINTAC)", "Angekündigt; SATA erlaubt kostenlose Umbuchung"),
         "pt": ("26–29 nov, todo o dia", "Handling da SATA nos aeroportos dos Açores (SITAVA e SINTAC)", "Convocada; a SATA permite alterar o voo sem custos")},
     ("2026-12-04", "General strike in Italy (CUB, SGB, SI-COBAS and other grassroots unions), air transport included"): {
-        "it": ("4 dic, intera giornata", "Sciopero generale in Italia (CUB, SGB, SI-COBAS e altri sindacati di base), compreso il trasporto aereo", "Proclamato; modalità per il settore aereo non ancora comunicate; voli garantiti dalle 7 alle 10 e dalle 18 alle 21"),
-        "de": ("4. Dez., ganztägig", "Generalstreik in Italien (CUB, SGB, SI-COBAS und andere Basisgewerkschaften), einschließlich Luftverkehr", "Angekündigt; Zeiten für den Luftverkehr noch nicht bekannt; Flüge 07:00–10:00 und 18:00–21:00 garantiert"),
-        "pt": ("4 dez, todo o dia", "Greve geral em Itália (CUB, SGB, SI-COBAS e outros sindicatos de base), inclui o transporte aéreo", "Convocada; horário do setor aéreo ainda não comunicado; voos garantidos das 7:00 às 10:00 e das 18:00 às 21:00")},
+        "it": ("4 dic, 00:00–23:59", "Sciopero generale in Italia (CUB, SGB, SI-COBAS e altri sindacati di base), compreso il trasporto aereo", "Proclamato; l'ENAC conferma 24 ore nel trasporto aereo; garantiti i voli in partenza dalle 7 alle 10 e dalle 18 alle 21 e gli intercontinentali in arrivo"),
+        "de": ("4. Dez., 00:00–23:59", "Generalstreik in Italien (CUB, SGB, SI-COBAS und andere Basisgewerkschaften), einschließlich Luftverkehr", "Angekündigt; ENAC bestätigt 24 Std. im Luftverkehr; Abflüge 07:00–10:00 und 18:00–21:00 sowie ankommende Langstreckenflüge garantiert"),
+        "pt": ("4 dez, 00:00–23:59", "Greve geral em Itália (CUB, SGB, SI-COBAS e outros sindicatos de base), inclui o transporte aéreo", "Convocada; a ENAC confirma 24 h no transporte aéreo; garantidos os voos com partida das 7:00 às 10:00 e das 18:00 às 21:00 e os intercontinentais de chegada")},
     ("2026-12-14", "Aviation Services ground handling (FAST-CONFSAL)"): {
         "it": ("14 dic, 24 h", "Handling di Aviation Services (FAST-CONFSAL)", "Proclamato"),
         "de": ("14. Dez., 24 Std.", "Bodenabfertigung von Aviation Services (FAST-CONFSAL)", "Angekündigt"),
