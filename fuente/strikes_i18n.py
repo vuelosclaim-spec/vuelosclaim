@@ -47,6 +47,10 @@ ROWS = {
         "it": ("26–29 nov, intera giornata", "Handling di SATA negli aeroporti delle Azzorre (SITAVA e SINTAC)", "Proclamato; SATA consente di cambiare il volo senza costi"),
         "de": ("26.–29. Nov., ganztägig", "Bodenabfertigung von SATA an den Flughäfen der Azoren (SITAVA und SINTAC)", "Angekündigt; SATA erlaubt kostenlose Umbuchung"),
         "pt": ("26–29 nov, todo o dia", "Handling da SATA nos aeroportos dos Açores (SITAVA e SINTAC)", "Convocada; a SATA permite alterar o voo sem custos")},
+    ("2026-12-03", "Security screening staff (I-SEC, lot 4), strike called by the works committee with CSIF"): {
+        "it": ("3 dic – 7 gen 2027", "Addetti ai controlli di sicurezza (I-SEC, lotto 4), sciopero proclamato dal comitato aziendale con CSIF", "Proclamato; servizi minimi non ancora pubblicati da una fonte ufficiale"),
+        "de": ("3. Dez. – 7. Jan. 2027", "Personal der Sicherheitskontrollen (I-SEC, Los 4), Streik des Betriebsrats mit CSIF", "Angekündigt; Mindestdienste noch nicht offiziell veröffentlicht"),
+        "pt": ("3 dez – 7 jan 2027", "Vigilantes dos controlos de segurança (I-SEC, lote 4), greve convocada pela comissão de trabalhadores com o CSIF", "Convocada; serviços mínimos ainda não publicados por fonte oficial")},
     ("2026-12-04", "General strike in Italy (CUB, SGB, SI-COBAS and other grassroots unions), air transport included"): {
         "it": ("4 dic, intera giornata", "Sciopero generale in Italia (CUB, SGB, SI-COBAS e altri sindacati di base), compreso il trasporto aereo", "Proclamato; modalità per il settore aereo non ancora comunicate; voli garantiti dalle 7 alle 10 e dalle 18 alle 21"),
         "de": ("4. Dez., ganztägig", "Generalstreik in Italien (CUB, SGB, SI-COBAS und andere Basisgewerkschaften), einschließlich Luftverkehr", "Angekündigt; Zeiten für den Luftverkehr noch nicht bekannt; Flüge 07:00–10:00 und 18:00–21:00 garantiert"),
