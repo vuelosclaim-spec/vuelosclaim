@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "24 de noviembre de 2026", "en": "24 November 2026", "iso": "2026-11-24"}
+UPDATED = {"es": "4 de diciembre de 2026", "en": "4 December 2026", "iso": "2026-12-04"}
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
 # Official sources only: Spain's Transport Ministry, Italy's Transport Ministry strike calendar (Osservatorio sui conflitti
 # sindacali), the union that called the strike (CCOO for 11-N, Unite for Leeds Bradford).
@@ -14,6 +14,8 @@ SRC_GEN = "https://huelga.ccoo.es/"
 # December: Portugal's labour ministry (DGERT) minimum-services order for the easyJet cabin crew strike.
 SRC_DGERT = "https://www.dgert.gov.pt/despacho-sm-n-o-51-25-09-easyjet_snpvac-greve-de-3-a-6-de-outubro-e-de-19-a-23-dezembro"
 SRC_SATA = "https://www.azoresairlines.pt/en/handling_strike_contingency-plan"
+# El Prat security filters (I-SEC): notice of the strike by the union that called it (CSIF, 26 Nov 2026).
+SRC_CSIF_BCN = "https://www.csif.es/es/articulo/cataluna/general/100896"
 SRC_LBA = "https://www.unitetheunion.org/news-events/news/2026/october/leeds-bradford-airport-strikes-suspended-for-talks"
 
 # date_sort, ES when, EN when, ES what, EN what, where, kind(airline|atc|airport|general), status ES, status EN, source[, (guide ES, guide EN)]
@@ -42,6 +44,9 @@ STRIKES = [
      "Called; the union guarantees one third of normal service; no list of cancelled flights", "https://osypa.gr/enimerosi/anakoinoseis/item/1152-%CE%B7-%CE%BF%CF%83%CF%85%CF%80%CE%B1-%CF%83%CF%84%CE%B7%CE%BD-24%CF%89%CF%81%CE%B7-%CE%B1%CF%80%CE%B5%CF%81%CE%B3%CE%B9%CE%B1-%CF%84%CE%B7%CF%83-%CE%B1%CE%B4%CE%B5%CE%B4%CF%85-%CF%84%CE%B5%CF%84%CE%B1%CF%81%CF%84%CE%B7-25-%CE%BD%CE%BF%CE%B5%CE%BC%CE%B2%CF%81%CE%B9%CE%BF%CF%85-2026"),
     ("2026-11-26", "26–29 nov, toda la jornada", "26–29 Nov, all day", "Handling de SATA en los aeropuertos de Azores (SITAVA y SINTAC)", "SATA ground handling at Azores airports (SITAVA and SINTAC)",
      "Azores (Portugal)", "airport", "Convocada; SATA permite cambiar el vuelo sin coste", "Called; SATA allows free rebooking", SRC_SATA),
+    ("2026-12-03", "3 dic – 7 ene 2027", "3 Dec – 7 Jan 2027", "Vigilantes de los filtros de seguridad (I-SEC, lote 4), huelga convocada por el comité con CSIF",
+     "Security screening staff (I-SEC, lot 4), strike called by the works committee with CSIF",
+     "Barcelona-El Prat", "airport", "Convocada; servicios mínimos aún sin publicar en fuente oficial", "Called; minimum services not yet published by an official source", SRC_CSIF_BCN),
     ("2026-12-04", "4 dic, toda la jornada", "4 Dec, all day", "Huelga general en Italia (CUB, SGB, SI-COBAS y otros sindicatos de base), incluye el transporte aéreo", "General strike in Italy (CUB, SGB, SI-COBAS and other grassroots unions), air transport included",
      "Toda Italia", "general", "Convocada; horario del sector aéreo aún no comunicado; vuelos garantizados de 7:00 a 10:00 y de 18:00 a 21:00", "Called; hours for aviation not yet announced; flights guaranteed 07:00–10:00 and 18:00–21:00", SRC_IT),
     ("2026-12-14", "14 dic, 24 h", "14 Dec, 24 h", "Handling de Aviation Services (FAST-CONFSAL)", "Aviation Services ground handling (FAST-CONFSAL)",
