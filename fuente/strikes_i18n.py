@@ -55,6 +55,10 @@ ROWS = {
         "it": ("14 dic, 24 h", "Handling di Aviation Services (FAST-CONFSAL)", "Proclamato"),
         "de": ("14. Dez., 24 Std.", "Bodenabfertigung von Aviation Services (FAST-CONFSAL)", "Angekündigt"),
         "pt": ("14 dez, 24 h", "Assistência em escala da Aviation Services (FAST-CONFSAL)", "Convocada")},
+    ("2026-12-17", "Air France cabin crew (UNSA PNC and SNPNC-FO unions)"): {
+        "it": ("17–26 dic", "Assistenti di volo di Air France (UNSA PNC e SNPNC-FO)", "Preavviso di sciopero depositato; Air France non ha ancora annunciato cancellazioni"),
+        "de": ("17.–26. Dez.", "Flugbegleiter von Air France (Gewerkschaften UNSA PNC und SNPNC-FO)", "Streikankündigung eingereicht; Air France hat noch keine Streichungen angekündigt"),
+        "pt": ("17–26 dez", "Tripulantes de cabine da Air France (UNSA PNC e SNPNC-FO)", "Pré-aviso de greve entregue; a Air France ainda não anunciou cancelamentos")},
     ("2026-12-15", "Air traffic control (ENAV) at Bologna (UILT-UIL)"): {
         "it": ("15 dic, 24 h", "Controllo del traffico aereo (ENAV) a Bologna (UILT-UIL)", "Proclamato"),
         "de": ("15. Dez., 24 Std.", "Flugsicherung (ENAV) in Bologna (UILT-UIL)", "Angekündigt"),
@@ -89,7 +93,7 @@ WHERE = {
            "Milán-Malpensa (Italia)": "Milano Malpensa", "Venecia (Italia)": "Venezia", "Pisa y Florencia (Italia)": "Pisa e Firenze",
            "Roma-Fiumicino (Italia)": "Roma Fiumicino", "Bolonia (Italia)": "Bologna", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Napoli, Bari, Milano Linate e Padova",
            "Lisboa, Oporto y Faro (Portugal)": "Lisbona, Porto e Faro (Portogallo)",
-           "Azores (Portugal)": "Azzorre (Portogallo)", "Toda Grecia": "Tutta la Grecia",
+           "Azores (Portugal)": "Azzorre (Portogallo)", "Toda Grecia": "Tutta la Grecia", "Francia (vuelos de Air France)": "Francia (voli Air France)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Tutta la Spagna: possibile impatto a terra e sui trasporti per l'aeroporto"},
     "de": {"Bilbao": "Bilbao (Spanien)", "Barcelona-El Prat": "Barcelona-El Prat", "Madrid-Barajas": "Madrid-Barajas",
            "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos":
@@ -98,7 +102,7 @@ WHERE = {
            "Milán-Malpensa (Italia)": "Mailand-Malpensa (Italien)", "Venecia (Italia)": "Venedig (Italien)", "Pisa y Florencia (Italia)": "Pisa und Florenz (Italien)",
            "Roma-Fiumicino (Italia)": "Rom-Fiumicino (Italien)", "Bolonia (Italia)": "Bologna (Italien)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Neapel, Bari, Mailand-Linate und Padua (Italien)",
            "Lisboa, Oporto y Faro (Portugal)": "Lissabon, Porto und Faro (Portugal)",
-           "Azores (Portugal)": "Azoren (Portugal)", "Toda Grecia": "Ganz Griechenland",
+           "Azores (Portugal)": "Azoren (Portugal)", "Toda Grecia": "Ganz Griechenland", "Francia (vuelos de Air France)": "Frankreich (Air-France-Flüge)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Ganz Spanien: mögliche Auswirkungen am Boden und auf die Anreise zum Flughafen"},
     "pt": {"Bilbao": "Bilbao (Espanha)", "Barcelona-El Prat": "Barcelona-El Prat (Espanha)", "Madrid-Barajas": "Madrid-Barajas (Espanha)",
            "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos":
@@ -107,7 +111,7 @@ WHERE = {
            "Milán-Malpensa (Italia)": "Milão-Malpensa (Itália)", "Venecia (Italia)": "Veneza (Itália)", "Pisa y Florencia (Italia)": "Pisa e Florença (Itália)",
            "Roma-Fiumicino (Italia)": "Roma-Fiumicino (Itália)", "Bolonia (Italia)": "Bolonha (Itália)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Nápoles, Bari, Milão-Linate e Pádua (Itália)",
            "Lisboa, Oporto y Faro (Portugal)": "Lisboa, Porto e Faro",
-           "Azores (Portugal)": "Açores", "Toda Grecia": "Toda a Grécia",
+           "Azores (Portugal)": "Açores", "Toda Grecia": "Toda a Grécia", "Francia (vuelos de Air France)": "França (voos da Air France)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Toda a Espanha: possível impacto em terra e no transporte para o aeroporto"},
 }
 
