@@ -59,6 +59,10 @@ ROWS = {
         "it": ("17–26 dic", "Assistenti di volo di Air France (UNSA PNC e SNPNC-FO)", "Preavviso di sciopero depositato; Air France non ha ancora annunciato cancellazioni"),
         "de": ("17.–26. Dez.", "Flugbegleiter von Air France (Gewerkschaften UNSA PNC und SNPNC-FO)", "Streikankündigung eingereicht; Air France hat noch keine Streichungen angekündigt"),
         "pt": ("17–26 dez", "Tripulantes de cabine da Air France (UNSA PNC e SNPNC-FO)", "Pré-aviso de greve entregue; a Air France ainda não anunciou cancelamentos")},
+    ("2026-12-17", "Air France pilots (SPAF and SNPL unions)"): {
+        "it": ("17 dic 00:00 – 26 dic 23:59 (ora di Parigi)", "Piloti di Air France (SPAF e SNPL)", "Preavviso di sciopero depositato; Air France non ha ancora annunciato cancellazioni"),
+        "de": ("17. Dez. 00:00 – 26. Dez. 23:59 (Pariser Zeit)", "Piloten von Air France (Gewerkschaften SPAF und SNPL)", "Streikankündigung eingereicht; Air France hat noch keine Streichungen angekündigt"),
+        "pt": ("17 dez 00:00 – 26 dez 23:59 (hora de Paris)", "Pilotos da Air France (SPAF e SNPL)", "Pré-aviso de greve entregue; a Air France ainda não anunciou cancelamentos")},
     ("2026-12-15", "Air traffic control (ENAV) at Bologna (UILT-UIL)"): {
         "it": ("15 dic, 24 h", "Controllo del traffico aereo (ENAV) a Bologna (UILT-UIL)", "Proclamato"),
         "de": ("15. Dez., 24 Std.", "Flugsicherung (ENAV) in Bologna (UILT-UIL)", "Angekündigt"),
