@@ -519,6 +519,8 @@ def en_page(air, slug_comp, status_extra, precedent, faq_extra):
             (f"Will {air} compensate me if a strike cancels my flight?", f"A refund or new flight and care while you wait always apply. €250–600 compensation is usually owed if {air}'s own staff are on strike and you're told less than 14 days before; for air traffic control or outside companies, usually not."),
         ] + faq_extra,
     }
+RYAN_ES_PT = '\n<li><strong>Portugal, 27 y 28 de diciembre:</strong> el sindicato SITAVA ha convocado una huelga de 48 horas del personal de tierra (handling) de Ryanair y Groundlink en Portugal (<a href="https://www.sitava.pt/press_page/20/ryanair" rel="noopener">comunicado del SITAVA del 11 de diciembre</a>). Puede afectar a vuelos de Ryanair con salida o llegada en aeropuertos portugueses; los servicios mínimos aún no se han publicado. Está en nuestro <a href="/huelgas-vuelos-espana/">calendario de huelgas</a>.</li>'
+RYAN_EN_PT = '\n<li><strong>Portugal, 27 and 28 December:</strong> the SITAVA union has called a 48-hour strike by Ryanair and Groundlink ground handling staff in Portugal (<a href="https://www.sitava.pt/press_page/20/ryanair" rel="noopener">SITAVA communiqué of 11 December</a>). It may affect Ryanair flights to and from Portuguese airports; minimum services have not been published yet. It is in our <a href="/en/flight-strikes-spain-europe/">strike calendar</a>.</li>'
 RYAN_ES_PREC = "Precedentes: en 2022, los tripulantes de cabina de Ryanair en España (sindicatos USO y SITCPLA) hicieron huelga varios días a la semana entre junio y diciembre; y en agosto de 2025, UGT convocó huelga del personal de handling de Ryanair (Azul Handling) en sus bases españolas."
 RYAN_EN_PREC = "Precedents: in 2022, Ryanair cabin crew in Spain (USO and SITCPLA unions) struck several days a week between June and December; and in August 2025, UGT called a strike by Ryanair's ground handling staff (Azul Handling) at its Spanish bases."
 IB_ES_PREC = "Precedente: del 5 al 8 de enero de 2024, el personal de tierra (handling) de Iberia hizo huelga y la aerolínea canceló 444 vuelos, con más de 45.600 viajeros afectados."
@@ -529,8 +531,8 @@ IB_ES_FAQ = [("¿Afecta a Iberia Express o Air Nostrum?", "Son aerolíneas disti
 IB_EN_FAQ = [("Does it affect Iberia Express or Air Nostrum?", "They are separate airlines with their own staff. An Iberia strike doesn't automatically affect Iberia Express or Air Nostrum (which operates Iberia Regional flights); check who operates your flight on your boarding pass.")]
 NEW = [
  {"paths": {"es": "/huelga-ryanair/", "en": "/en/ryanair-strike/"},
-  "es": es_page("Ryanair","compensacion-retraso-ryanair","",RYAN_ES_PREC,RYAN_ES_FAQ),
-  "en": en_page("Ryanair","ryanair-delay-compensation","",RYAN_EN_PREC,RYAN_EN_FAQ)},
+  "es": es_page("Ryanair","compensacion-retraso-ryanair",RYAN_ES_PT,RYAN_ES_PREC,RYAN_ES_FAQ),
+  "en": en_page("Ryanair","ryanair-delay-compensation",RYAN_EN_PT,RYAN_EN_PREC,RYAN_EN_FAQ)},
  {"paths": {"es": "/huelga-iberia/", "en": "/en/iberia-strike/"},
   "es": es_page("Iberia","compensacion-retraso-iberia","",IB_ES_PREC,IB_ES_FAQ),
   "en": en_page("Iberia","iberia-delay-compensation","",IB_EN_PREC,IB_EN_FAQ)},
@@ -711,6 +713,7 @@ EVERGREEN = [
 
 MIN_G = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
 IT_G = "https://www.mit.gov.it/come-fare-per/trasporti/calendario-scioperi-trasporti"
+SRC_SITAVA_G = "https://www.sitava.pt/press_page/20/ryanair"
 DGERT_G = "https://www.dgert.gov.pt/despacho-sm-n-o-51-25-09-easyjet_snpvac-greve-de-3-a-6-de-outubro-e-de-19-a-23-dezembro"
 NAVIDAD = [
  {"paths": {"es": "/huelgas-vuelos-navidad/", "en": "/en/christmas-flight-strikes/"},
@@ -721,6 +724,7 @@ NAVIDAD = [
    "lead": "Si vuelas entre mediados de diciembre y Reyes, esto es lo que hay convocado a 20 de noviembre de 2026, con su fuente oficial, y lo que te corresponde si una huelga te cancela o retrasa el vuelo.",
    "body": f"""<h2>Lo convocado para Navidad (actualizado el 20 de noviembre)</h2>
 <ul><li><strong>easyJet en Portugal, del 19 al 23 de diciembre: desconvocada.</strong> El sindicato de tripulantes SNPVAC la desconvocó el 18 de noviembre para negociar con easyJet, aunque no descarta nuevas acciones en diciembre. Todo el detalle en <a href="/huelga-easyjet-portugal-diciembre/">huelga de easyJet en Portugal</a>.</li>
+<li><strong>Handling de Ryanair en Portugal, 27 y 28 de diciembre (48 h).</strong> El sindicato SITAVA anunció el 11 de diciembre una huelga del personal de tierra de Ryanair y Groundlink en Portugal (<a href="{SRC_SITAVA_G}" rel="noopener">comunicado del SITAVA</a>). Aún no se han publicado servicios mínimos. Si te cancelan el vuelo, siempre tienes derecho al reembolso o a un vuelo alternativo y a asistencia mientras esperas; revisa la app de Ryanair en los días previos.</li>
 <li><strong>España:</strong> a 20 de noviembre no hay ninguna huelga del sector aéreo convocada para las fechas de Navidad. Las huelgas abiertas (control de torre de SAERCO, handling de Groundforce en El Prat y equipajes de Barajas) están convocadas hasta el 30 de noviembre. Si se prorrogan, el <a href="{MIN_G}" rel="noopener">Ministerio de Transportes</a> publicará los servicios mínimos y lo añadiremos al <a href="/huelgas-vuelos-espana/">calendario de huelgas</a>.</li>
 <li><strong>Italia, antes de Navidad:</strong> handling de Aviation Services en <strong>Roma-Fiumicino el 14 de diciembre</strong> (24 h), control aéreo (ENAV) en <strong>Bolonia el 15 de diciembre</strong> (24 h) y limpieza del <strong>aeropuerto de Bolonia el 16 de diciembre</strong> (11:00–15:00). Justo después de Reyes, el <strong>15 de enero de 2027</strong>, hay huelga nacional de control aéreo (ENAV y Techno Sky). En las huelgas aéreas italianas están garantizados los vuelos que salen de 7:00 a 10:00 y de 18:00 a 21:00. Todas están en nuestro <a href="/huelgas-vuelos-espana/">calendario de huelgas</a>; confírmalas en el <a href="{IT_G}" rel="noopener">calendario oficial del Ministerio de Transportes italiano</a>.</li></ul>
 <p>Las huelgas se convocan y desconvocan con pocos días de margen. En España la ley exige avisar con al menos 10 días en servicios públicos, así que lo que se convoque para Navidad debería conocerse como tarde a mediados de diciembre.</p>
@@ -739,7 +743,7 @@ NAVIDAD = [
 <li>Guarda tarjetas de embarque, avisos y tickets de lo que pagues.</li>
 <li>Si te cancelan o llegas con más de 3 horas de retraso, <a href="/">calcula gratis si te corresponde compensación</a> y genera la carta para reclamar tú mismo.</li></ol>""",
    "faq": [
-    ("¿Hay huelga de aviones en Navidad 2026?", "A 20 de noviembre de 2026, la de tripulantes de easyJet en Portugal del 19 al 23 de diciembre está desconvocada. En Italia hay huelgas locales en Fiumicino (14 dic) y Bolonia (15 y 16 dic). En España no hay ninguna huelga del sector aéreo convocada para Navidad; las actuales acaban el 30 de noviembre salvo prórroga."),
+    ("¿Hay huelga de aviones en Navidad 2026?", "A 20 de noviembre de 2026, la de tripulantes de easyJet en Portugal del 19 al 23 de diciembre está desconvocada. El 11 de diciembre, el sindicato SITAVA convocó huelga del handling de Ryanair en Portugal el 27 y 28 de diciembre. En Italia hay huelgas locales en Fiumicino (14 dic) y Bolonia (15 y 16 dic). En España no hay ninguna huelga del sector aéreo convocada para Navidad; las actuales acaban el 30 de noviembre salvo prórroga."),
     ("Si me cancelan el vuelo por huelga en Navidad, ¿qué me deben?", "Siempre el reembolso o un vuelo alternativo y asistencia mientras esperas. Además, 250–600 € si la huelga es de la plantilla de tu aerolínea y te avisan con menos de 14 días; si es de controladores o del aeropuerto, normalmente no."),
     ("¿Puedo pedir que me lleven en otra aerolínea?", "Puedes pedirlo. El reglamento obliga a llevarte a destino lo antes posible en condiciones comparables; si la aerolínea solo ofrece un vuelo muy posterior, pídelo por escrito y guarda la respuesta por si reclamas después."),
    ],
@@ -751,6 +755,7 @@ NAVIDAD = [
    "lead": "Flying between mid-December and early January? This is what has been called as of 20 November 2026, with official sources, and what you're owed if a strike cancels or delays your flight.",
    "body": f"""<h2>What's called for Christmas (updated 20 November)</h2>
 <ul><li><strong>easyJet in Portugal, 19 to 23 December: called off.</strong> The SNPVAC cabin crew union called it off on 18 November to negotiate with easyJet, but says it may call new action in December. Full details in <a href="/en/easyjet-portugal-strike-december/">easyJet Portugal strike</a>.</li>
+<li><strong>Ryanair ground handling in Portugal, 27 and 28 December (48 h).</strong> The SITAVA union announced on 11 December a strike by Ryanair and Groundlink ground handling staff in Portugal (<a href="{SRC_SITAVA_G}" rel="noopener">SITAVA communiqué</a>). Minimum services have not yet been published. If your flight is cancelled you're always owed a refund or a new flight and care while you wait; check your Ryanair app in the days before.</li>
 <li><strong>Spain:</strong> as of 20 November, no aviation strike has been called for the Christmas dates. The open-ended strikes (SAERCO control towers, Groundforce ground handling at El Prat and the Barajas baggage system) are called until 30 November. If they are extended, Spain's <a href="{MIN_G}" rel="noopener">Ministry of Transport</a> will publish minimum services and we'll add them to our <a href="/en/flight-strikes-spain-europe/">strike calendar</a>.</li>
 <li><strong>Italy, before Christmas:</strong> Aviation Services ground handling at <strong>Rome Fiumicino on 14 December</strong> (24 h), air traffic control (ENAV) at <strong>Bologna on 15 December</strong> (24 h) and <strong>Bologna airport</strong> cleaning staff on <strong>16 December</strong> (11:00–15:00). Just after the holidays, on <strong>15 January 2027</strong>, there is a national air traffic control strike (ENAV and Techno Sky). During Italian aviation strikes, flights departing 07:00–10:00 and 18:00–21:00 are guaranteed. All of them are in our <a href="/en/flight-strikes-spain-europe/">strike calendar</a>; confirm them in the <a href="{IT_G}" rel="noopener">Italian Transport Ministry's official calendar</a>.</li></ul>
 <p>Strikes are called and called off at short notice. In Spain, public-service strikes need at least 10 days' notice, so anything for Christmas should be known by mid-December at the latest.</p>
@@ -769,7 +774,7 @@ NAVIDAD = [
 <li>Keep boarding passes, notices and receipts for anything you pay.</li>
 <li>If you're cancelled or arrive more than 3 hours late, <a href="/en/">check for free whether compensation applies</a> and generate a letter to claim yourself.</li></ol>""",
    "faq": [
-    ("Are there flight strikes at Christmas 2026?", "As of 20 November 2026, the easyJet cabin crew strike in Portugal on 19 to 23 December has been called off. In Italy there are local strikes at Fiumicino (14 Dec) and Bologna (15 and 16 Dec). No aviation strike has been called in Spain for Christmas; the current ones end on 30 November unless extended."),
+    ("Are there flight strikes at Christmas 2026?", "As of 20 November 2026, the easyJet cabin crew strike in Portugal on 19 to 23 December has been called off. On 11 December, the SITAVA union called a Ryanair ground handling strike in Portugal on 27 and 28 December. In Italy there are local strikes at Fiumicino (14 Dec) and Bologna (15 and 16 Dec). No aviation strike has been called in Spain for Christmas; the current ones end on 30 November unless extended."),
     ("What am I owed if a strike cancels my Christmas flight?", "Always a refund or a new flight and care while you wait. On top of that, €250–600 if your airline's own staff are on strike and you're told less than 14 days before; for air traffic control or airport staff, normally not."),
     ("Can I ask to be rebooked with another airline?", "You can ask. The Regulation requires the airline to get you to your destination as soon as possible under comparable conditions; if it only offers a much later flight, ask in writing and keep the reply in case you claim later."),
    ],
