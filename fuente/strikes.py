@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "24 de noviembre de 2026", "en": "24 November 2026", "iso": "2026-11-24"}
+UPDATED = {"es": "2 de diciembre de 2026", "en": "2 December 2026", "iso": "2026-12-02"}
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
 # Official sources only: Spain's Transport Ministry, Italy's Transport Ministry strike calendar (Osservatorio sui conflitti
 # sindacali), the union that called the strike (CCOO for 11-N, Unite for Leeds Bradford).
@@ -18,12 +18,14 @@ SRC_LBA = "https://www.unitetheunion.org/news-events/news/2026/october/leeds-bra
 
 # date_sort, ES when, EN when, ES what, EN what, where, kind(airline|atc|airport|general), status ES, status EN, source[, (guide ES, guide EN)]
 STRIKES = [
-    ("2026-10-01", "Hasta el 30 nov", "Until 30 Nov", "Control aéreo de torre (SAERCO), huelga indefinida", "Control tower staff (SAERCO), open-ended strike",
-     "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos", "atc", "Con servicios mínimos", "Minimum services set", SRC_MIN),
+    ("2026-10-01", "Hasta el 31 ene 2027", "Until 31 Jan 2027", "Control aéreo de torre (SAERCO), huelga indefinida", "Control tower staff (SAERCO), open-ended strike",
+     "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos", "atc", "Con servicios mínimos (prorrogados hasta el 31 ene 2027)", "Minimum services set (extended to 31 Jan 2027)", SRC_MIN),
     ("2026-10-01", "Hasta el 30 nov", "Until 30 Nov", "Handling de Groundforce en El Prat (CGT), indefinida", "Groundforce ground handling at El Prat (CGT), open-ended",
-     "Barcelona-El Prat", "airport", "Con servicios mínimos", "Minimum services set", SRC_MIN),
-    ("2026-10-01", "Hasta el 30 nov (lun, jue, vie, sáb, dom)", "Until 30 Nov (Mon, Thu, Fri, Sat, Sun)", "Sistema de equipajes de Barajas (Outsmart), paros de 05:00–07:00 y 13:00–15:00",
-     "Barajas baggage system (Outsmart), stoppages 05:00–07:00 and 13:00–15:00", "Madrid-Barajas", "airport", "Con servicios mínimos", "Minimum services set", SRC_MIN),
+     "Barcelona-El Prat", "airport", "Con servicios mínimos hasta el 30 nov; sin prórroga publicada", "Minimum services until 30 Nov; no extension published", SRC_MIN),
+    ("2026-10-01", "Hasta el 31 ene 2027 (lun, jue, vie, sáb, dom)", "Until 31 Jan 2027 (Mon, Thu, Fri, Sat, Sun)", "Sistema de equipajes de Barajas (Outsmart), paros de 05:00–07:00 y 13:00–15:00",
+     "Barajas baggage system (Outsmart), stoppages 05:00–07:00 and 13:00–15:00", "Madrid-Barajas", "airport", "Con servicios mínimos (prorrogados hasta el 31 ene 2027)", "Minimum services set (extended to 31 Jan 2027)", SRC_MIN),
+    ("2026-11-25", "Desde el 25 nov (23:00), indefinida, toda la jornada", "From 25 Nov (23:00), open-ended, all day", "Limpieza de las terminales T1, T2 y T3 (Serveo), comité de empresa",
+     "Cleaning staff at terminals T1, T2 and T3 (Serveo), works council", "Madrid-Barajas", "airport", "Con servicios mínimos", "Minimum services set", SRC_MIN),
     ("2026-11-17", "17–20 nov, toda la jornada", "17–20 Nov, all day", "Limpieza del aeropuerto (huelga del sector de limpieza de Bizkaia, ELA)", "Airport cleaning staff (Bizkaia cleaning sector strike, ELA union)",
      "Bilbao", "airport", "Con servicios mínimos", "Minimum services set", SRC_MIN),
     ("2026-11-20", "20 nov, toda la jornada", "20 Nov, all day", "Huelga general en Italia (CGIL)", "General strike in Italy (CGIL union)",
@@ -65,8 +67,8 @@ STRIKES = [
 # English for the "where" column (the table above keeps it in Spanish); every place must have a translation (test_mantenimiento.py)
 WHERE_EN = {
     "Barcelona-El Prat": "Barcelona-El Prat", "Madrid-Barajas": "Madrid-Barajas", "Bilbao": "Bilbao",
-    "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos":
-        "Jerez, A Coruña, Seville, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos",
+    "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
+        "Jerez, A Coruña, Seville, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos",
     "Leeds Bradford (Reino Unido)": "Leeds Bradford (UK)", "Bari (Italia)": "Bari (Italy)", "Toda Italia": "All of Italy",
     "Milán-Malpensa (Italia)": "Milan Malpensa (Italy)", "Venecia (Italia)": "Venice (Italy)", "Pisa y Florencia (Italia)": "Pisa and Florence (Italy)",
     "Roma-Fiumicino (Italia)": "Rome Fiumicino (Italy)", "Bolonia (Italia)": "Bologna (Italy)",
@@ -151,6 +153,8 @@ def end_date(s):
     """Last day of a strike, from the English date text ("Until 30 Nov", "23 Oct – 2 Nov") or the start date."""
     import re
     start, wen = s[0], s[2]
+    if wen.startswith("From ") and "open-ended" in wen:
+        return "9999-12-31"  # open-ended strike with no announced end: keep it visible until edited out
     m = re.findall(r"(\d{1,2}) ([A-Z][a-z]{2})", wen)
     if not m:
         return start

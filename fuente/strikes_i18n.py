@@ -4,17 +4,21 @@
 # (start, EN what) -> {"it": (when, what, status), "de": (...), "pt": (...)}
 ROWS = {
     ("2026-10-01", "Control tower staff (SAERCO), open-ended strike"): {
-        "it": ("Fino al 30 nov", "Personale delle torri di controllo (SAERCO), sciopero a tempo indeterminato", "Con servizi minimi"),
-        "de": ("Bis 30. Nov.", "Personal der Kontrolltürme (SAERCO), unbefristeter Streik", "Mit Mindestdiensten"),
-        "pt": ("Até 30 nov", "Pessoal das torres de controlo (SAERCO), greve por tempo indeterminado", "Com serviços mínimos")},
+        "it": ("Fino al 31 gen 2027", "Personale delle torri di controllo (SAERCO), sciopero a tempo indeterminato", "Con servizi minimi (prorogati fino al 31 gen 2027)"),
+        "de": ("Bis 31. Jan. 2027", "Personal der Kontrolltürme (SAERCO), unbefristeter Streik", "Mit Mindestdiensten (verlängert bis 31. Jan. 2027)"),
+        "pt": ("Até 31 jan 2027", "Pessoal das torres de controlo (SAERCO), greve por tempo indeterminado", "Com serviços mínimos (prorrogados até 31 jan 2027)")},
     ("2026-10-01", "Groundforce ground handling at El Prat (CGT), open-ended"): {
-        "it": ("Fino al 30 nov", "Handling di Groundforce a El Prat (CGT), a tempo indeterminato", "Con servizi minimi"),
-        "de": ("Bis 30. Nov.", "Bodenabfertigung von Groundforce in El Prat (CGT), unbefristet", "Mit Mindestdiensten"),
-        "pt": ("Até 30 nov", "Assistência em escala da Groundforce em El Prat (CGT), por tempo indeterminado", "Com serviços mínimos")},
+        "it": ("Fino al 30 nov", "Handling di Groundforce a El Prat (CGT), a tempo indeterminato", "Con servizi minimi fino al 30 nov; nessuna proroga pubblicata"),
+        "de": ("Bis 30. Nov.", "Bodenabfertigung von Groundforce in El Prat (CGT), unbefristet", "Mindestdienste bis 30. Nov.; keine Verlängerung veröffentlicht"),
+        "pt": ("Até 30 nov", "Assistência em escala da Groundforce em El Prat (CGT), por tempo indeterminado", "Serviços mínimos até 30 nov; sem prorrogação publicada")},
     ("2026-10-01", "Barajas baggage system (Outsmart), stoppages 05:00–07:00 and 13:00–15:00"): {
-        "it": ("Fino al 30 nov (lun, gio, ven, sab, dom)", "Sistema bagagli di Barajas (Outsmart), fermate 05:00–07:00 e 13:00–15:00", "Con servizi minimi"),
-        "de": ("Bis 30. Nov. (Mo, Do, Fr, Sa, So)", "Gepäcksystem in Barajas (Outsmart), Arbeitsniederlegungen 05:00–07:00 und 13:00–15:00", "Mit Mindestdiensten"),
-        "pt": ("Até 30 nov (seg, qui, sex, sáb, dom)", "Sistema de bagagens de Barajas (Outsmart), paragens 05:00–07:00 e 13:00–15:00", "Com serviços mínimos")},
+        "it": ("Fino al 31 gen 2027 (lun, gio, ven, sab, dom)", "Sistema bagagli di Barajas (Outsmart), fermate 05:00–07:00 e 13:00–15:00", "Con servizi minimi (prorogati fino al 31 gen 2027)"),
+        "de": ("Bis 31. Jan. 2027 (Mo, Do, Fr, Sa, So)", "Gepäcksystem in Barajas (Outsmart), Arbeitsniederlegungen 05:00–07:00 und 13:00–15:00", "Mit Mindestdiensten (verlängert bis 31. Jan. 2027)"),
+        "pt": ("Até 31 jan 2027 (seg, qui, sex, sáb, dom)", "Sistema de bagagens de Barajas (Outsmart), paragens 05:00–07:00 e 13:00–15:00", "Com serviços mínimos (prorrogados até 31 jan 2027)")},
+    ("2026-11-25", "Cleaning staff at terminals T1, T2 and T3 (Serveo), works council"): {
+        "it": ("Dal 25 nov (23:00), a tempo indeterminato, intera giornata", "Personale di pulizia dei terminal T1, T2 e T3 (Serveo), comitato aziendale", "Con servizi minimi"),
+        "de": ("Ab 25. Nov. (23:00), unbefristet, ganztägig", "Reinigungspersonal der Terminals T1, T2 und T3 (Serveo), Betriebsrat", "Mit Mindestdiensten"),
+        "pt": ("Desde 25 nov (23:00), por tempo indeterminado, todo o dia", "Pessoal de limpeza dos terminais T1, T2 e T3 (Serveo), comissão de trabalhadores", "Com serviços mínimos")},
     ("2026-11-17", "Airport cleaning staff (Bizkaia cleaning sector strike, ELA union)"): {
         "it": ("17–20 nov, intera giornata", "Personale di pulizia dell'aeroporto (sciopero del settore pulizie di Bizkaia, ELA)", "Con servizi minimi"),
         "de": ("17.–20. Nov., ganztägig", "Reinigungspersonal des Flughafens (Streik der Reinigungsbranche in Bizkaia, Gewerkschaft ELA)", "Mit Mindestdiensten"),
@@ -83,8 +87,8 @@ ROWS = {
 
 WHERE = {
     "it": {"Bilbao": "Bilbao (Spagna)", "Barcelona-El Prat": "Barcellona-El Prat", "Madrid-Barajas": "Madrid-Barajas",
-           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos":
-               "Jerez, A Coruña, Siviglia, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos (Spagna)",
+           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
+               "Jerez, A Coruña, Siviglia, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Spagna)",
            "Leeds Bradford (Reino Unido)": "Leeds Bradford (Regno Unito)", "Bari (Italia)": "Bari", "Toda Italia": "Tutta Italia",
            "Milán-Malpensa (Italia)": "Milano Malpensa", "Venecia (Italia)": "Venezia", "Pisa y Florencia (Italia)": "Pisa e Firenze",
            "Roma-Fiumicino (Italia)": "Roma Fiumicino", "Bolonia (Italia)": "Bologna", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Napoli, Bari, Milano Linate e Padova",
@@ -92,8 +96,8 @@ WHERE = {
            "Azores (Portugal)": "Azzorre (Portogallo)", "Toda Grecia": "Tutta la Grecia",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Tutta la Spagna: possibile impatto a terra e sui trasporti per l'aeroporto"},
     "de": {"Bilbao": "Bilbao (Spanien)", "Barcelona-El Prat": "Barcelona-El Prat", "Madrid-Barajas": "Madrid-Barajas",
-           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos":
-               "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos (Spanien)",
+           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
+               "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Spanien)",
            "Leeds Bradford (Reino Unido)": "Leeds Bradford (Vereinigtes Königreich)", "Bari (Italia)": "Bari (Italien)", "Toda Italia": "Ganz Italien",
            "Milán-Malpensa (Italia)": "Mailand-Malpensa (Italien)", "Venecia (Italia)": "Venedig (Italien)", "Pisa y Florencia (Italia)": "Pisa und Florenz (Italien)",
            "Roma-Fiumicino (Italia)": "Rom-Fiumicino (Italien)", "Bolonia (Italia)": "Bologna (Italien)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Neapel, Bari, Mailand-Linate und Padua (Italien)",
@@ -101,8 +105,8 @@ WHERE = {
            "Azores (Portugal)": "Azoren (Portugal)", "Toda Grecia": "Ganz Griechenland",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Ganz Spanien: mögliche Auswirkungen am Boden und auf die Anreise zum Flughafen"},
     "pt": {"Bilbao": "Bilbao (Espanha)", "Barcelona-El Prat": "Barcelona-El Prat (Espanha)", "Madrid-Barajas": "Madrid-Barajas (Espanha)",
-           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos":
-               "Jerez, Corunha, Sevilha, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos (Espanha)",
+           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
+               "Jerez, Corunha, Sevilha, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Espanha)",
            "Leeds Bradford (Reino Unido)": "Leeds Bradford (Reino Unido)", "Bari (Italia)": "Bari (Itália)", "Toda Italia": "Toda a Itália",
            "Milán-Malpensa (Italia)": "Milão-Malpensa (Itália)", "Venecia (Italia)": "Veneza (Itália)", "Pisa y Florencia (Italia)": "Pisa e Florença (Itália)",
            "Roma-Fiumicino (Italia)": "Roma-Fiumicino (Itália)", "Bolonia (Italia)": "Bolonha (Itália)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Nápoles, Bari, Milão-Linate e Pádua (Itália)",
