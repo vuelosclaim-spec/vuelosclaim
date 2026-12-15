@@ -11,6 +11,7 @@ OFFICIAL = ("transportes.gob.es", "mitma.gob.es", "boe.es", "aena.es", "enaire.e
             "ccoo.es", "ugt.es", "usca.es", "unitetheunion.org", "gmb.org.uk", "caa.co.uk", "gov.uk", "dgac.fr", "ecologie.gouv.fr",
             "dgert.gov.pt", "anac.pt", "azoresairlines.pt", "osypa.gr", "csif.es")
             "dgert.gov.pt", "anac.pt", "azoresairlines.pt", "osypa.gr", "snpnc.org", "syndicatspaf.com")
+            "dgert.gov.pt", "anac.pt", "azoresairlines.pt", "osypa.gr", "sitava.pt")
 errors = []
 warnings = []
 seen = set()
