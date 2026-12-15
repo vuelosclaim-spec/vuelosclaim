@@ -8,6 +8,7 @@ from html import escape as e
 UPDATED = {"es": "2 de diciembre de 2026", "en": "2 December 2026", "iso": "2026-12-02"}
 UPDATED = {"es": "3 de diciembre de 2026", "en": "3 December 2026", "iso": "2026-12-03"}
 UPDATED = {"es": "4 de diciembre de 2026", "en": "4 December 2026", "iso": "2026-12-04"}
+UPDATED = {"es": "13 de diciembre de 2026", "en": "13 December 2026", "iso": "2026-12-13"}
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
 # Official sources only: Spain's Transport Ministry, Italy's Transport Ministry strike calendar (Osservatorio sui conflitti
 # sindacali), the union that called the strike (CCOO for 11-N, Unite for Leeds Bradford).
@@ -18,6 +19,8 @@ SRC_DGERT = "https://www.dgert.gov.pt/despacho-sm-n-o-51-25-09-easyjet_snpvac-gr
 SRC_SATA = "https://www.azoresairlines.pt/en/handling_strike_contingency-plan"
 # El Prat security filters (I-SEC): notice of the strike by the union that called it (CSIF, 26 Nov 2026).
 SRC_CSIF_BCN = "https://www.csif.es/es/articulo/cataluna/general/100896"
+SRC_SNPNC = "https://snpnc.org/ics-nos-specificites-enfin-reconnues-nous-levons-le-preavis/"
+SRC_SPAF = "https://syndicatspaf.com/wp-content/uploads/2026/12/Preavis-de-greve-du-SPAF-%E2%80%93-Defendons-nos-indemnites-de-fin-de-carriere-Mobilisation-du-17-au-26-decembre-2026_compressed.pdf"
 SRC_LBA = "https://www.unitetheunion.org/news-events/news/2026/october/leeds-bradford-airport-strikes-suspended-for-talks"
 
 # date_sort, ES when, EN when, ES what, EN what, where, kind(airline|atc|airport|general), status ES, status EN, source[, (guide ES, guide EN)]
@@ -61,6 +64,10 @@ STRIKES = [
      "Bolonia (Italia)", "atc", "Convocada", "Scheduled", SRC_IT),
     ("2026-12-16", "16 dic, 11:00–15:00", "16 Dec, 11:00–15:00", "Limpieza del aeropuerto de Bolonia", "Bologna airport cleaning staff",
      "Bolonia (Italia)", "airport", "Convocada", "Scheduled", SRC_IT),
+    ("2026-12-17", "17–26 dic", "17–26 Dec", "Tripulantes de cabina de Air France (intersindical UNSA PNC y SNPNC-FO)", "Air France cabin crew (UNSA PNC and SNPNC-FO unions)",
+     "Francia (vuelos de Air France)", "airline", "Desconvocada: los sindicatos levantaron el preaviso el 12 dic", "Called off: the unions lifted the strike notice on 12 Dec", SRC_SNPNC),
+    ("2026-12-17", "17 dic 00:00 – 26 dic 23:59 (hora de París)", "17 Dec 00:00 – 26 Dec 23:59 (Paris time)", "Pilotos de Air France (SPAF y SNPL)", "Air France pilots (SPAF and SNPL unions)",
+     "Francia (vuelos de Air France)", "airline", "Desconvocada: SPAF y SNPL levantaron el preaviso el 12 dic", "Called off: SPAF and SNPL lifted the strike notice on 12 Dec", SRC_SPAF),
     ("2026-12-19", "19–23 dic", "19–23 Dec", "Tripulantes de cabina de easyJet con base en Portugal (SNPVAC)", "easyJet cabin crew based in Portugal (SNPVAC)",
      "Lisboa, Oporto y Faro (Portugal)", "airline", "Desconvocada por el sindicato el 18 nov; puede convocar nuevas acciones", "Called off by the union on 18 Nov; it may call new action", SRC_DGERT,
      ("/huelga-easyjet-portugal-diciembre/", "/en/easyjet-portugal-strike-december/")),
@@ -85,6 +92,7 @@ WHERE_EN = {
     "Lisboa, Oporto y Faro (Portugal)": "Lisbon, Porto and Faro (Portugal)",
     "Azores (Portugal)": "Azores (Portugal)",
     "Toda Grecia": "All of Greece",
+    "Francia (vuelos de Air France)": "France (Air France flights)",
     "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "All of Spain: possible impact on ground services and transport to the airport",
 }
 
