@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "24 de noviembre de 2026", "en": "24 November 2026", "iso": "2026-11-24"}
+UPDATED = {"es": "15 de diciembre de 2026", "en": "15 December 2026", "iso": "2026-12-15"}
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
 # Official sources only: Spain's Transport Ministry, Italy's Transport Ministry strike calendar (Osservatorio sui conflitti
 # sindacali), the union that called the strike (CCOO for 11-N, Unite for Leeds Bradford).
@@ -14,16 +14,23 @@ SRC_GEN = "https://huelga.ccoo.es/"
 # December: Portugal's labour ministry (DGERT) minimum-services order for the easyJet cabin crew strike.
 SRC_DGERT = "https://www.dgert.gov.pt/despacho-sm-n-o-51-25-09-easyjet_snpvac-greve-de-3-a-6-de-outubro-e-de-19-a-23-dezembro"
 SRC_SATA = "https://www.azoresairlines.pt/en/handling_strike_contingency-plan"
+# El Prat security filters (I-SEC): notice of the strike by the union that called it (CSIF, 26 Nov 2026).
+SRC_CSIF_BCN = "https://www.csif.es/es/articulo/cataluna/general/100896"
+SRC_SNPNC = "https://snpnc.org/ics-nos-specificites-enfin-reconnues-nous-levons-le-preavis/"
+SRC_SPAF = "https://syndicatspaf.com/wp-content/uploads/2026/12/Preavis-de-greve-du-SPAF-%E2%80%93-Defendons-nos-indemnites-de-fin-de-carriere-Mobilisation-du-17-au-26-decembre-2026_compressed.pdf"
+SRC_SITAVA = "https://www.sitava.pt/press_page/20/ryanair"  # SITAVA (union that called it), communiqué no. 3 of 11 Dec 2026
 SRC_LBA = "https://www.unitetheunion.org/news-events/news/2026/october/leeds-bradford-airport-strikes-suspended-for-talks"
 
 # date_sort, ES when, EN when, ES what, EN what, where, kind(airline|atc|airport|general), status ES, status EN, source[, (guide ES, guide EN)]
 STRIKES = [
-    ("2026-10-01", "Hasta el 30 nov", "Until 30 Nov", "Control aéreo de torre (SAERCO), huelga indefinida", "Control tower staff (SAERCO), open-ended strike",
-     "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos", "atc", "Con servicios mínimos", "Minimum services set", SRC_MIN),
+    ("2026-10-01", "Hasta el 31 ene 2027", "Until 31 Jan 2027", "Control aéreo de torre (SAERCO), huelga indefinida", "Control tower staff (SAERCO), open-ended strike",
+     "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos", "atc", "Con servicios mínimos (prorrogados hasta el 31 ene 2027)", "Minimum services set (extended to 31 Jan 2027)", SRC_MIN),
     ("2026-10-01", "Hasta el 30 nov", "Until 30 Nov", "Handling de Groundforce en El Prat (CGT), indefinida", "Groundforce ground handling at El Prat (CGT), open-ended",
-     "Barcelona-El Prat", "airport", "Con servicios mínimos", "Minimum services set", SRC_MIN),
-    ("2026-10-01", "Hasta el 30 nov (lun, jue, vie, sáb, dom)", "Until 30 Nov (Mon, Thu, Fri, Sat, Sun)", "Sistema de equipajes de Barajas (Outsmart), paros de 05:00–07:00 y 13:00–15:00",
-     "Barajas baggage system (Outsmart), stoppages 05:00–07:00 and 13:00–15:00", "Madrid-Barajas", "airport", "Con servicios mínimos", "Minimum services set", SRC_MIN),
+     "Barcelona-El Prat", "airport", "Con servicios mínimos hasta el 30 nov; sin prórroga publicada", "Minimum services until 30 Nov; no extension published", SRC_MIN),
+    ("2026-10-01", "Hasta el 31 ene 2027 (lun, jue, vie, sáb, dom)", "Until 31 Jan 2027 (Mon, Thu, Fri, Sat, Sun)", "Sistema de equipajes de Barajas (Outsmart), paros de 05:00–07:00 y 13:00–15:00",
+     "Barajas baggage system (Outsmart), stoppages 05:00–07:00 and 13:00–15:00", "Madrid-Barajas", "airport", "Con servicios mínimos (prorrogados hasta el 31 ene 2027)", "Minimum services set (extended to 31 Jan 2027)", SRC_MIN),
+    ("2026-11-25", "Desde el 25 nov (23:00), indefinida, toda la jornada", "From 25 Nov (23:00), open-ended, all day", "Limpieza de las terminales T1, T2 y T3 (Serveo), comité de empresa",
+     "Cleaning staff at terminals T1, T2 and T3 (Serveo), works council", "Madrid-Barajas", "airport", "Con servicios mínimos", "Minimum services set", SRC_MIN),
     ("2026-11-17", "17–20 nov, toda la jornada", "17–20 Nov, all day", "Limpieza del aeropuerto (huelga del sector de limpieza de Bizkaia, ELA)", "Airport cleaning staff (Bizkaia cleaning sector strike, ELA union)",
      "Bilbao", "airport", "Con servicios mínimos", "Minimum services set", SRC_MIN),
     ("2026-11-20", "20 nov, toda la jornada", "20 Nov, all day", "Huelga general en Italia (CGIL)", "General strike in Italy (CGIL union)",
@@ -42,17 +49,26 @@ STRIKES = [
      "Called; the union guarantees one third of normal service; no list of cancelled flights", "https://osypa.gr/enimerosi/anakoinoseis/item/1152-%CE%B7-%CE%BF%CF%83%CF%85%CF%80%CE%B1-%CF%83%CF%84%CE%B7%CE%BD-24%CF%89%CF%81%CE%B7-%CE%B1%CF%80%CE%B5%CF%81%CE%B3%CE%B9%CE%B1-%CF%84%CE%B7%CF%83-%CE%B1%CE%B4%CE%B5%CE%B4%CF%85-%CF%84%CE%B5%CF%84%CE%B1%CF%81%CF%84%CE%B7-25-%CE%BD%CE%BF%CE%B5%CE%BC%CE%B2%CF%81%CE%B9%CE%BF%CF%85-2026"),
     ("2026-11-26", "26–29 nov, toda la jornada", "26–29 Nov, all day", "Handling de SATA en los aeropuertos de Azores (SITAVA y SINTAC)", "SATA ground handling at Azores airports (SITAVA and SINTAC)",
      "Azores (Portugal)", "airport", "Convocada; SATA permite cambiar el vuelo sin coste", "Called; SATA allows free rebooking", SRC_SATA),
-    ("2026-12-04", "4 dic, toda la jornada", "4 Dec, all day", "Huelga general en Italia (CUB, SGB, SI-COBAS y otros sindicatos de base), incluye el transporte aéreo", "General strike in Italy (CUB, SGB, SI-COBAS and other grassroots unions), air transport included",
-     "Toda Italia", "general", "Convocada; horario del sector aéreo aún no comunicado; vuelos garantizados de 7:00 a 10:00 y de 18:00 a 21:00", "Called; hours for aviation not yet announced; flights guaranteed 07:00–10:00 and 18:00–21:00", SRC_IT),
+    ("2026-12-04", "4 dic, 00:00–23:59", "4 Dec, 00:00–23:59", "Huelga general en Italia (CUB, SGB, SI-COBAS y otros sindicatos de base), incluye el transporte aéreo", "General strike in Italy (CUB, SGB, SI-COBAS and other grassroots unions), air transport included",
+     "Toda Italia", "general", "Convocada; ENAC confirma 24 h en el transporte aéreo; garantizados los vuelos con salida de 7:00 a 10:00 y de 18:00 a 21:00 y los intercontinentales de llegada", "Called; ENAC confirms 24 h for air transport; flights departing 07:00–10:00 and 18:00–21:00 and incoming long-haul flights are guaranteed", "https://www.enac.gov.it/app/uploads/2026/11/Comunicazione-Sciopero-generale-del-4-dicembre-2026-24-ore-Handling.pdf"),
+    ("2026-12-03", "3 dic – 7 ene 2027", "3 Dec – 7 Jan 2027", "Vigilantes de los filtros de seguridad (I-SEC, lote 4), huelga convocada por el comité con CSIF",
+     "Security screening staff (I-SEC, lot 4), strike called by the works committee with CSIF",
+     "Barcelona-El Prat", "airport", "Convocada; servicios mínimos aún sin publicar en fuente oficial", "Called; minimum services not yet published by an official source", SRC_CSIF_BCN),
     ("2026-12-14", "14 dic, 24 h", "14 Dec, 24 h", "Handling de Aviation Services (FAST-CONFSAL)", "Aviation Services ground handling (FAST-CONFSAL)",
      "Roma-Fiumicino (Italia)", "airport", "Convocada", "Scheduled", SRC_IT),
     ("2026-12-15", "15 dic, 24 h", "15 Dec, 24 h", "Control aéreo (ENAV) en Bolonia (UILT-UIL)", "Air traffic control (ENAV) at Bologna (UILT-UIL)",
      "Bolonia (Italia)", "atc", "Convocada", "Scheduled", SRC_IT),
     ("2026-12-16", "16 dic, 11:00–15:00", "16 Dec, 11:00–15:00", "Limpieza del aeropuerto de Bolonia", "Bologna airport cleaning staff",
      "Bolonia (Italia)", "airport", "Convocada", "Scheduled", SRC_IT),
+    ("2026-12-17", "17–26 dic", "17–26 Dec", "Tripulantes de cabina de Air France (intersindical UNSA PNC y SNPNC-FO)", "Air France cabin crew (UNSA PNC and SNPNC-FO unions)",
+     "Francia (vuelos de Air France)", "airline", "Desconvocada: los sindicatos levantaron el preaviso el 12 dic", "Called off: the unions lifted the strike notice on 12 Dec", SRC_SNPNC),
+    ("2026-12-17", "17 dic 00:00 – 26 dic 23:59 (hora de París)", "17 Dec 00:00 – 26 Dec 23:59 (Paris time)", "Pilotos de Air France (SPAF y SNPL)", "Air France pilots (SPAF and SNPL unions)",
+     "Francia (vuelos de Air France)", "airline", "Desconvocada: SPAF y SNPL levantaron el preaviso el 12 dic", "Called off: SPAF and SNPL lifted the strike notice on 12 Dec", SRC_SPAF),
     ("2026-12-19", "19–23 dic", "19–23 Dec", "Tripulantes de cabina de easyJet con base en Portugal (SNPVAC)", "easyJet cabin crew based in Portugal (SNPVAC)",
      "Lisboa, Oporto y Faro (Portugal)", "airline", "Desconvocada por el sindicato el 18 nov; puede convocar nuevas acciones", "Called off by the union on 18 Nov; it may call new action", SRC_DGERT,
      ("/huelga-easyjet-portugal-diciembre/", "/en/easyjet-portugal-strike-december/")),
+    ("2026-12-27", "27–28 dic, 48 h", "27–28 Dec, 48 h", "Personal de tierra (handling) de Ryanair y Groundlink en Portugal (SITAVA)", "Ryanair and Groundlink ground handling staff in Portugal (SITAVA)",
+     "Portugal (bases de Ryanair)", "airport", "Convocada por el sindicato el 11 dic; servicios mínimos aún no publicados", "Called by the union on 11 Dec; minimum services not yet published", SRC_SITAVA),
     ("2027-01-15", "15 ene 2027, 24 h", "15 Jan 2027, 24 h", "Control aéreo de Italia (ENAV), huelga nacional (UILT-UIL)", "Italian air traffic control (ENAV), national strike (UILT-UIL)",
      "Toda Italia", "atc", "Convocada", "Scheduled", SRC_IT),
     ("2027-01-15", "15 ene 2027, 24 h (Padua: 13:00–17:00)", "15 Jan 2027, 24 h (Padua: 13:00–17:00)", "Control aéreo (ENAV) en Nápoles, Bari, Linate y el centro de control de Padua (UILT-UIL)",
@@ -65,15 +81,17 @@ STRIKES = [
 # English for the "where" column (the table above keeps it in Spanish); every place must have a translation (test_mantenimiento.py)
 WHERE_EN = {
     "Barcelona-El Prat": "Barcelona-El Prat", "Madrid-Barajas": "Madrid-Barajas", "Bilbao": "Bilbao",
-    "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos":
-        "Jerez, A Coruña, Seville, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos",
+    "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
+        "Jerez, A Coruña, Seville, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos",
     "Leeds Bradford (Reino Unido)": "Leeds Bradford (UK)", "Bari (Italia)": "Bari (Italy)", "Toda Italia": "All of Italy",
     "Milán-Malpensa (Italia)": "Milan Malpensa (Italy)", "Venecia (Italia)": "Venice (Italy)", "Pisa y Florencia (Italia)": "Pisa and Florence (Italy)",
     "Roma-Fiumicino (Italia)": "Rome Fiumicino (Italy)", "Bolonia (Italia)": "Bologna (Italy)",
     "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Naples, Bari, Milan Linate and Padua (Italy)",
     "Lisboa, Oporto y Faro (Portugal)": "Lisbon, Porto and Faro (Portugal)",
     "Azores (Portugal)": "Azores (Portugal)",
+    "Portugal (bases de Ryanair)": "Portugal (Ryanair bases)",
     "Toda Grecia": "All of Greece",
+    "Francia (vuelos de Air France)": "France (Air France flights)",
     "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "All of Spain: possible impact on ground services and transport to the airport",
 }
 
@@ -151,6 +169,8 @@ def end_date(s):
     """Last day of a strike, from the English date text ("Until 30 Nov", "23 Oct – 2 Nov") or the start date."""
     import re
     start, wen = s[0], s[2]
+    if wen.startswith("From ") and "open-ended" in wen:
+        return "9999-12-31"  # open-ended strike with no announced end: keep it visible until edited out
     m = re.findall(r"(\d{1,2}) ([A-Z][a-z]{2})", wen)
     if not m:
         return start

@@ -4,17 +4,21 @@
 # (start, EN what) -> {"it": (when, what, status), "de": (...), "pt": (...)}
 ROWS = {
     ("2026-10-01", "Control tower staff (SAERCO), open-ended strike"): {
-        "it": ("Fino al 30 nov", "Personale delle torri di controllo (SAERCO), sciopero a tempo indeterminato", "Con servizi minimi"),
-        "de": ("Bis 30. Nov.", "Personal der Kontrolltürme (SAERCO), unbefristeter Streik", "Mit Mindestdiensten"),
-        "pt": ("Até 30 nov", "Pessoal das torres de controlo (SAERCO), greve por tempo indeterminado", "Com serviços mínimos")},
+        "it": ("Fino al 31 gen 2027", "Personale delle torri di controllo (SAERCO), sciopero a tempo indeterminato", "Con servizi minimi (prorogati fino al 31 gen 2027)"),
+        "de": ("Bis 31. Jan. 2027", "Personal der Kontrolltürme (SAERCO), unbefristeter Streik", "Mit Mindestdiensten (verlängert bis 31. Jan. 2027)"),
+        "pt": ("Até 31 jan 2027", "Pessoal das torres de controlo (SAERCO), greve por tempo indeterminado", "Com serviços mínimos (prorrogados até 31 jan 2027)")},
     ("2026-10-01", "Groundforce ground handling at El Prat (CGT), open-ended"): {
-        "it": ("Fino al 30 nov", "Handling di Groundforce a El Prat (CGT), a tempo indeterminato", "Con servizi minimi"),
-        "de": ("Bis 30. Nov.", "Bodenabfertigung von Groundforce in El Prat (CGT), unbefristet", "Mit Mindestdiensten"),
-        "pt": ("Até 30 nov", "Assistência em escala da Groundforce em El Prat (CGT), por tempo indeterminado", "Com serviços mínimos")},
+        "it": ("Fino al 30 nov", "Handling di Groundforce a El Prat (CGT), a tempo indeterminato", "Con servizi minimi fino al 30 nov; nessuna proroga pubblicata"),
+        "de": ("Bis 30. Nov.", "Bodenabfertigung von Groundforce in El Prat (CGT), unbefristet", "Mindestdienste bis 30. Nov.; keine Verlängerung veröffentlicht"),
+        "pt": ("Até 30 nov", "Assistência em escala da Groundforce em El Prat (CGT), por tempo indeterminado", "Serviços mínimos até 30 nov; sem prorrogação publicada")},
     ("2026-10-01", "Barajas baggage system (Outsmart), stoppages 05:00–07:00 and 13:00–15:00"): {
-        "it": ("Fino al 30 nov (lun, gio, ven, sab, dom)", "Sistema bagagli di Barajas (Outsmart), fermate 05:00–07:00 e 13:00–15:00", "Con servizi minimi"),
-        "de": ("Bis 30. Nov. (Mo, Do, Fr, Sa, So)", "Gepäcksystem in Barajas (Outsmart), Arbeitsniederlegungen 05:00–07:00 und 13:00–15:00", "Mit Mindestdiensten"),
-        "pt": ("Até 30 nov (seg, qui, sex, sáb, dom)", "Sistema de bagagens de Barajas (Outsmart), paragens 05:00–07:00 e 13:00–15:00", "Com serviços mínimos")},
+        "it": ("Fino al 31 gen 2027 (lun, gio, ven, sab, dom)", "Sistema bagagli di Barajas (Outsmart), fermate 05:00–07:00 e 13:00–15:00", "Con servizi minimi (prorogati fino al 31 gen 2027)"),
+        "de": ("Bis 31. Jan. 2027 (Mo, Do, Fr, Sa, So)", "Gepäcksystem in Barajas (Outsmart), Arbeitsniederlegungen 05:00–07:00 und 13:00–15:00", "Mit Mindestdiensten (verlängert bis 31. Jan. 2027)"),
+        "pt": ("Até 31 jan 2027 (seg, qui, sex, sáb, dom)", "Sistema de bagagens de Barajas (Outsmart), paragens 05:00–07:00 e 13:00–15:00", "Com serviços mínimos (prorrogados até 31 jan 2027)")},
+    ("2026-11-25", "Cleaning staff at terminals T1, T2 and T3 (Serveo), works council"): {
+        "it": ("Dal 25 nov (23:00), a tempo indeterminato, intera giornata", "Personale di pulizia dei terminal T1, T2 e T3 (Serveo), comitato aziendale", "Con servizi minimi"),
+        "de": ("Ab 25. Nov. (23:00), unbefristet, ganztägig", "Reinigungspersonal der Terminals T1, T2 und T3 (Serveo), Betriebsrat", "Mit Mindestdiensten"),
+        "pt": ("Desde 25 nov (23:00), por tempo indeterminado, todo o dia", "Pessoal de limpeza dos terminais T1, T2 e T3 (Serveo), comissão de trabalhadores", "Com serviços mínimos")},
     ("2026-11-17", "Airport cleaning staff (Bizkaia cleaning sector strike, ELA union)"): {
         "it": ("17–20 nov, intera giornata", "Personale di pulizia dell'aeroporto (sciopero del settore pulizie di Bizkaia, ELA)", "Con servizi minimi"),
         "de": ("17.–20. Nov., ganztägig", "Reinigungspersonal des Flughafens (Streik der Reinigungsbranche in Bizkaia, Gewerkschaft ELA)", "Mit Mindestdiensten"),
@@ -47,14 +51,26 @@ ROWS = {
         "it": ("26–29 nov, intera giornata", "Handling di SATA negli aeroporti delle Azzorre (SITAVA e SINTAC)", "Proclamato; SATA consente di cambiare il volo senza costi"),
         "de": ("26.–29. Nov., ganztägig", "Bodenabfertigung von SATA an den Flughäfen der Azoren (SITAVA und SINTAC)", "Angekündigt; SATA erlaubt kostenlose Umbuchung"),
         "pt": ("26–29 nov, todo o dia", "Handling da SATA nos aeroportos dos Açores (SITAVA e SINTAC)", "Convocada; a SATA permite alterar o voo sem custos")},
+    ("2026-12-03", "Security screening staff (I-SEC, lot 4), strike called by the works committee with CSIF"): {
+        "it": ("3 dic – 7 gen 2027", "Addetti ai controlli di sicurezza (I-SEC, lotto 4), sciopero proclamato dal comitato aziendale con CSIF", "Proclamato; servizi minimi non ancora pubblicati da una fonte ufficiale"),
+        "de": ("3. Dez. – 7. Jan. 2027", "Personal der Sicherheitskontrollen (I-SEC, Los 4), Streik des Betriebsrats mit CSIF", "Angekündigt; Mindestdienste noch nicht offiziell veröffentlicht"),
+        "pt": ("3 dez – 7 jan 2027", "Vigilantes dos controlos de segurança (I-SEC, lote 4), greve convocada pela comissão de trabalhadores com o CSIF", "Convocada; serviços mínimos ainda não publicados por fonte oficial")},
     ("2026-12-04", "General strike in Italy (CUB, SGB, SI-COBAS and other grassroots unions), air transport included"): {
-        "it": ("4 dic, intera giornata", "Sciopero generale in Italia (CUB, SGB, SI-COBAS e altri sindacati di base), compreso il trasporto aereo", "Proclamato; modalità per il settore aereo non ancora comunicate; voli garantiti dalle 7 alle 10 e dalle 18 alle 21"),
-        "de": ("4. Dez., ganztägig", "Generalstreik in Italien (CUB, SGB, SI-COBAS und andere Basisgewerkschaften), einschließlich Luftverkehr", "Angekündigt; Zeiten für den Luftverkehr noch nicht bekannt; Flüge 07:00–10:00 und 18:00–21:00 garantiert"),
-        "pt": ("4 dez, todo o dia", "Greve geral em Itália (CUB, SGB, SI-COBAS e outros sindicatos de base), inclui o transporte aéreo", "Convocada; horário do setor aéreo ainda não comunicado; voos garantidos das 7:00 às 10:00 e das 18:00 às 21:00")},
+        "it": ("4 dic, 00:00–23:59", "Sciopero generale in Italia (CUB, SGB, SI-COBAS e altri sindacati di base), compreso il trasporto aereo", "Proclamato; l'ENAC conferma 24 ore nel trasporto aereo; garantiti i voli in partenza dalle 7 alle 10 e dalle 18 alle 21 e gli intercontinentali in arrivo"),
+        "de": ("4. Dez., 00:00–23:59", "Generalstreik in Italien (CUB, SGB, SI-COBAS und andere Basisgewerkschaften), einschließlich Luftverkehr", "Angekündigt; ENAC bestätigt 24 Std. im Luftverkehr; Abflüge 07:00–10:00 und 18:00–21:00 sowie ankommende Langstreckenflüge garantiert"),
+        "pt": ("4 dez, 00:00–23:59", "Greve geral em Itália (CUB, SGB, SI-COBAS e outros sindicatos de base), inclui o transporte aéreo", "Convocada; a ENAC confirma 24 h no transporte aéreo; garantidos os voos com partida das 7:00 às 10:00 e das 18:00 às 21:00 e os intercontinentais de chegada")},
     ("2026-12-14", "Aviation Services ground handling (FAST-CONFSAL)"): {
         "it": ("14 dic, 24 h", "Handling di Aviation Services (FAST-CONFSAL)", "Proclamato"),
         "de": ("14. Dez., 24 Std.", "Bodenabfertigung von Aviation Services (FAST-CONFSAL)", "Angekündigt"),
         "pt": ("14 dez, 24 h", "Assistência em escala da Aviation Services (FAST-CONFSAL)", "Convocada")},
+    ("2026-12-17", "Air France cabin crew (UNSA PNC and SNPNC-FO unions)"): {
+        "it": ("17–26 dic", "Assistenti di volo di Air France (UNSA PNC e SNPNC-FO)", "Revocato: i sindacati hanno ritirato il preavviso il 12 dic"),
+        "de": ("17.–26. Dez.", "Flugbegleiter von Air France (Gewerkschaften UNSA PNC und SNPNC-FO)", "Abgesagt: die Gewerkschaften haben die Streikankündigung am 12. Dez. zurückgezogen"),
+        "pt": ("17–26 dez", "Tripulantes de cabine da Air France (UNSA PNC e SNPNC-FO)", "Desconvocada: os sindicatos levantaram o pré-aviso a 12 dez")},
+    ("2026-12-17", "Air France pilots (SPAF and SNPL unions)"): {
+        "it": ("17 dic 00:00 – 26 dic 23:59 (ora di Parigi)", "Piloti di Air France (SPAF e SNPL)", "Revocato: i sindacati hanno ritirato il preavviso il 12 dic"),
+        "de": ("17. Dez. 00:00 – 26. Dez. 23:59 (Pariser Zeit)", "Piloten von Air France (Gewerkschaften SPAF und SNPL)", "Abgesagt: die Gewerkschaften haben die Streikankündigung am 12. Dez. zurückgezogen"),
+        "pt": ("17 dez 00:00 – 26 dez 23:59 (hora de Paris)", "Pilotos da Air France (SPAF e SNPL)", "Desconvocada: os sindicatos levantaram o pré-aviso a 12 dez")},
     ("2026-12-15", "Air traffic control (ENAV) at Bologna (UILT-UIL)"): {
         "it": ("15 dic, 24 h", "Controllo del traffico aereo (ENAV) a Bologna (UILT-UIL)", "Proclamato"),
         "de": ("15. Dez., 24 Std.", "Flugsicherung (ENAV) in Bologna (UILT-UIL)", "Angekündigt"),
@@ -67,6 +83,10 @@ ROWS = {
         "it": ("19–23 dic", "Assistenti di volo di easyJet con base in Portogallo (SNPVAC)", "Revocato dal sindacato il 18 nov; possibili nuove azioni"),
         "de": ("19.–23. Dez.", "Kabinenpersonal von easyJet mit Basis in Portugal (SNPVAC)", "Von der Gewerkschaft am 18. Nov. abgesagt; neue Aktionen möglich"),
         "pt": ("19–23 dez", "Tripulantes de cabine da easyJet com base em Portugal (SNPVAC)", "Desconvocada pelo sindicato a 18 nov; pode haver novas ações")},
+    ("2026-12-27", "Ryanair and Groundlink ground handling staff in Portugal (SITAVA)"): {
+        "it": ("27–28 dic, 48 h", "Personale di terra (handling) di Ryanair e Groundlink in Portogallo (SITAVA)", "Proclamato dal sindacato l'11 dic; servizi minimi non ancora pubblicati"),
+        "de": ("27.–28. Dez., 48 Std.", "Bodenpersonal (Abfertigung) von Ryanair und Groundlink in Portugal (SITAVA)", "Am 11. Dez. von der Gewerkschaft angekündigt; Mindestdienste noch nicht veröffentlicht"),
+        "pt": ("27–28 dez, 48 h", "Pessoal de terra (handling) da Ryanair e da Groundlink em Portugal (SITAVA)", "Convocada pelo sindicato a 11 dez; serviços mínimos ainda não publicados")},
     ("2027-01-15", "Italian air traffic control (ENAV), national strike (UILT-UIL)"): {
         "it": ("15 gen 2027, 24 h", "Controllo del traffico aereo (ENAV), sciopero nazionale (UILT-UIL)", "Proclamato"),
         "de": ("15. Jan. 2027, 24 Std.", "Italienische Flugsicherung (ENAV), landesweiter Streik (UILT-UIL)", "Angekündigt"),
@@ -83,31 +103,31 @@ ROWS = {
 
 WHERE = {
     "it": {"Bilbao": "Bilbao (Spagna)", "Barcelona-El Prat": "Barcellona-El Prat", "Madrid-Barajas": "Madrid-Barajas",
-           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos":
-               "Jerez, A Coruña, Siviglia, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos (Spagna)",
+           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
+               "Jerez, A Coruña, Siviglia, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Spagna)",
            "Leeds Bradford (Reino Unido)": "Leeds Bradford (Regno Unito)", "Bari (Italia)": "Bari", "Toda Italia": "Tutta Italia",
            "Milán-Malpensa (Italia)": "Milano Malpensa", "Venecia (Italia)": "Venezia", "Pisa y Florencia (Italia)": "Pisa e Firenze",
            "Roma-Fiumicino (Italia)": "Roma Fiumicino", "Bolonia (Italia)": "Bologna", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Napoli, Bari, Milano Linate e Padova",
            "Lisboa, Oporto y Faro (Portugal)": "Lisbona, Porto e Faro (Portogallo)",
-           "Azores (Portugal)": "Azzorre (Portogallo)", "Toda Grecia": "Tutta la Grecia",
+           "Azores (Portugal)": "Azzorre (Portogallo)", "Portugal (bases de Ryanair)": "Portogallo (basi Ryanair)", "Toda Grecia": "Tutta la Grecia", "Francia (vuelos de Air France)": "Francia (voli Air France)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Tutta la Spagna: possibile impatto a terra e sui trasporti per l'aeroporto"},
     "de": {"Bilbao": "Bilbao (Spanien)", "Barcelona-El Prat": "Barcelona-El Prat", "Madrid-Barajas": "Madrid-Barajas",
-           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos":
-               "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos (Spanien)",
+           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
+               "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Spanien)",
            "Leeds Bradford (Reino Unido)": "Leeds Bradford (Vereinigtes Königreich)", "Bari (Italia)": "Bari (Italien)", "Toda Italia": "Ganz Italien",
            "Milán-Malpensa (Italia)": "Mailand-Malpensa (Italien)", "Venecia (Italia)": "Venedig (Italien)", "Pisa y Florencia (Italia)": "Pisa und Florenz (Italien)",
            "Roma-Fiumicino (Italia)": "Rom-Fiumicino (Italien)", "Bolonia (Italia)": "Bologna (Italien)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Neapel, Bari, Mailand-Linate und Padua (Italien)",
            "Lisboa, Oporto y Faro (Portugal)": "Lissabon, Porto und Faro (Portugal)",
-           "Azores (Portugal)": "Azoren (Portugal)", "Toda Grecia": "Ganz Griechenland",
+           "Azores (Portugal)": "Azoren (Portugal)", "Portugal (bases de Ryanair)": "Portugal (Ryanair-Basen)", "Toda Grecia": "Ganz Griechenland", "Francia (vuelos de Air France)": "Frankreich (Air-France-Flüge)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Ganz Spanien: mögliche Auswirkungen am Boden und auf die Anreise zum Flughafen"},
     "pt": {"Bilbao": "Bilbao (Espanha)", "Barcelona-El Prat": "Barcelona-El Prat (Espanha)", "Madrid-Barajas": "Madrid-Barajas (Espanha)",
-           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos":
-               "Jerez, Corunha, Sevilha, Vigo, Fuerteventura, Lanzarote, La Palma, El Hierro, Madrid-Cuatro Vientos (Espanha)",
+           "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
+               "Jerez, Corunha, Sevilha, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Espanha)",
            "Leeds Bradford (Reino Unido)": "Leeds Bradford (Reino Unido)", "Bari (Italia)": "Bari (Itália)", "Toda Italia": "Toda a Itália",
            "Milán-Malpensa (Italia)": "Milão-Malpensa (Itália)", "Venecia (Italia)": "Veneza (Itália)", "Pisa y Florencia (Italia)": "Pisa e Florença (Itália)",
            "Roma-Fiumicino (Italia)": "Roma-Fiumicino (Itália)", "Bolonia (Italia)": "Bolonha (Itália)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Nápoles, Bari, Milão-Linate e Pádua (Itália)",
            "Lisboa, Oporto y Faro (Portugal)": "Lisboa, Porto e Faro",
-           "Azores (Portugal)": "Açores", "Toda Grecia": "Toda a Grécia",
+           "Azores (Portugal)": "Açores", "Portugal (bases de Ryanair)": "Portugal (bases da Ryanair)", "Toda Grecia": "Toda a Grécia", "Francia (vuelos de Air France)": "França (voos da Air France)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Toda a Espanha: possível impacto em terra e no transporte para o aeroporto"},
 }
 
