@@ -5,11 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "2 de diciembre de 2026", "en": "2 December 2026", "iso": "2026-12-02"}
-UPDATED = {"es": "3 de diciembre de 2026", "en": "3 December 2026", "iso": "2026-12-03"}
-UPDATED = {"es": "4 de diciembre de 2026", "en": "4 December 2026", "iso": "2026-12-04"}
-UPDATED = {"es": "13 de diciembre de 2026", "en": "13 December 2026", "iso": "2026-12-13"}
-UPDATED = {"es": "11 de diciembre de 2026", "en": "11 December 2026", "iso": "2026-12-11"}
+UPDATED = {"es": "15 de diciembre de 2026", "en": "15 December 2026", "iso": "2026-12-15"}
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
 # Official sources only: Spain's Transport Ministry, Italy's Transport Ministry strike calendar (Osservatorio sui conflitti
 # sindacali), the union that called the strike (CCOO for 11-N, Unite for Leeds Bradford).
@@ -58,8 +54,6 @@ STRIKES = [
     ("2026-12-03", "3 dic – 7 ene 2027", "3 Dec – 7 Jan 2027", "Vigilantes de los filtros de seguridad (I-SEC, lote 4), huelga convocada por el comité con CSIF",
      "Security screening staff (I-SEC, lot 4), strike called by the works committee with CSIF",
      "Barcelona-El Prat", "airport", "Convocada; servicios mínimos aún sin publicar en fuente oficial", "Called; minimum services not yet published by an official source", SRC_CSIF_BCN),
-    ("2026-12-04", "4 dic, toda la jornada", "4 Dec, all day", "Huelga general en Italia (CUB, SGB, SI-COBAS y otros sindicatos de base), incluye el transporte aéreo", "General strike in Italy (CUB, SGB, SI-COBAS and other grassroots unions), air transport included",
-     "Toda Italia", "general", "Convocada; horario del sector aéreo aún no comunicado; vuelos garantizados de 7:00 a 10:00 y de 18:00 a 21:00", "Called; hours for aviation not yet announced; flights guaranteed 07:00–10:00 and 18:00–21:00", SRC_IT),
     ("2026-12-14", "14 dic, 24 h", "14 Dec, 24 h", "Handling de Aviation Services (FAST-CONFSAL)", "Aviation Services ground handling (FAST-CONFSAL)",
      "Roma-Fiumicino (Italia)", "airport", "Convocada", "Scheduled", SRC_IT),
     ("2026-12-15", "15 dic, 24 h", "15 Dec, 24 h", "Control aéreo (ENAV) en Bolonia (UILT-UIL)", "Air traffic control (ENAV) at Bologna (UILT-UIL)",

@@ -109,8 +109,7 @@ WHERE = {
            "Milán-Malpensa (Italia)": "Milano Malpensa", "Venecia (Italia)": "Venezia", "Pisa y Florencia (Italia)": "Pisa e Firenze",
            "Roma-Fiumicino (Italia)": "Roma Fiumicino", "Bolonia (Italia)": "Bologna", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Napoli, Bari, Milano Linate e Padova",
            "Lisboa, Oporto y Faro (Portugal)": "Lisbona, Porto e Faro (Portogallo)",
-           "Azores (Portugal)": "Azzorre (Portogallo)", "Toda Grecia": "Tutta la Grecia", "Francia (vuelos de Air France)": "Francia (voli Air France)",
-           "Azores (Portugal)": "Azzorre (Portogallo)", "Portugal (bases de Ryanair)": "Portogallo (basi Ryanair)", "Toda Grecia": "Tutta la Grecia",
+           "Azores (Portugal)": "Azzorre (Portogallo)", "Portugal (bases de Ryanair)": "Portogallo (basi Ryanair)", "Toda Grecia": "Tutta la Grecia", "Francia (vuelos de Air France)": "Francia (voli Air France)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Tutta la Spagna: possibile impatto a terra e sui trasporti per l'aeroporto"},
     "de": {"Bilbao": "Bilbao (Spanien)", "Barcelona-El Prat": "Barcelona-El Prat", "Madrid-Barajas": "Madrid-Barajas",
            "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
@@ -119,8 +118,7 @@ WHERE = {
            "Milán-Malpensa (Italia)": "Mailand-Malpensa (Italien)", "Venecia (Italia)": "Venedig (Italien)", "Pisa y Florencia (Italia)": "Pisa und Florenz (Italien)",
            "Roma-Fiumicino (Italia)": "Rom-Fiumicino (Italien)", "Bolonia (Italia)": "Bologna (Italien)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Neapel, Bari, Mailand-Linate und Padua (Italien)",
            "Lisboa, Oporto y Faro (Portugal)": "Lissabon, Porto und Faro (Portugal)",
-           "Azores (Portugal)": "Azoren (Portugal)", "Toda Grecia": "Ganz Griechenland", "Francia (vuelos de Air France)": "Frankreich (Air-France-Flüge)",
-           "Azores (Portugal)": "Azoren (Portugal)", "Portugal (bases de Ryanair)": "Portugal (Ryanair-Basen)", "Toda Grecia": "Ganz Griechenland",
+           "Azores (Portugal)": "Azoren (Portugal)", "Portugal (bases de Ryanair)": "Portugal (Ryanair-Basen)", "Toda Grecia": "Ganz Griechenland", "Francia (vuelos de Air France)": "Frankreich (Air-France-Flüge)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Ganz Spanien: mögliche Auswirkungen am Boden und auf die Anreise zum Flughafen"},
     "pt": {"Bilbao": "Bilbao (Espanha)", "Barcelona-El Prat": "Barcelona-El Prat (Espanha)", "Madrid-Barajas": "Madrid-Barajas (Espanha)",
            "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
@@ -129,8 +127,7 @@ WHERE = {
            "Milán-Malpensa (Italia)": "Milão-Malpensa (Itália)", "Venecia (Italia)": "Veneza (Itália)", "Pisa y Florencia (Italia)": "Pisa e Florença (Itália)",
            "Roma-Fiumicino (Italia)": "Roma-Fiumicino (Itália)", "Bolonia (Italia)": "Bolonha (Itália)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Nápoles, Bari, Milão-Linate e Pádua (Itália)",
            "Lisboa, Oporto y Faro (Portugal)": "Lisboa, Porto e Faro",
-           "Azores (Portugal)": "Açores", "Toda Grecia": "Toda a Grécia", "Francia (vuelos de Air France)": "França (voos da Air France)",
-           "Azores (Portugal)": "Açores", "Portugal (bases de Ryanair)": "Portugal (bases da Ryanair)", "Toda Grecia": "Toda a Grécia",
+           "Azores (Portugal)": "Açores", "Portugal (bases de Ryanair)": "Portugal (bases da Ryanair)", "Toda Grecia": "Toda a Grécia", "Francia (vuelos de Air France)": "França (voos da Air France)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Toda a Espanha: possível impacto em terra e no transporte para o aeroporto"},
 }
 
