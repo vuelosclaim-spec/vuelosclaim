@@ -14,11 +14,13 @@ SRC_GEN = "https://huelga.ccoo.es/"
 # December: Portugal's labour ministry (DGERT) minimum-services order for the easyJet cabin crew strike.
 SRC_DGERT = "https://www.dgert.gov.pt/despacho-sm-n-o-51-25-09-easyjet_snpvac-greve-de-3-a-6-de-outubro-e-de-19-a-23-dezembro"
 SRC_SATA = "https://www.azoresairlines.pt/en/handling_strike_contingency-plan"
-# El Prat security filters (I-SEC): notice of the strike by the union that called it (CSIF, 26 Nov 2026).
-SRC_CSIF_BCN = "https://www.csif.es/es/articulo/cataluna/general/100896"
+# El Prat security filters (I-SEC): notice of the strike by the union that called it (CSIF, 3 Dec 2026).
+SRC_CSIF_BCN = "https://www.csif.es/es/articulo/cataluna/general/101283"
 SRC_SNPNC = "https://snpnc.org/ics-nos-specificites-enfin-reconnues-nous-levons-le-preavis/"
 SRC_SPAF = "https://syndicatspaf.com/wp-content/uploads/2026/12/Preavis-de-greve-du-SPAF-%E2%80%93-Defendons-nos-indemnites-de-fin-de-carriere-Mobilisation-du-17-au-26-decembre-2026_compressed.pdf"
 SRC_SITAVA = "https://www.sitava.pt/press_page/20/ryanair"  # SITAVA (union that called it), communiqué no. 3 of 11 Dec 2026
+# Argentina: the union that called the strike (ATE, 9 Dec 2026). ATE says 15–31 Dec; its secretary general put the start back to 17 Dec (press, 14 Dec).
+SRC_ATE = "https://ate.org.ar/261208-paro-aeropuertos/"
 SRC_LBA = "https://www.unitetheunion.org/news-events/news/2026/october/leeds-bradford-airport-strikes-suspended-for-talks"
 
 # date_sort, ES when, EN when, ES what, EN what, where, kind(airline|atc|airport|general), status ES, status EN, source[, (guide ES, guide EN)]
@@ -29,8 +31,8 @@ STRIKES = [
      "Barcelona-El Prat", "airport", "Con servicios mínimos hasta el 30 nov; sin prórroga publicada", "Minimum services until 30 Nov; no extension published", SRC_MIN),
     ("2026-10-01", "Hasta el 31 ene 2027 (lun, jue, vie, sáb, dom)", "Until 31 Jan 2027 (Mon, Thu, Fri, Sat, Sun)", "Sistema de equipajes de Barajas (Outsmart), paros de 05:00–07:00 y 13:00–15:00",
      "Barajas baggage system (Outsmart), stoppages 05:00–07:00 and 13:00–15:00", "Madrid-Barajas", "airport", "Con servicios mínimos (prorrogados hasta el 31 ene 2027)", "Minimum services set (extended to 31 Jan 2027)", SRC_MIN),
-    ("2026-11-25", "Desde el 25 nov (23:00), indefinida, toda la jornada", "From 25 Nov (23:00), open-ended, all day", "Limpieza de las terminales T1, T2 y T3 (Serveo), comité de empresa",
-     "Cleaning staff at terminals T1, T2 and T3 (Serveo), works council", "Madrid-Barajas", "airport", "Con servicios mínimos", "Minimum services set", SRC_MIN),
+    ("2026-11-25", "Desde el 25 nov (23:00)", "From 25 Nov (23:00)", "Limpieza de las terminales T1, T2 y T3 (Serveo), comité de empresa",
+     "Cleaning staff at terminals T1, T2 and T3 (Serveo), works council", "Madrid-Barajas", "airport", "Desconvocada el 26 nov tras un preacuerdo con Serveo, según el sindicato USO", "Called off on 26 Nov after a preliminary deal with Serveo, according to the USO union", SRC_MIN),
     ("2026-11-17", "17–20 nov, toda la jornada", "17–20 Nov, all day", "Limpieza del aeropuerto (huelga del sector de limpieza de Bizkaia, ELA)", "Airport cleaning staff (Bizkaia cleaning sector strike, ELA union)",
      "Bilbao", "airport", "Con servicios mínimos", "Minimum services set", SRC_MIN),
     ("2026-11-20", "20 nov, toda la jornada", "20 Nov, all day", "Huelga general en Italia (CGIL)", "General strike in Italy (CGIL union)",
@@ -51,7 +53,7 @@ STRIKES = [
      "Azores (Portugal)", "airport", "Convocada; SATA permite cambiar el vuelo sin coste", "Called; SATA allows free rebooking", SRC_SATA),
     ("2026-12-04", "4 dic, 00:00–23:59", "4 Dec, 00:00–23:59", "Huelga general en Italia (CUB, SGB, SI-COBAS y otros sindicatos de base), incluye el transporte aéreo", "General strike in Italy (CUB, SGB, SI-COBAS and other grassroots unions), air transport included",
      "Toda Italia", "general", "Convocada; ENAC confirma 24 h en el transporte aéreo; garantizados los vuelos con salida de 7:00 a 10:00 y de 18:00 a 21:00 y los intercontinentales de llegada", "Called; ENAC confirms 24 h for air transport; flights departing 07:00–10:00 and 18:00–21:00 and incoming long-haul flights are guaranteed", "https://www.enac.gov.it/app/uploads/2026/11/Comunicazione-Sciopero-generale-del-4-dicembre-2026-24-ore-Handling.pdf"),
-    ("2026-12-03", "3 dic – 7 ene 2027", "3 Dec – 7 Jan 2027", "Vigilantes de los filtros de seguridad (I-SEC, lote 4), huelga convocada por el comité con CSIF",
+    ("2026-12-04", "4 dic – 7 ene 2027", "4 Dec – 7 Jan 2027", "Vigilantes de los filtros de seguridad (I-SEC, lote 4), huelga convocada por el comité con CSIF",
      "Security screening staff (I-SEC, lot 4), strike called by the works committee with CSIF",
      "Barcelona-El Prat", "airport", "Convocada; servicios mínimos aún sin publicar en fuente oficial", "Called; minimum services not yet published by an official source", SRC_CSIF_BCN),
     ("2026-12-14", "14 dic, 24 h", "14 Dec, 24 h", "Handling de Aviation Services (FAST-CONFSAL)", "Aviation Services ground handling (FAST-CONFSAL)",
@@ -64,6 +66,9 @@ STRIKES = [
      "Francia (vuelos de Air France)", "airline", "Desconvocada: los sindicatos levantaron el preaviso el 12 dic", "Called off: the unions lifted the strike notice on 12 Dec", SRC_SNPNC),
     ("2026-12-17", "17 dic 00:00 – 26 dic 23:59 (hora de París)", "17 Dec 00:00 – 26 Dec 23:59 (Paris time)", "Pilotos de Air France (SPAF y SNPL)", "Air France pilots (SPAF and SNPL unions)",
      "Francia (vuelos de Air France)", "airline", "Desconvocada: SPAF y SNPL levantaron el preaviso el 12 dic", "Called off: SPAF and SNPL lifted the strike notice on 12 Dec", SRC_SPAF),
+    ("2026-12-17", "17–31 dic", "17–31 Dec", "Personal de la autoridad de aviación civil argentina (ANAC), sindicato ATE: guiado de aviones en tierra, bomberos e inspección",
+     "Argentine civil aviation authority (ANAC) staff, ATE union: aircraft marshalling, fire crews and inspection",
+     "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)", "airport", "Convocada por el sindicato desde el 15 dic y aplazada al 17, según la prensa argentina; aún no hemos encontrado una lista de vuelos afectados", "Called by the union from 15 Dec and put back to 17 Dec, according to the Argentine press; we have not yet found a list of affected flights", SRC_ATE),
     ("2026-12-19", "19–23 dic", "19–23 Dec", "Tripulantes de cabina de easyJet con base en Portugal (SNPVAC)", "easyJet cabin crew based in Portugal (SNPVAC)",
      "Lisboa, Oporto y Faro (Portugal)", "airline", "Desconvocada por el sindicato el 18 nov; puede convocar nuevas acciones", "Called off by the union on 18 Nov; it may call new action", SRC_DGERT,
      ("/huelga-easyjet-portugal-diciembre/", "/en/easyjet-portugal-strike-december/")),
@@ -91,6 +96,7 @@ WHERE_EN = {
     "Azores (Portugal)": "Azores (Portugal)",
     "Portugal (bases de Ryanair)": "Portugal (Ryanair bases)",
     "Toda Grecia": "All of Greece",
+    "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentina (24 airports, including Ezeiza and Aeroparque)",
     "Francia (vuelos de Air France)": "France (Air France flights)",
     "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "All of Spain: possible impact on ground services and transport to the airport",
 }
