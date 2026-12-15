@@ -10,6 +10,7 @@ R261 = {"es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32004R0
         "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261"}
 DOT_REFUND = "https://www.transportation.gov/briefing-room/what-airline-passengers-need-know-about-dots-automatic-refund-rule"
 CURIA_2021 = "https://curia.europa.eu/juris/liste.jsf?num=C-146/20"
+CURIA_ASH = "https://curia.europa.eu/juris/liste.jsf?num=C-12/11"
 
 # Equipaje de mano, comprobado el 16-11-2026 en la web oficial de cada aerolínea.
 # (nombre, gratis bajo el asiento (cm), maleta de cabina (cm, kg), cuándo incluye la maleta ES, EN, fuente)
@@ -323,6 +324,7 @@ NAVIDAD2 = [
     ("¿Me devuelven el dinero si mi aerolínea deja de volar?", "Tienes derecho al reembolso en 7 días o a un vuelo alternativo según el Reglamento 261/2004. Si la aerolínea no paga, reclama por escrito, pregunta a tu banco por el contracargo si pagaste con tarjeta y, si se declara el concurso de acreedores, comunica tu crédito a la administración concursal."),
     ("¿También me corresponde compensación?", "Si te avisan con menos de 14 días y no hay circunstancias extraordinarias, pueden corresponderte 250, 400 o 600 € por pasajero según la distancia. Cobrarla depende de la situación de la aerolínea."),
     ("¿Y si el billete lo compré en una agencia?", "Reclama también a la agencia. Si era un viaje combinado (vuelo más hotel, por ejemplo), el organizador del viaje responde de que se preste."),
+    ("¿Qué pasa con mis vuelos de Norse Atlantic?", "Norse Atlantic anunció el 27 de noviembre de 2026 que su filial operadora noruega, Norse Atlantic Airways AS, pide la quiebra ante el tribunal de Agder: todos sus vuelos están cancelados y ha dejado de vender billetes. Los pasajeros deberán dirigir su reclamación al administrador concursal que nombre el tribunal; si pagaste con tarjeta, pregunta también a tu banco por el contracargo y revisa tu seguro de viaje. Es una aerolínea noruega y Noruega aplica el Reglamento 261/2004 por el Acuerdo EEE: si tu vuelo sale de la UE, de Noruega o del Reino Unido (allí rige la norma británica equivalente), o llega a la UE o a Noruega con Norse, tienes derecho a elegir entre el reembolso en 7 días o un vuelo alternativo y, si te avisan con menos de 14 días, puede corresponderte compensación. Reclama por escrito y guarda todo."),
    ],
   },
   "en": {
@@ -348,6 +350,125 @@ NAVIDAD2 = [
     ("Will I get my money back if my airline stops flying?", "You're entitled to a refund within 7 days or an alternative flight under Regulation 261/2004. If the airline doesn't pay, claim in writing, ask your bank about a chargeback if you paid by card and, if insolvency proceedings are opened, submit your claim to the insolvency administrator."),
     ("Am I also owed compensation?", "If you're told less than 14 days ahead and there are no extraordinary circumstances, you may be owed €250, €400 or €600 per passenger depending on distance. Getting paid depends on the airline's situation."),
     ("What if I booked through an agency?", "Claim from the agency too. If it was a package (flight plus hotel, for example), the tour organiser is responsible for the trip being provided."),
+    ("What about my Norse Atlantic flights?", "On 27 November 2026 Norse Atlantic announced that its Norwegian operating subsidiary, Norse Atlantic Airways AS, is filing for bankruptcy with the Agder District Court: all its flights are cancelled and ticket sales have stopped. Passengers will have to claim from the bankruptcy trustee the court appoints; if you paid by card, also ask your bank about a chargeback and check your travel insurance. It is a Norwegian airline, and Norway applies Regulation 261/2004 under the EEA Agreement: if your flight departs the EU, Norway or the UK (where the equivalent UK rules apply), or arrives in the EU or Norway on Norse, you can choose between a refund within 7 days or an alternative flight and, if you were told less than 14 days ahead, you may be owed compensation. Claim in writing and keep everything."),
+   ],
+  },
+ },
+ {"paths": {"es": "/vuelo-cancelado-conflicto-cierre-espacio-aereo/", "en": "/en/flight-cancelled-conflict-airspace-closure/"},
+  "es": {
+   "title": "Vuelo cancelado por un conflicto o cierre del espacio aéreo",
+   "desc": "Tu vuelo se cancela por un conflicto armado, ataques o cierre del espacio aéreo, como en el Golfo: reembolso, otro vuelo, asistencia y cuándo hay compensación.",
+   "h1": "Vuelo cancelado por un conflicto o un cierre del espacio aéreo: qué te corresponde",
+   "lead": "En noviembre de 2026, los ataques en Arabia Saudí y en el Golfo han llevado a varias aerolíneas, también europeas, a suspender rutas a la región durante semanas. Si tu vuelo se cancela por un conflicto armado, por riesgos de seguridad o porque se cierra el espacio aéreo, la aerolínea normalmente no te debe compensación, pero sí el reembolso o un vuelo alternativo y, mientras esperas, asistencia.",
+   "body": f"""<h2>Qué te corresponde</h2>
+<ul><li><strong>Reembolso u otro vuelo</strong>: si tu vuelo sale de la UE, o llega a la UE con una aerolínea europea, tienes derecho a elegir entre el reembolso del billete en 7 días o un transporte alternativo hasta tu destino lo antes posible, en condiciones de transporte comparables (arts. 5 y 8 del <a href="{R261["es"]}" rel="noopener">Reglamento (CE) 261/2004</a>). Este derecho no depende de la causa de la cancelación.</li>
+<li><strong>Asistencia</strong>: si te quedas esperando un vuelo alternativo, la aerolínea te debe comida, bebida y, si hace falta, hotel y traslados (art. 9). Tampoco depende de la causa.</li>
+<li><strong>Compensación (250, 400 o 600 €)</strong>: normalmente <strong>no</strong>. El reglamento cita la inestabilidad política y los riesgos de seguridad entre las circunstancias extraordinarias (considerando 14), y la aerolínea queda exenta si demuestra que la cancelación se debe a ellas y que no podía evitarla con medidas razonables (art. 5.3).</li></ul>
+<h2>Cuándo sí puede corresponderte compensación</h2>
+<ul><li>Si la aerolínea cancela tu vuelo por motivos comerciales (pocas reservas, cambio de programación) aunque el espacio aéreo esté abierto, y te avisa con menos de 14 días de antelación (art. 5.1.c).</li>
+<li>Si tu vuelo no pasaba por la zona afectada y la aerolínea lo cancela para recolocar aviones o tripulaciones: debe demostrar que la causa extraordinaria afectó a ese vuelo concreto.</li></ul>
+<h2>Si estás fuera de la UE</h2>
+<p>El reglamento no protege un vuelo que sale de fuera de la UE con una aerolínea no europea (por ejemplo, una aerolínea del Golfo que vuela hacia España). En ese caso, mira las condiciones de tu billete y las normas del país de salida, y pide a la aerolínea el reembolso o el cambio de vuelo por escrito.</p>
+<h2>Qué hacer, paso a paso</h2>
+<ol><li><strong>Guarda todo</strong>: reserva, el aviso de cancelación (con su fecha) y los tickets de lo que pagues (hotel, comida, otro billete).</li>
+<li><strong>Elige por escrito</strong> entre reembolso y vuelo alternativo. Si la aerolínea no te ofrece alternativa y compras otro billete, reclama después lo que pagaste.</li>
+<li><strong>Si te avisaron con menos de 14 días</strong> y crees que la causa no fue el conflicto, <a href="/">calcula gratis cuánto te corresponde</a> y genera la carta.</li>
+<li><strong>Si compraste un paquete</strong> (vuelo más hotel), reclama también al organizador del viaje.</li>
+<li><strong>Si en un mes no te responden</strong> o no estás de acuerdo, puedes reclamar gratis ante la <a href="https://www.seguridadaerea.gob.es/index.php/es/ambitos/derechos-de-los-pasajeros/inicia-tu-reclamacion-con-aesa" rel="noopener">Agencia Estatal de Seguridad Aérea (AESA)</a>.</li></ol>
+<h2>Ejemplo</h2>
+<p>Caso hipotético: tienes un vuelo de una aerolínea europea de Fráncfort a Riad y la aerolínea lo cancela por los ataques en la zona. Tienes derecho a elegir entre el reembolso en 7 días o que te lleven a tu destino lo antes posible, y a asistencia mientras esperas. La compensación, en principio, no te corresponde, porque la cancelación se debe a un riesgo de seguridad que la aerolínea no controla.</p>
+<p>Consulta también qué son las <a href="/circunstancias-extraordinarias-vuelo/">circunstancias extraordinarias</a> y <a href="/vuelo-cancelado-que-hacer/">qué hacer si te cancelan un vuelo</a>.</p>""",
+   "faq": [
+    ("¿Me devuelven el dinero si cancelan mi vuelo por una guerra o un cierre del espacio aéreo?", "Sí. Si el vuelo está protegido por el Reglamento 261/2004, tienes derecho a elegir entre el reembolso en 7 días o un vuelo alternativo, sea cual sea la causa de la cancelación."),
+    ("¿Tengo derecho a compensación?", "Normalmente no: la inestabilidad política y los riesgos de seguridad son circunstancias extraordinarias. Puede corresponderte si la aerolínea cancela por motivos comerciales y te avisa con menos de 14 días."),
+    ("¿Y si la aerolínea desvía el vuelo y llega tarde?", "Un desvío por un espacio aéreo cerrado también suele ser una circunstancia extraordinaria, así que no da derecho a compensación por retraso, aunque sí a asistencia mientras esperas."),
+   ],
+  },
+  "en": {
+   "title": "Flight cancelled due to conflict or airspace closure",
+   "desc": "Your flight is cancelled because of armed conflict, attacks or an airspace closure, as in the Gulf: refund, rerouting, care and when compensation applies.",
+   "h1": "Flight cancelled due to conflict or an airspace closure: what you're owed",
+   "lead": "In November 2026, attacks in Saudi Arabia and the Gulf led several airlines, European ones included, to suspend routes to the region for weeks. If your flight is cancelled because of armed conflict, security risks or a closed airspace, the airline usually doesn't owe you compensation, but it does owe you a refund or an alternative flight and, while you wait, care.",
+   "body": f"""<h2>What you're owed</h2>
+<ul><li><strong>Refund or another flight</strong>: if your flight departs the EU, or arrives in the EU on a European airline, you can choose between a refund within 7 days or rerouting to your destination as soon as possible, under comparable transport conditions (Arts. 5 and 8 of <a href="{R261["en"]}" rel="noopener">Regulation (EC) 261/2004</a>). This right doesn't depend on why the flight was cancelled.</li>
+<li><strong>Care</strong>: if you're left waiting for an alternative flight, the airline owes you meals, drinks and, if needed, a hotel and transfers (Art. 9). This doesn't depend on the cause either.</li>
+<li><strong>Compensation (€250, €400 or €600)</strong>: usually <strong>not</strong>. The regulation lists political instability and security risks among extraordinary circumstances (recital 14), and the airline is exempt if it proves the cancellation was caused by them and couldn't have been avoided with reasonable measures (Art. 5(3)).</li></ul>
+<h2>When you may still be owed compensation</h2>
+<ul><li>If the airline cancels your flight for commercial reasons (low bookings, schedule changes) even though the airspace is open, and tells you less than 14 days in advance (Art. 5(1)(c)).</li>
+<li>If your flight didn't cross the affected area and the airline cancels it to reposition aircraft or crews: it has to prove that the extraordinary circumstance affected that specific flight.</li></ul>
+<h2>If you're outside the EU</h2>
+<p>The regulation doesn't cover a flight departing from outside the EU on a non-European airline (for example, a Gulf airline flying to Spain). In that case, check your ticket conditions and the rules of the departure country, and ask the airline in writing for a refund or rebooking.</p>
+<h2>What to do, step by step</h2>
+<ol><li><strong>Keep everything</strong>: booking, the cancellation notice (with its date) and receipts for anything you pay for (hotel, meals, a new ticket).</li>
+<li><strong>Choose in writing</strong> between a refund and an alternative flight. If the airline offers no alternative and you buy another ticket, claim back what you paid afterwards.</li>
+<li><strong>If you were told less than 14 days ahead</strong> and you think the conflict wasn't the cause, <a href="/en/">check for free what you're owed</a> and generate the letter.</li>
+<li><strong>If you booked a package</strong> (flight plus hotel), claim from the tour organiser too.</li>
+<li><strong>If there's no reply within a month</strong> or you disagree, you can complain free of charge to Spain's <a href="https://www.seguridadaerea.gob.es/index.php/es/ambitos/derechos-de-los-pasajeros/inicia-tu-reclamacion-con-aesa" rel="noopener">aviation safety agency (AESA)</a> or the national enforcement body of the country you departed from.</li></ol>
+<h2>Example</h2>
+<p>Hypothetical case: you're booked on a European airline from Frankfurt to Riyadh and the airline cancels it because of the attacks in the area. You can choose a refund within 7 days or to be taken to your destination as soon as possible, and you're owed care while you wait. Compensation is in principle not owed, because the cancellation is due to a security risk outside the airline's control.</p>
+<p>See also what counts as <a href="/en/extraordinary-circumstances-flight-delay/">extraordinary circumstances</a> and <a href="/en/flight-cancelled-what-to-do/">what to do if your flight is cancelled</a>.</p>""",
+   "faq": [
+    ("Will I get my money back if my flight is cancelled because of a war or an airspace closure?", "Yes. If the flight is covered by Regulation 261/2004, you can choose between a refund within 7 days or an alternative flight, whatever the cause of the cancellation."),
+    ("Am I owed compensation?", "Usually not: political instability and security risks are extraordinary circumstances. You may be owed it if the airline cancels for commercial reasons and tells you less than 14 days ahead."),
+    ("What if the airline diverts the flight and I arrive late?", "A diversion around closed airspace is usually an extraordinary circumstance too, so it doesn't give a right to delay compensation, though you're still owed care while you wait."),
+   ],
+  },
+ },
+ {"paths": {"es": "/vuelo-cancelado-mal-tiempo-nieve-niebla/", "en": "/en/flight-cancelled-bad-weather-snow-fog/"},
+  "es": {
+   "title": "Vuelo cancelado por mal tiempo (nieve, niebla, tormenta): tus derechos",
+   "desc": "Vuelo cancelado o retrasado por nieve, niebla o tormenta: qué te debe la aerolínea aunque no haya compensación (hotel, comida, reembolso) y cuándo sí la hay.",
+   "h1": "Vuelo cancelado o retrasado por mal tiempo: qué te corresponde",
+   "lead": "En invierno, la niebla, la nieve y el hielo obligan a cancelar o retrasar vuelos en aeropuertos de toda Europa. El mal tiempo suele librar a la aerolínea de pagar la compensación, pero no de cuidarte ni de llevarte a tu destino o devolverte el dinero.",
+   "body": f"""<h2>Lo que te deben siempre, haga el tiempo que haga</h2>
+<ul><li><strong>Reembolso u otro vuelo</strong>: si te cancelan el vuelo, puedes elegir entre la devolución del billete en 7 días o un vuelo alternativo lo antes posible o en la fecha que prefieras (art. 8 del <a href="{R261["es"]}" rel="noopener">Reglamento (CE) 261/2004</a>).</li>
+<li><strong>Asistencia mientras esperas</strong>: comida y bebida suficientes según la espera, hotel si tienes que pasar la noche, el traslado entre el aeropuerto y el hotel y dos llamadas o correos (art. 9). Si el retraso es de 2, 3 o 4 horas o más (según la distancia del vuelo), también te corresponde la asistencia aunque no te cancelen (art. 6).</li>
+<li>La asistencia no tiene un límite de días ni de importe: el Tribunal de Justicia de la UE lo confirmó con el cierre del espacio aéreo por la nube de ceniza volcánica de 2010 (<a href="{CURIA_ASH}" rel="noopener">asunto C-12/11</a>).</li></ul>
+<h2>¿Y la compensación de 250 a 600 €?</h2>
+<p>Normalmente no: unas condiciones meteorológicas incompatibles con la realización del vuelo son una <a href="/circunstancias-extraordinarias-vuelo/">circunstancia extraordinaria</a> (considerando 14 y art. 5.3 del reglamento). Pero no basta con que haga mal tiempo: la aerolínea tiene que demostrar que fue el tiempo lo que impidió <strong>tu</strong> vuelo y que tomó todas las medidas razonables para evitarlo. Puede que te corresponda la compensación si:</p>
+<ul><li>otros vuelos salieron con normalidad del mismo aeropuerto a esa hora y el tuyo no;</li>
+<li>el tiempo ya había mejorado y el retraso se debe a falta de tripulación o de aviones de la propia aerolínea;</li>
+<li>la aerolínea no te da ningún motivo concreto o el que da no coincide con lo que pasó.</li></ul>
+<h2>Si no te ayudan en el aeropuerto</h2>
+<p>Si la aerolínea no te da comida u hotel, puedes pagarlo tú dentro de lo razonable y reclamarle después el importe. Guarda todos los tickets y facturas.</p>
+<h2>Qué hacer</h2>
+<ol><li>Guarda la tarjeta de embarque, el aviso de cancelación o retraso y los tickets de lo que pagues.</li>
+<li>Pide por escrito el motivo exacto de la cancelación o del retraso.</li>
+<li>Elige reembolso u otro vuelo; si te ofrecen un bono, no tienes obligación de aceptarlo.</li>
+<li><a href="/">Calcula gratis si te corresponde compensación</a> y genera la carta para reclamar tú mismo; también puedes ver <a href="/vuelo-cancelado-que-hacer/">qué hacer si te cancelan el vuelo</a>.</li></ol>""",
+   "faq": [
+    ("¿Me compensan si me cancelan el vuelo por nieve o niebla?", "Normalmente no, porque el mal tiempo que impide volar con seguridad es una circunstancia extraordinaria. Pero tienes derecho igualmente al reembolso o a otro vuelo y a la asistencia (comida, hotel) mientras esperas."),
+    ("¿Tiene que pagarme el hotel la aerolínea si el vuelo se cancela por una tormenta?", "Sí. Si el vuelo entra en el reglamento 261/2004 y tienes que pasar la noche, la aerolínea te debe el hotel y el traslado, aunque la causa sea el tiempo."),
+    ("¿Y si otros vuelos salieron y el mío no?", "Pide por escrito el motivo. Si el tiempo permitía volar y la cancelación se debe a la organización de la aerolínea, puede corresponderte la compensación de 250 a 600 €."),
+    ("¿A qué vuelos se aplican estos derechos?", "A los que salen de un aeropuerto de la UE con cualquier aerolínea y a los que llegan a la UE con una aerolínea europea (art. 3 del reglamento)."),
+   ],
+  },
+  "en": {
+   "title": "Flight cancelled due to bad weather (snow, fog, storms): your rights",
+   "desc": "Flight cancelled or delayed by snow, fog or storms: what the airline owes you even without compensation (hotel, meals, refund) and when compensation is due.",
+   "h1": "Flight cancelled or delayed by bad weather: what you're owed",
+   "lead": "In winter, fog, snow and ice force cancellations and delays at airports across Europe. Bad weather usually lets the airline off paying compensation, but not off looking after you and getting you to your destination or refunding you.",
+   "body": f"""<h2>What you're always owed, whatever the weather</h2>
+<ul><li><strong>Refund or another flight</strong>: if your flight is cancelled, you can choose a refund within 7 days or an alternative flight as soon as possible or on a date that suits you (Art. 8 of <a href="{R261["en"]}" rel="noopener">Regulation (EC) 261/2004</a>).</li>
+<li><strong>Care while you wait</strong>: meals and refreshments in proportion to the wait, a hotel if you have to stay overnight, transport between the airport and the hotel, and two phone calls or emails (Art. 9). If the delay is 2, 3 or 4 hours or more (depending on the flight distance), you're owed care even if the flight isn't cancelled (Art. 6).</li>
+<li>Care has no limit in days or amount: the EU Court of Justice confirmed this after the 2010 volcanic ash airspace closures (<a href="{CURIA_ASH}" rel="noopener">case C-12/11</a>).</li></ul>
+<h2>What about €250–600 compensation?</h2>
+<p>Normally not: weather conditions incompatible with operating the flight are <a href="/en/extraordinary-circumstances-flight-delay/">extraordinary circumstances</a> (recital 14 and Art. 5(3) of the Regulation). But bad weather alone isn't enough: the airline must show the weather is what stopped <strong>your</strong> flight and that it took all reasonable measures to avoid it. You may be owed compensation if:</p>
+<ul><li>other flights left the same airport normally at that time and yours didn't;</li>
+<li>the weather had already improved and the delay is down to the airline's own lack of crew or aircraft;</li>
+<li>the airline gives no specific reason, or the reason doesn't match what happened.</li></ul>
+<h2>If nobody helps you at the airport</h2>
+<p>If the airline doesn't provide meals or a hotel, you can pay for reasonable costs yourself and claim them back afterwards. Keep every receipt.</p>
+<h2>What to do</h2>
+<ol><li>Keep your boarding pass, the cancellation or delay notice and receipts for anything you pay for.</li>
+<li>Ask the airline in writing for the exact reason for the cancellation or delay.</li>
+<li>Choose a refund or another flight; you don't have to accept a voucher.</li>
+<li><a href="/en/">Check for free whether you're owed compensation</a> and generate a letter to claim yourself, or read <a href="/en/flight-cancelled-what-to-do/">what to do if your flight is cancelled</a>.</li></ol>""",
+   "faq": [
+    ("Am I compensated if my flight is cancelled because of snow or fog?", "Normally not, because weather that makes flying unsafe is an extraordinary circumstance. But you're still entitled to a refund or another flight and to care (meals, hotel) while you wait."),
+    ("Does the airline have to pay for my hotel if a storm cancels my flight?", "Yes. If your flight is covered by Regulation 261/2004 and you have to stay overnight, the airline owes you a hotel and transport to it, even when the cause is the weather."),
+    ("What if other flights left and mine didn't?", "Ask for the reason in writing. If the weather allowed flying and the cancellation is down to the airline's own operations, you may be owed €250–600 compensation."),
+    ("Which flights do these rights cover?", "Flights departing an EU airport on any airline, and flights arriving in the EU on a European airline (Art. 3 of the Regulation)."),
    ],
   },
  },
