@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "16 de diciembre de 2026", "en": "16 December 2026", "iso": "2026-12-16"}
+UPDATED = {"es": "18 de diciembre de 2026", "en": "18 December 2026", "iso": "2026-12-18"}
 # Aer Lingus: the union that called the strike (Fórsa, 16 Dec 2026). It gives both dates and the hours of the 26th; the hours of the 23rd come from the press.
 SRC_FORSA = "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/"
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
@@ -70,9 +70,9 @@ STRIKES = [
      "Lisboa, Oporto y Faro (Portugal)", "airline", "Desconvocada por el sindicato el 18 nov; puede convocar nuevas acciones", "Called off by the union on 18 Nov; it may call new action", SRC_DGERT,
      ("/huelga-easyjet-portugal-diciembre/", "/en/easyjet-portugal-strike-december/")),
     ("2026-12-23", "23 dic, 5:00–17:00 (hora de Irlanda)", "23 Dec, 05:00–17:00 (Irish time)", "Tripulantes de cabina y personal de oficinas de Aer Lingus (Fórsa), 12 horas; trabajo a reglamento desde ese día", "Aer Lingus cabin crew and office staff (Fórsa), 12 hours; work-to-rule from this day",
-     "Irlanda (vuelos de Aer Lingus)", "airline", "Convocada por el sindicato; horario según la prensa irlandesa; el sindicato la suspendería si hay acuerdo por escrito", "Called by the union; hours according to the Irish press; the union would suspend it if there is a written agreement", SRC_FORSA),
+     "Irlanda (vuelos de Aer Lingus)", "airline", "Desconvocada: Fórsa la retiró el 18 dic tras un acuerdo en la WRC, según la prensa irlandesa", "Called off: Fórsa withdrew it on 18 Dec after an agreement at the WRC, according to the Irish press", SRC_FORSA),
     ("2026-12-26", "26 dic, 5:00–19:00 (hora de Irlanda)", "26 Dec, 05:00–19:00 (Irish time)", "Tripulantes de cabina y personal de oficinas de Aer Lingus (Fórsa), 14 horas", "Aer Lingus cabin crew and office staff (Fórsa), 14 hours",
-     "Irlanda (vuelos de Aer Lingus)", "airline", "Convocada por el sindicato el 16 dic; la suspendería si hay acuerdo por escrito", "Called by the union on 16 Dec; it would suspend it if there is a written agreement", SRC_FORSA),
+     "Irlanda (vuelos de Aer Lingus)", "airline", "Desconvocada: Fórsa la retiró el 18 dic tras un acuerdo en la WRC, según la prensa irlandesa", "Called off: Fórsa withdrew it on 18 Dec after an agreement at the WRC, according to the Irish press", SRC_FORSA),
     ("2026-12-27", "27–28 dic, 48 h", "27–28 Dec, 48 h", "Personal de tierra (handling) de Ryanair y Groundlink en Portugal (SITAVA)", "Ryanair and Groundlink ground handling staff in Portugal (SITAVA)",
      "Portugal (bases de Ryanair)", "airport", "Convocada por el sindicato el 11 dic; servicios mínimos aún no publicados", "Called by the union on 11 Dec; minimum services not yet published", SRC_SITAVA),
     ("2027-01-15", "15 ene 2027, 24 h", "15 Jan 2027, 24 h", "Control aéreo de Italia (ENAV), huelga nacional (UILT-UIL)", "Italian air traffic control (ENAV), national strike (UILT-UIL)",
