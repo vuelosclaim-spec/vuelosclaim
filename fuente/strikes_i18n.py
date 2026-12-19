@@ -87,6 +87,14 @@ ROWS = {
         "it": ("19–23 dic", "Assistenti di volo di easyJet con base in Portogallo (SNPVAC)", "Revocato dal sindacato il 18 nov; possibili nuove azioni"),
         "de": ("19.–23. Dez.", "Kabinenpersonal von easyJet mit Basis in Portugal (SNPVAC)", "Von der Gewerkschaft am 18. Nov. abgesagt; neue Aktionen möglich"),
         "pt": ("19–23 dez", "Tripulantes de cabine da easyJet com base em Portugal (SNPVAC)", "Desconvocada pelo sindicato a 18 nov; pode haver novas ações")},
+    ("2026-12-23", "Aer Lingus cabin crew and office staff (Fórsa), 12 hours; work-to-rule from this day"): {
+        "it": ("23 dic, 5:00–17:00 (ora irlandese)", "Assistenti di volo e personale d'ufficio di Aer Lingus (Fórsa), 12 ore; sciopero bianco da quel giorno", "Revocato: Fórsa lo ha ritirato il 18 dic dopo un accordo alla WRC, secondo la stampa irlandese"),
+        "de": ("23. Dez., 5:00–17:00 (irische Zeit)", "Kabinen- und Büropersonal von Aer Lingus (Fórsa), 12 Stunden; ab diesem Tag Dienst nach Vorschrift", "Abgesagt: Fórsa hat ihn am 18. Dez. nach einer Einigung bei der WRC zurückgezogen, laut irischer Presse"),
+        "pt": ("23 dez, 5:00–17:00 (hora da Irlanda)", "Tripulantes de cabine e pessoal de escritório da Aer Lingus (Fórsa), 12 horas; greve de zelo a partir desse dia", "Desconvocada: a Fórsa retirou-a a 18 dez após um acordo na WRC, segundo a imprensa irlandesa")},
+    ("2026-12-26", "Aer Lingus cabin crew and office staff (Fórsa), 14 hours"): {
+        "it": ("26 dic, 5:00–19:00 (ora irlandese)", "Assistenti di volo e personale d'ufficio di Aer Lingus (Fórsa), 14 ore", "Revocato: Fórsa lo ha ritirato il 18 dic dopo un accordo alla WRC, secondo la stampa irlandese"),
+        "de": ("26. Dez., 5:00–19:00 (irische Zeit)", "Kabinen- und Büropersonal von Aer Lingus (Fórsa), 14 Stunden", "Abgesagt: Fórsa hat ihn am 18. Dez. nach einer Einigung bei der WRC zurückgezogen, laut irischer Presse"),
+        "pt": ("26 dez, 5:00–19:00 (hora da Irlanda)", "Tripulantes de cabine e pessoal de escritório da Aer Lingus (Fórsa), 14 horas", "Desconvocada: a Fórsa retirou-a a 18 dez após um acordo na WRC, segundo a imprensa irlandesa")},
     ("2026-12-27", "Ryanair and Groundlink ground handling staff in Portugal (SITAVA)"): {
         "it": ("27–28 dic, 48 h", "Personale di terra (handling) di Ryanair e Groundlink in Portogallo (SITAVA)", "Proclamato dal sindacato l'11 dic; servizi minimi non ancora pubblicati"),
         "de": ("27.–28. Dez., 48 Std.", "Bodenpersonal (Abfertigung) von Ryanair und Groundlink in Portugal (SITAVA)", "Am 11. Dez. von der Gewerkschaft angekündigt; Mindestdienste noch nicht veröffentlicht"),
@@ -109,7 +117,7 @@ WHERE = {
     "it": {"Bilbao": "Bilbao (Spagna)", "Barcelona-El Prat": "Barcellona-El Prat", "Madrid-Barajas": "Madrid-Barajas",
            "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
                "Jerez, A Coruña, Siviglia, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Spagna)",
-           "Leeds Bradford (Reino Unido)": "Leeds Bradford (Regno Unito)", "Bari (Italia)": "Bari", "Toda Italia": "Tutta Italia",
+           "Irlanda (vuelos de Aer Lingus)": "Irlanda (voli Aer Lingus)", "Leeds Bradford (Reino Unido)": "Leeds Bradford (Regno Unito)", "Bari (Italia)": "Bari", "Toda Italia": "Tutta Italia",
            "Milán-Malpensa (Italia)": "Milano Malpensa", "Venecia (Italia)": "Venezia", "Pisa y Florencia (Italia)": "Pisa e Firenze",
            "Roma-Fiumicino (Italia)": "Roma Fiumicino", "Bolonia (Italia)": "Bologna", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Napoli, Bari, Milano Linate e Padova",
            "Lisboa, Oporto y Faro (Portugal)": "Lisbona, Porto e Faro (Portogallo)",
@@ -118,7 +126,7 @@ WHERE = {
     "de": {"Bilbao": "Bilbao (Spanien)", "Barcelona-El Prat": "Barcelona-El Prat", "Madrid-Barajas": "Madrid-Barajas",
            "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
                "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Spanien)",
-           "Leeds Bradford (Reino Unido)": "Leeds Bradford (Vereinigtes Königreich)", "Bari (Italia)": "Bari (Italien)", "Toda Italia": "Ganz Italien",
+           "Irlanda (vuelos de Aer Lingus)": "Irland (Aer-Lingus-Flüge)", "Leeds Bradford (Reino Unido)": "Leeds Bradford (Vereinigtes Königreich)", "Bari (Italia)": "Bari (Italien)", "Toda Italia": "Ganz Italien",
            "Milán-Malpensa (Italia)": "Mailand-Malpensa (Italien)", "Venecia (Italia)": "Venedig (Italien)", "Pisa y Florencia (Italia)": "Pisa und Florenz (Italien)",
            "Roma-Fiumicino (Italia)": "Rom-Fiumicino (Italien)", "Bolonia (Italia)": "Bologna (Italien)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Neapel, Bari, Mailand-Linate und Padua (Italien)",
            "Lisboa, Oporto y Faro (Portugal)": "Lissabon, Porto und Faro (Portugal)",
@@ -127,7 +135,7 @@ WHERE = {
     "pt": {"Bilbao": "Bilbao (Espanha)", "Barcelona-El Prat": "Barcelona-El Prat (Espanha)", "Madrid-Barajas": "Madrid-Barajas (Espanha)",
            "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
                "Jerez, Corunha, Sevilha, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Espanha)",
-           "Leeds Bradford (Reino Unido)": "Leeds Bradford (Reino Unido)", "Bari (Italia)": "Bari (Itália)", "Toda Italia": "Toda a Itália",
+           "Irlanda (vuelos de Aer Lingus)": "Irlanda (voos da Aer Lingus)", "Leeds Bradford (Reino Unido)": "Leeds Bradford (Reino Unido)", "Bari (Italia)": "Bari (Itália)", "Toda Italia": "Toda a Itália",
            "Milán-Malpensa (Italia)": "Milão-Malpensa (Itália)", "Venecia (Italia)": "Veneza (Itália)", "Pisa y Florencia (Italia)": "Pisa e Florença (Itália)",
            "Roma-Fiumicino (Italia)": "Roma-Fiumicino (Itália)", "Bolonia (Italia)": "Bolonha (Itália)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Nápoles, Bari, Milão-Linate e Pádua (Itália)",
            "Lisboa, Oporto y Faro (Portugal)": "Lisboa, Porto e Faro",
