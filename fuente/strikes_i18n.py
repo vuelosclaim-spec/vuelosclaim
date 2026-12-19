@@ -233,7 +233,7 @@ PAGE = {
 <li><strong>Greve no aeroporto, na assistência em escala ou greve geral</strong>: <strong>depende</strong> de a companhia ter podido evitar o cancelamento. Peça-lhe a causa por escrito.</li>
 <li><strong>Sempre</strong>, seja qual for a greve: reembolso total no prazo de 7 dias ou voo alternativo, e refeições, bebidas e hotel durante a espera.</li>
 <li><strong>Se for avisado com 14 dias ou mais</strong> de antecedência, não há indemnização fixa pelo cancelamento.</li></ul>
-<p>A greve da easyJet de 19 a 23 de dezembro foi desconvocada pelo SNPVAC a 18 de novembro: veja <a href="/pt/greve-easyjet-portugal-dezembro/">o que mudou e o que pode reclamar se o voo for cancelado na mesma</a>.</p>""",
+<p>A greve da easyJet de 19 a 23 de dezembro foi desconvocada pelo SNPVAC a 18 de novembro, mas o sindicato anunciou outra de 30 de dezembro a 3 de janeiro: veja <a href="/pt/greve-easyjet-portugal-dezembro/">o que mudou e o que pode reclamar se o voo for cancelado na mesma</a>.</p>""",
         checker="""<h2>Tenho direito a alguma coisa? Verifique</h2>
 <form id="sk-form" class="sk"><label>Data do voo <input type="date" id="sk-flight" required></label>
 <label>Data em que foi avisado do cancelamento <input type="date" id="sk-notice" required></label>
