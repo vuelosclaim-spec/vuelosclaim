@@ -15,6 +15,8 @@ SRC_IT = "https://www.mit.gov.it/come-fare-per/trasporti/calendario-scioperi-tra
 SRC_GEN = "https://huelga.ccoo.es/"
 # December: Portugal's labour ministry (DGERT) minimum-services order for the easyJet cabin crew strike.
 SRC_DGERT = "https://www.dgert.gov.pt/despacho-sm-n-o-51-25-09-easyjet_snpvac-greve-de-3-a-6-de-outubro-e-de-19-a-23-dezembro"
+# easyJet cabin crew, 30 Dec 2026 - 3 Jan 2027: government order no. 81 of 21 Dec 2026 (confirms the dates and sets minimum services; flight detail is in its PDF).
+SRC_DGERT81 = "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
 SRC_SATA = "https://www.azoresairlines.pt/en/handling_strike_contingency-plan"
 # El Prat security filters (I-SEC): notice of the strike by the union that called it (CSIF, 3 Dec 2026).
 SRC_CSIF_BCN = "https://www.csif.es/es/articulo/cataluna/general/101283"
@@ -87,6 +89,9 @@ STRIKES = [
      "Irlanda (vuelos de Aer Lingus)", "airline", "Desconvocada: Fórsa la retiró el 18 dic tras un acuerdo en la WRC, según la prensa irlandesa", "Called off: Fórsa withdrew it on 18 Dec after an agreement at the WRC, according to the Irish press", SRC_FORSA),
     ("2026-12-27", "27–28 dic, 48 h", "27–28 Dec, 48 h", "Personal de tierra (handling) de Ryanair y Groundlink en Portugal (SITAVA)", "Ryanair and Groundlink ground handling staff in Portugal (SITAVA)",
      "Portugal (bases de Ryanair)", "airport", "Convocada por el sindicato el 11 dic; servicios mínimos aún no publicados", "Called by the union on 11 Dec; minimum services not yet published", SRC_SITAVA),
+    ("2026-12-30", "30 dic – 3 ene 2027", "30 Dec – 3 Jan 2027", "Tripulantes de cabina de easyJet en Portugal (SNPVAC), cinco días", "easyJet cabin crew in Portugal (SNPVAC), five days",
+     "Portugal (bases de easyJet)", "airline", "Convocada; el Gobierno portugués fijó servicios mínimos el 21 dic; sin lista de vuelos cancelados", "Called; the Portuguese government set minimum services on 21 Dec; no list of cancelled flights", SRC_DGERT81,
+     ("/huelga-easyjet-portugal-diciembre/", "/en/easyjet-portugal-strike-december/")),
     ("2027-01-15", "15 ene 2027, 24 h", "15 Jan 2027, 24 h", "Control aéreo de Italia (ENAV), huelga nacional (UILT-UIL)", "Italian air traffic control (ENAV), national strike (UILT-UIL)",
      "Toda Italia", "atc", "Convocada", "Scheduled", SRC_IT),
     ("2027-01-15", "15 ene 2027, 24 h (Padua: 13:00–17:00)", "15 Jan 2027, 24 h (Padua: 13:00–17:00)", "Control aéreo (ENAV) en Nápoles, Bari, Linate y el centro de control de Padua (UILT-UIL)",
@@ -109,6 +114,7 @@ WHERE_EN = {
     "Lisboa, Oporto y Faro (Portugal)": "Lisbon, Porto and Faro (Portugal)",
     "Azores (Portugal)": "Azores (Portugal)",
     "Portugal (bases de Ryanair)": "Portugal (Ryanair bases)",
+    "Portugal (bases de easyJet)": "Portugal (easyJet bases)",
     "Toda Grecia": "All of Greece",
     "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentina (24 airports, including Ezeiza and Aeroparque)",
     "Francia (vuelos de Air France)": "France (Air France flights)",
@@ -230,7 +236,7 @@ def build(ctx):
         other = "en" if l == "es" else "es"
         if l == "es":
             title = "Huelgas de vuelos noviembre y diciembre 2026: calendario"
-            desc = "Huelgas de aviones en España, Italia y Portugal (easyJet 19–23 dic, desconvocada): calendario con fuentes oficiales y cuándo te pagan 250–600 €."
+            desc = "Huelgas de aviones en España, Italia y Portugal (easyJet, 30 dic–3 ene): calendario con fuentes oficiales y cuándo te pagan 250–600 €."
             h1 = "Huelgas que afectan a vuelos en España: calendario y tus derechos"
             lead = (f"Actualizado el {UPDATED['es']}. Estas son las huelgas convocadas que pueden afectar a vuelos con salida o llegada en España y a los destinos europeos más habituales. "
                     "Si te cancelan el vuelo con menos de 14 días de aviso, lo que decide si cobras 250–600 € es <strong>quién hace la huelga</strong>.")
@@ -241,20 +247,20 @@ def build(ctx):
 <li><strong>Huelga de aeropuerto, handling o huelga general</strong>: <strong>depende</strong> de si la aerolínea podía haber evitado la cancelación. Pídele la causa por escrito.</li>
 <li><strong>Siempre</strong>, sea cual sea la huelga: reembolso completo en 7 días o vuelo alternativo, y comida, bebida y hotel mientras esperas.</li>
 <li><strong>Si te avisan con 14 días o más</strong>, no hay compensación fija por la cancelación. Por ejemplo, para la huelga general del 11 de noviembre, una cancelación avisada el 28 de octubre o antes no daría compensación.</li></ul>
-<p>Guías: <a href="/huelga-general-11-noviembre-vuelos/">huelga general del 11 de noviembre y tu vuelo</a> · <a href="/huelga-easyjet-portugal-diciembre/">huelga de easyJet en Portugal: la del 19 al 23 de diciembre, desconvocada, y la anunciada del 30 de diciembre al 3 de enero</a> · <a href="/huelgas-vuelos-navidad/">huelgas en Navidad</a> · <a href="/huelga-vueling/">¿hay huelga de Vueling?</a> · <a href="/huelga-ryanair/">¿y de Ryanair?</a> · <a href="/huelga-iberia/">¿y de Iberia?</a>.</p>"""
+<p>Guías: <a href="/huelga-general-11-noviembre-vuelos/">huelga general del 11 de noviembre y tu vuelo</a> · <a href="/huelga-easyjet-portugal-diciembre/">huelga de easyJet en Portugal: la del 19 al 23 de diciembre, desconvocada, y la convocada del 30 de diciembre al 3 de enero</a> · <a href="/huelgas-vuelos-navidad/">huelgas en Navidad</a> · <a href="/huelga-vueling/">¿hay huelga de Vueling?</a> · <a href="/huelga-ryanair/">¿y de Ryanair?</a> · <a href="/huelga-iberia/">¿y de Iberia?</a>.</p>"""
             checker = """<h2>¿Tengo derecho a algo? Compruébalo</h2>
 <form id="sk-form" class="sk"><label>Fecha del vuelo <input type="date" id="sk-flight" required></label>
 <label>Fecha en que te avisaron de la cancelación <input type="date" id="sk-notice" required></label>
 <label>¿Quién hacía huelga? <select id="sk-kind"><option value="airline">La plantilla de la aerolínea</option><option value="atc">Control aéreo</option><option value="airport">Aeropuerto o handling</option><option value="general">Huelga general</option></select></label>
 <button class="btn btn-sign" type="submit">Comprobar</button></form><p id="sk-out" class="lead" aria-live="polite"></p>
 <p>¿Retraso en vez de cancelación? <a href="/">Calcula el importe exacto de tu ruta aquí</a>.</p>"""
-            src = f"<p><small>Fuentes: <a href=\"{SRC_MIN}\">Ministerio de Transportes, servicios mínimos</a> · <a href=\"{SRC_IT}\">Ministerio de Infraestructuras y Transportes de Italia, calendario de huelgas</a> · <a href=\"{SRC_GEN}\">CCOO, huelga general del 11 de noviembre</a> · <a href=\"{SRC_LBA}\">Unite, aeropuerto de Leeds Bradford</a> · <a href=\"{SRC_DGERT}\">DGERT (Portugal), servicios mínimos de easyJet</a>. Las convocatorias pueden cambiar o desconvocarse; revisa con tu aerolínea.</small></p>"
+            src = f"<p><small>Fuentes: <a href=\"{SRC_MIN}\">Ministerio de Transportes, servicios mínimos</a> · <a href=\"{SRC_IT}\">Ministerio de Infraestructuras y Transportes de Italia, calendario de huelgas</a> · <a href=\"{SRC_GEN}\">CCOO, huelga general del 11 de noviembre</a> · <a href=\"{SRC_LBA}\">Unite, aeropuerto de Leeds Bradford</a> · <a href=\"{SRC_DGERT81}\">DGERT (Portugal), servicios mínimos de easyJet</a>. Las convocatorias pueden cambiar o desconvocarse; revisa con tu aerolínea.</small></p>"
             faq = [("¿Me devuelven el dinero si cancelan mi vuelo por huelga?", "Sí. Sea cual sea la huelga, puedes elegir el reembolso completo del billete en 7 días o un vuelo alternativo, y la aerolínea debe darte comida y hotel si tienes que esperar."),
                    ("¿Me pagan compensación si la huelga es de controladores?", "Normalmente no: las huelgas de control aéreo se consideran circunstancias extraordinarias. Sí tienes derecho al reembolso o a un vuelo alternativo y a asistencia."),
                    ("¿Y si la huelga es de los pilotos o tripulantes de la aerolínea?", "Entonces normalmente sí: el Tribunal de Justicia de la UE considera que la huelga de la propia plantilla no es extraordinaria, así que te corresponden 250, 400 o 600 € si te avisan con menos de 14 días.")]
         else:
             title = "Spain flight strikes Nov–Dec 2026: dates and your rights"
-            desc = "Flight strikes in Spain, Italy and Portugal (the easyJet 19–23 Dec strike has been called off): calendar with official sources and when you're owed €250–600."
+            desc = "Flight strikes in Spain, Italy and Portugal (easyJet, 30 Dec–3 Jan): calendar with official sources and when you're owed €250–600."
             h1 = "Strikes affecting flights to and from Spain: calendar and your rights"
             lead = (f"Updated {UPDATED['en']}. These are the strikes called that may affect flights to and from Spain and the most common European connections. "
                     "If your flight is cancelled with less than 14 days' notice, what decides whether you get €250–€600 is <strong>who is on strike</strong>.")
@@ -265,14 +271,14 @@ def build(ctx):
 <li><strong>Airport, ground handling or general strike</strong>: <strong>it depends</strong> on whether the airline could have avoided the cancellation. Ask it for the cause in writing.</li>
 <li><strong>Always</strong>, whatever the strike: a full refund within 7 days or a new flight, plus meals, drinks and a hotel while you wait.</li>
 <li><strong>Told 14 days or more in advance</strong>: no fixed compensation for the cancellation. For the 11 November general strike, a cancellation notified on or before 28 October would not carry compensation.</li></ul>
-<p>Guides: <a href="/en/spain-general-strike-11-november-flights/">Spain general strike on 11 November and your flight</a> · <a href="/en/easyjet-portugal-strike-december/">easyJet Portugal cabin crew strikes: 19–23 December, called off, and the one announced for 30 December to 3 January</a> · <a href="/en/christmas-flight-strikes/">Christmas strikes</a> · <a href="/en/vueling-strike/">is there a Vueling strike?</a> · <a href="/en/ryanair-strike/">Ryanair?</a> · <a href="/en/iberia-strike/">Iberia?</a>.</p>"""
+<p>Guides: <a href="/en/spain-general-strike-11-november-flights/">Spain general strike on 11 November and your flight</a> · <a href="/en/easyjet-portugal-strike-december/">easyJet Portugal cabin crew strikes: 19–23 December, called off, and the one called for 30 December to 3 January</a> · <a href="/en/christmas-flight-strikes/">Christmas strikes</a> · <a href="/en/vueling-strike/">is there a Vueling strike?</a> · <a href="/en/ryanair-strike/">Ryanair?</a> · <a href="/en/iberia-strike/">Iberia?</a>.</p>"""
             checker = """<h2>Am I owed anything? Check it</h2>
 <form id="sk-form" class="sk"><label>Flight date <input type="date" id="sk-flight" required></label>
 <label>Date you were told about the cancellation <input type="date" id="sk-notice" required></label>
 <label>Who was on strike? <select id="sk-kind"><option value="airline">The airline's own staff</option><option value="atc">Air traffic control</option><option value="airport">Airport or ground handling</option><option value="general">General strike</option></select></label>
 <button class="btn btn-sign" type="submit">Check</button></form><p id="sk-out" class="lead" aria-live="polite"></p>
 <p>Delayed rather than cancelled? <a href="/en/">Work out the exact amount for your route here</a>.</p>"""
-            src = f"<p><small>Sources: <a href=\"{SRC_MIN}\">Spanish Ministry of Transport, minimum services</a> · <a href=\"{SRC_IT}\">Italian Ministry of Infrastructure and Transport, strike calendar</a> · <a href=\"{SRC_GEN}\">CCOO, 11 November general strike</a> · <a href=\"{SRC_LBA}\">Unite, Leeds Bradford Airport</a> · <a href=\"{SRC_DGERT}\">DGERT (Portugal), easyJet minimum services</a>. Strikes can change or be called off; check with your airline.</small></p>"
+            src = f"<p><small>Sources: <a href=\"{SRC_MIN}\">Spanish Ministry of Transport, minimum services</a> · <a href=\"{SRC_IT}\">Italian Ministry of Infrastructure and Transport, strike calendar</a> · <a href=\"{SRC_GEN}\">CCOO, 11 November general strike</a> · <a href=\"{SRC_LBA}\">Unite, Leeds Bradford Airport</a> · <a href=\"{SRC_DGERT81}\">DGERT (Portugal), easyJet minimum services</a>. Strikes can change or be called off; check with your airline.</small></p>"
             faq = [("Do I get a refund if my flight is cancelled by a strike?", "Yes. Whatever the strike, you can choose a full refund within 7 days or a new flight, and the airline must provide meals and a hotel if you have to wait."),
                    ("Do I get compensation for an air traffic control strike?", "Usually not: ATC strikes count as extraordinary circumstances. You are still owed a refund or rerouting and care while you wait."),
                    ("What if the airline's pilots or cabin crew are on strike?", "Then usually yes: the EU Court of Justice treats an airline's own staff strike as not extraordinary, so you're owed €250, €400 or €600 if told less than 14 days before.")]
@@ -308,7 +314,7 @@ def build_x(ctx):
     upd = {"it": f"{d} {MESI['it'][m - 1]} {y}", "de": f"{d}. {MESI['de'][m - 1]} {y}", "pt": f"{d} de {MESI['pt'][m - 1]} de {y}"}
     for l in ("it", "de", "pt"):
         P = X.PAGE[l]
-        srcs = (SRC_MIN, SRC_IT, SRC_GEN, SRC_LBA, SRC_DGERT)
+        srcs = (SRC_MIN, SRC_IT, SRC_GEN, SRC_LBA, SRC_DGERT81)
         src = f"<p><small>{P['sources']}: " + " · ".join(f'<a href="{u}">{n}</a>' for u, n in zip(srcs, P["src_names"])) + "</small></p>"
         faq_html = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in P["faq"])
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

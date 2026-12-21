@@ -103,6 +103,10 @@ ROWS = {
         "it": ("27–28 dic, 48 h", "Personale di terra (handling) di Ryanair e Groundlink in Portogallo (SITAVA)", "Proclamato dal sindacato l'11 dic; servizi minimi non ancora pubblicati"),
         "de": ("27.–28. Dez., 48 Std.", "Bodenpersonal (Abfertigung) von Ryanair und Groundlink in Portugal (SITAVA)", "Am 11. Dez. von der Gewerkschaft angekündigt; Mindestdienste noch nicht veröffentlicht"),
         "pt": ("27–28 dez, 48 h", "Pessoal de terra (handling) da Ryanair e da Groundlink em Portugal (SITAVA)", "Convocada pelo sindicato a 11 dez; serviços mínimos ainda não publicados")},
+    ("2026-12-30", "easyJet cabin crew in Portugal (SNPVAC), five days"): {
+        "it": ("30 dic – 3 gen 2027", "Assistenti di volo di easyJet in Portogallo (SNPVAC), cinque giorni", "Proclamato; il governo portoghese ha fissato i servizi minimi il 21 dic; nessun elenco di voli cancellati"),
+        "de": ("30. Dez. – 3. Jan. 2027", "Kabinenpersonal von easyJet in Portugal (SNPVAC), fünf Tage", "Angekündigt; die portugiesische Regierung hat am 21. Dez. Mindestdienste festgelegt; keine Liste gestrichener Flüge"),
+        "pt": ("30 dez – 3 jan 2027", "Tripulantes de cabine da easyJet em Portugal (SNPVAC), cinco dias", "Convocada; o Governo fixou serviços mínimos a 21 dez; sem lista de voos cancelados")},
     ("2027-01-15", "Italian air traffic control (ENAV), national strike (UILT-UIL)"): {
         "it": ("15 gen 2027, 24 h", "Controllo del traffico aereo (ENAV), sciopero nazionale (UILT-UIL)", "Proclamato"),
         "de": ("15. Jan. 2027, 24 Std.", "Italienische Flugsicherung (ENAV), landesweiter Streik (UILT-UIL)", "Angekündigt"),
@@ -125,7 +129,7 @@ WHERE = {
            "Milán-Malpensa (Italia)": "Milano Malpensa", "Venecia (Italia)": "Venezia", "Pisa y Florencia (Italia)": "Pisa e Firenze",
            "Roma-Fiumicino (Italia)": "Roma Fiumicino", "Bolonia (Italia)": "Bologna", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Napoli, Bari, Milano Linate e Padova",
            "Lisboa, Oporto y Faro (Portugal)": "Lisbona, Porto e Faro (Portogallo)",
-           "Azores (Portugal)": "Azzorre (Portogallo)", "Portugal (bases de Ryanair)": "Portogallo (basi Ryanair)", "Toda Grecia": "Tutta la Grecia", "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentina (24 aeroporti, inclusi Ezeiza e Aeroparque)", "Francia (vuelos de Air France)": "Francia (voli Air France)",
+           "Azores (Portugal)": "Azzorre (Portogallo)", "Portugal (bases de Ryanair)": "Portogallo (basi Ryanair)", "Portugal (bases de easyJet)": "Portogallo (basi easyJet)", "Toda Grecia": "Tutta la Grecia", "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentina (24 aeroporti, inclusi Ezeiza e Aeroparque)", "Francia (vuelos de Air France)": "Francia (voli Air France)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Tutta la Spagna: possibile impatto a terra e sui trasporti per l'aeroporto"},
     "de": {"Bilbao": "Bilbao (Spanien)", "Barcelona-El Prat": "Barcelona-El Prat", "Madrid-Barajas": "Madrid-Barajas",
            "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
@@ -134,7 +138,7 @@ WHERE = {
            "Milán-Malpensa (Italia)": "Mailand-Malpensa (Italien)", "Venecia (Italia)": "Venedig (Italien)", "Pisa y Florencia (Italia)": "Pisa und Florenz (Italien)",
            "Roma-Fiumicino (Italia)": "Rom-Fiumicino (Italien)", "Bolonia (Italia)": "Bologna (Italien)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Neapel, Bari, Mailand-Linate und Padua (Italien)",
            "Lisboa, Oporto y Faro (Portugal)": "Lissabon, Porto und Faro (Portugal)",
-           "Azores (Portugal)": "Azoren (Portugal)", "Portugal (bases de Ryanair)": "Portugal (Ryanair-Basen)", "Toda Grecia": "Ganz Griechenland", "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentinien (24 Flughäfen, darunter Ezeiza und Aeroparque)", "Francia (vuelos de Air France)": "Frankreich (Air-France-Flüge)",
+           "Azores (Portugal)": "Azoren (Portugal)", "Portugal (bases de Ryanair)": "Portugal (Ryanair-Basen)", "Portugal (bases de easyJet)": "Portugal (easyJet-Basen)", "Toda Grecia": "Ganz Griechenland", "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentinien (24 Flughäfen, darunter Ezeiza und Aeroparque)", "Francia (vuelos de Air France)": "Frankreich (Air-France-Flüge)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Ganz Spanien: mögliche Auswirkungen am Boden und auf die Anreise zum Flughafen"},
     "pt": {"Bilbao": "Bilbao (Espanha)", "Barcelona-El Prat": "Barcelona-El Prat (Espanha)", "Madrid-Barajas": "Madrid-Barajas (Espanha)",
            "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos":
@@ -143,7 +147,7 @@ WHERE = {
            "Milán-Malpensa (Italia)": "Milão-Malpensa (Itália)", "Venecia (Italia)": "Veneza (Itália)", "Pisa y Florencia (Italia)": "Pisa e Florença (Itália)",
            "Roma-Fiumicino (Italia)": "Roma-Fiumicino (Itália)", "Bolonia (Italia)": "Bolonha (Itália)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Nápoles, Bari, Milão-Linate e Pádua (Itália)",
            "Lisboa, Oporto y Faro (Portugal)": "Lisboa, Porto e Faro",
-           "Azores (Portugal)": "Açores", "Portugal (bases de Ryanair)": "Portugal (bases da Ryanair)", "Toda Grecia": "Toda a Grécia", "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentina (24 aeroportos, incluindo Ezeiza e Aeroparque)", "Francia (vuelos de Air France)": "França (voos da Air France)",
+           "Azores (Portugal)": "Açores", "Portugal (bases de Ryanair)": "Portugal (bases da Ryanair)", "Portugal (bases de easyJet)": "Portugal (bases da easyJet)", "Toda Grecia": "Toda a Grécia", "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentina (24 aeroportos, incluindo Ezeiza e Aeroparque)", "Francia (vuelos de Air France)": "França (voos da Air France)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Toda a Espanha: possível impacto em terra e no transporte para o aeroporto"},
 }
 
@@ -237,7 +241,7 @@ PAGE = {
 <li><strong>Greve no aeroporto, na assistência em escala ou greve geral</strong>: <strong>depende</strong> de a companhia ter podido evitar o cancelamento. Peça-lhe a causa por escrito.</li>
 <li><strong>Sempre</strong>, seja qual for a greve: reembolso total no prazo de 7 dias ou voo alternativo, e refeições, bebidas e hotel durante a espera.</li>
 <li><strong>Se for avisado com 14 dias ou mais</strong> de antecedência, não há indemnização fixa pelo cancelamento.</li></ul>
-<p>A greve da easyJet de 19 a 23 de dezembro foi desconvocada pelo SNPVAC a 18 de novembro, mas o sindicato anunciou outra de 30 de dezembro a 3 de janeiro: veja <a href="/pt/greve-easyjet-portugal-dezembro/">o que mudou e o que pode reclamar se o voo for cancelado na mesma</a>.</p>""",
+<p>A greve da easyJet de 19 a 23 de dezembro foi desconvocada pelo SNPVAC a 18 de novembro, mas o sindicato convocou outra, com serviços mínimos fixados, de 30 de dezembro a 3 de janeiro: veja <a href="/pt/greve-easyjet-portugal-dezembro/">o que mudou e o que pode reclamar se o voo for cancelado na mesma</a>.</p>""",
         checker="""<h2>Tenho direito a alguma coisa? Verifique</h2>
 <form id="sk-form" class="sk"><label>Data do voo <input type="date" id="sk-flight" required></label>
 <label>Data em que foi avisado do cancelamento <input type="date" id="sk-notice" required></label>
