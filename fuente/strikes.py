@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "18 de diciembre de 2026", "en": "18 December 2026", "iso": "2026-12-18"}
+UPDATED = {"es": "21 de diciembre de 2026", "en": "21 December 2026", "iso": "2026-12-21"}
 # Aer Lingus: the union that called the strike (Fórsa, 16 Dec 2026). It gives both dates and the hours of the 26th; the hours of the 23rd come from the press.
 SRC_FORSA = "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/"
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
@@ -18,6 +18,10 @@ SRC_DGERT = "https://www.dgert.gov.pt/despacho-sm-n-o-51-25-09-easyjet_snpvac-gr
 SRC_SATA = "https://www.azoresairlines.pt/en/handling_strike_contingency-plan"
 # El Prat security filters (I-SEC): notice of the strike by the union that called it (CSIF, 3 Dec 2026).
 SRC_CSIF_BCN = "https://www.csif.es/es/articulo/cataluna/general/101283"
+# CSIF, 9 Dec 2026: gives the 90% minimum services.
+SRC_CSIF_BCN2 = "https://www.csif.es/es/articulo/cataluna/general/101444"
+# Barajas baggage system: Transport Ministry order signed 4 Dec 2026, in force 11 Dec 2026 - 31 Jan 2027. New hours from 11 Dec; 50% minimum services.
+SRC_OUTSMART = "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_vi.pdf"
 SRC_SNPNC = "https://snpnc.org/ics-nos-specificites-enfin-reconnues-nous-levons-le-preavis/"
 SRC_SPAF = "https://syndicatspaf.com/wp-content/uploads/2026/12/Preavis-de-greve-du-SPAF-%E2%80%93-Defendons-nos-indemnites-de-fin-de-carriere-Mobilisation-du-17-au-26-decembre-2026_compressed.pdf"
 SRC_SITAVA = "https://www.sitava.pt/press_page/20/ryanair"  # SITAVA (union that called it), communiqué no. 3 of 11 Dec 2026
@@ -31,8 +35,8 @@ STRIKES = [
      "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos", "atc", "Con servicios mínimos (prorrogados hasta el 31 ene 2027)", "Minimum services set (extended to 31 Jan 2027)", SRC_MIN),
     ("2026-10-01", "Hasta el 30 nov", "Until 30 Nov", "Handling de Groundforce en El Prat (CGT), indefinida", "Groundforce ground handling at El Prat (CGT), open-ended",
      "Barcelona-El Prat", "airport", "Con servicios mínimos hasta el 30 nov; sin prórroga publicada", "Minimum services until 30 Nov; no extension published", SRC_MIN),
-    ("2026-10-01", "Hasta el 31 ene 2027 (lun, jue, vie, sáb, dom)", "Until 31 Jan 2027 (Mon, Thu, Fri, Sat, Sun)", "Sistema de equipajes de Barajas (Outsmart), paros de 05:00–07:00 y 13:00–15:00",
-     "Barajas baggage system (Outsmart), stoppages 05:00–07:00 and 13:00–15:00", "Madrid-Barajas", "airport", "Con servicios mínimos (prorrogados hasta el 31 ene 2027)", "Minimum services set (extended to 31 Jan 2027)", SRC_MIN),
+    ("2026-10-01", "Hasta el 31 ene 2027 (lun, jue, vie, sáb, dom)", "Until 31 Jan 2027 (Mon, Thu, Fri, Sat, Sun)", "Sistema de equipajes de Barajas (Outsmart), paros de 06:00–07:00, 14:00–15:00 y 22:00–23:00",
+     "Barajas baggage system (Outsmart), stoppages 06:00–07:00, 14:00–15:00 and 22:00–23:00", "Madrid-Barajas", "airport", "Horario nuevo desde el 11 dic; servicios mínimos del 50 % de la plantilla de mantenimiento hasta el 31 ene 2027", "New hours since 11 Dec; minimum services of 50% of maintenance staff until 31 Jan 2027", SRC_OUTSMART),
     ("2026-11-25", "Desde el 25 nov (23:00)", "From 25 Nov (23:00)", "Limpieza de las terminales T1, T2 y T3 (Serveo), comité de empresa",
      "Cleaning staff at terminals T1, T2 and T3 (Serveo), works council", "Madrid-Barajas", "airport", "Desconvocada el 26 nov tras un preacuerdo con Serveo, según el sindicato USO", "Called off on 26 Nov after a preliminary deal with Serveo, according to the USO union", SRC_MIN),
     ("2026-11-17", "17–20 nov, toda la jornada", "17–20 Nov, all day", "Limpieza del aeropuerto (huelga del sector de limpieza de Bizkaia, ELA)", "Airport cleaning staff (Bizkaia cleaning sector strike, ELA union)",
@@ -57,7 +61,7 @@ STRIKES = [
      "Toda Italia", "general", "Convocada; ENAC confirma 24 h en el transporte aéreo; garantizados los vuelos con salida de 7:00 a 10:00 y de 18:00 a 21:00 y los intercontinentales de llegada", "Called; ENAC confirms 24 h for air transport; flights departing 07:00–10:00 and 18:00–21:00 and incoming long-haul flights are guaranteed", "https://www.enac.gov.it/app/uploads/2026/11/Comunicazione-Sciopero-generale-del-4-dicembre-2026-24-ore-Handling.pdf"),
     ("2026-12-04", "4 dic – 7 ene 2027", "4 Dec – 7 Jan 2027", "Vigilantes de los filtros de seguridad (I-SEC, lote 4), huelga convocada por el comité con CSIF",
      "Security screening staff (I-SEC, lot 4), strike called by the works committee with CSIF",
-     "Barcelona-El Prat", "airport", "Convocada; servicios mínimos aún sin publicar en fuente oficial", "Called; minimum services not yet published by an official source", SRC_CSIF_BCN),
+     "Barcelona-El Prat", "airport", "En curso; servicios mínimos del 90 %, según el sindicato CSIF", "Under way; minimum services of 90%, according to the CSIF union", SRC_CSIF_BCN2),
     ("2026-12-14", "14 dic, 24 h", "14 Dec, 24 h", "Handling de Aviation Services (FAST-CONFSAL)", "Aviation Services ground handling (FAST-CONFSAL)",
      "Roma-Fiumicino (Italia)", "airport", "Convocada", "Scheduled", SRC_IT),
     ("2026-12-15", "15 dic, 24 h", "15 Dec, 24 h", "Control aéreo (ENAV) en Bolonia (UILT-UIL)", "Air traffic control (ENAV) at Bologna (UILT-UIL)",

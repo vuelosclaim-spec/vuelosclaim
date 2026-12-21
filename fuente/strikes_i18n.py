@@ -11,10 +11,10 @@ ROWS = {
         "it": ("Fino al 30 nov", "Handling di Groundforce a El Prat (CGT), a tempo indeterminato", "Con servizi minimi fino al 30 nov; nessuna proroga pubblicata"),
         "de": ("Bis 30. Nov.", "Bodenabfertigung von Groundforce in El Prat (CGT), unbefristet", "Mindestdienste bis 30. Nov.; keine Verlängerung veröffentlicht"),
         "pt": ("Até 30 nov", "Assistência em escala da Groundforce em El Prat (CGT), por tempo indeterminado", "Serviços mínimos até 30 nov; sem prorrogação publicada")},
-    ("2026-10-01", "Barajas baggage system (Outsmart), stoppages 05:00–07:00 and 13:00–15:00"): {
-        "it": ("Fino al 31 gen 2027 (lun, gio, ven, sab, dom)", "Sistema bagagli di Barajas (Outsmart), fermate 05:00–07:00 e 13:00–15:00", "Con servizi minimi (prorogati fino al 31 gen 2027)"),
-        "de": ("Bis 31. Jan. 2027 (Mo, Do, Fr, Sa, So)", "Gepäcksystem in Barajas (Outsmart), Arbeitsniederlegungen 05:00–07:00 und 13:00–15:00", "Mit Mindestdiensten (verlängert bis 31. Jan. 2027)"),
-        "pt": ("Até 31 jan 2027 (seg, qui, sex, sáb, dom)", "Sistema de bagagens de Barajas (Outsmart), paragens 05:00–07:00 e 13:00–15:00", "Com serviços mínimos (prorrogados até 31 jan 2027)")},
+    ("2026-10-01", "Barajas baggage system (Outsmart), stoppages 06:00–07:00, 14:00–15:00 and 22:00–23:00"): {
+        "it": ("Fino al 31 gen 2027 (lun, gio, ven, sab, dom)", "Sistema bagagli di Barajas (Outsmart), fermate 06:00–07:00, 14:00–15:00 e 22:00–23:00", "Nuovi orari dall'11 dic; servizi minimi pari al 50 % del personale di manutenzione fino al 31 gen 2027"),
+        "de": ("Bis 31. Jan. 2027 (Mo, Do, Fr, Sa, So)", "Gepäcksystem in Barajas (Outsmart), Arbeitsniederlegungen 06:00–07:00, 14:00–15:00 und 22:00–23:00", "Neue Zeiten seit 11. Dez.; Mindestdienste mit 50 % des Wartungspersonals bis 31. Jan. 2027"),
+        "pt": ("Até 31 jan 2027 (seg, qui, sex, sáb, dom)", "Sistema de bagagens de Barajas (Outsmart), paragens 06:00–07:00, 14:00–15:00 e 22:00–23:00", "Novo horário desde 11 dez; serviços mínimos de 50 % do pessoal de manutenção até 31 jan 2027")},
     ("2026-11-25", "Cleaning staff at terminals T1, T2 and T3 (Serveo), works council"): {
         "it": ("Dal 25 nov (23:00)", "Personale di pulizia dei terminal T1, T2 e T3 (Serveo), comitato aziendale", "Revocato il 26 nov dopo un preaccordo con Serveo, secondo il sindacato USO"),
         "de": ("Ab 25. Nov. (23:00)", "Reinigungspersonal der Terminals T1, T2 und T3 (Serveo), Betriebsrat", "Laut der Gewerkschaft USO am 26. Nov. nach einer Vorvereinbarung mit Serveo abgesagt"),
@@ -52,9 +52,9 @@ ROWS = {
         "de": ("26.–29. Nov., ganztägig", "Bodenabfertigung von SATA an den Flughäfen der Azoren (SITAVA und SINTAC)", "Angekündigt; SATA erlaubt kostenlose Umbuchung"),
         "pt": ("26–29 nov, todo o dia", "Handling da SATA nos aeroportos dos Açores (SITAVA e SINTAC)", "Convocada; a SATA permite alterar o voo sem custos")},
     ("2026-12-04", "Security screening staff (I-SEC, lot 4), strike called by the works committee with CSIF"): {
-        "it": ("4 dic – 7 gen 2027", "Addetti ai controlli di sicurezza (I-SEC, lotto 4), sciopero proclamato dal comitato aziendale con CSIF", "Proclamato; servizi minimi non ancora pubblicati da una fonte ufficiale"),
-        "de": ("4. Dez. – 7. Jan. 2027", "Personal der Sicherheitskontrollen (I-SEC, Los 4), Streik des Betriebsrats mit CSIF", "Angekündigt; Mindestdienste noch nicht offiziell veröffentlicht"),
-        "pt": ("4 dez – 7 jan 2027", "Vigilantes dos controlos de segurança (I-SEC, lote 4), greve convocada pela comissão de trabalhadores com o CSIF", "Convocada; serviços mínimos ainda não publicados por fonte oficial")},
+        "it": ("4 dic – 7 gen 2027", "Addetti ai controlli di sicurezza (I-SEC, lotto 4), sciopero proclamato dal comitato aziendale con CSIF", "In corso; servizi minimi del 90 %, secondo il sindacato CSIF"),
+        "de": ("4. Dez. – 7. Jan. 2027", "Personal der Sicherheitskontrollen (I-SEC, Los 4), Streik des Betriebsrats mit CSIF", "Läuft; Mindestdienste von 90 % laut der Gewerkschaft CSIF"),
+        "pt": ("4 dez – 7 jan 2027", "Vigilantes dos controlos de segurança (I-SEC, lote 4), greve convocada pela comissão de trabalhadores com o CSIF", "Em curso; serviços mínimos de 90 %, segundo o sindicato CSIF")},
     ("2026-12-04", "General strike in Italy (CUB, SGB, SI-COBAS and other grassroots unions), air transport included"): {
         "it": ("4 dic, 00:00–23:59", "Sciopero generale in Italia (CUB, SGB, SI-COBAS e altri sindacati di base), compreso il trasporto aereo", "Proclamato; l'ENAC conferma 24 ore nel trasporto aereo; garantiti i voli in partenza dalle 7 alle 10 e dalle 18 alle 21 e gli intercontinentali in arrivo"),
         "de": ("4. Dez., 00:00–23:59", "Generalstreik in Italien (CUB, SGB, SI-COBAS und andere Basisgewerkschaften), einschließlich Luftverkehr", "Angekündigt; ENAC bestätigt 24 Std. im Luftverkehr; Abflüge 07:00–10:00 und 18:00–21:00 sowie ankommende Langstreckenflüge garantiert"),
