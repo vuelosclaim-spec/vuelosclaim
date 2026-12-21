@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "18 de diciembre de 2026", "en": "18 December 2026", "iso": "2026-12-18"}
+UPDATED = {"es": "21 de diciembre de 2026", "en": "21 December 2026", "iso": "2026-12-21"}
 # Aer Lingus: the union that called the strike (Fórsa, 16 Dec 2026). It gives both dates and the hours of the 26th; the hours of the 23rd come from the press.
 SRC_FORSA = "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/"
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
@@ -23,6 +23,9 @@ SRC_SPAF = "https://syndicatspaf.com/wp-content/uploads/2026/12/Preavis-de-greve
 SRC_SITAVA = "https://www.sitava.pt/press_page/20/ryanair"  # SITAVA (union that called it), communiqué no. 3 of 11 Dec 2026
 # Argentina: the union that called the strike (ATE, 9 Dec 2026). ATE says 15–31 Dec; its secretary general put the start back to 17 Dec (press, 14 Dec).
 SRC_ATE = "https://ate.org.ar/261208-paro-aeropuertos/"
+# Italy, 1-3 Feb 2027: USB Trasporti (union that called it, 30 Nov 2026) confirms the three days for every transport sector. The air slot
+# (3 Feb, 10:00-14:00) comes from sites that mirror the MIT calendar; not yet seen on MIT or ENAC.
+SRC_USB = "https://www.usb.it/leggi-notizia/diritto-di-sciopero-arrivano-le-prime-contestazioni-ai-lavoratori-usb-trasporti-non-si-ferma-e-rilancia-4-dicembre-sciopero-nazionale-24-ore-12-dicembre-manifestazione-nazionale-a-roma-1253.html"
 SRC_LBA = "https://www.unitetheunion.org/news-events/news/2026/october/leeds-bradford-airport-strikes-suspended-for-talks"
 
 # date_sort, ES when, EN when, ES what, EN what, where, kind(airline|atc|airport|general), status ES, status EN, source[, (guide ES, guide EN)]
@@ -87,6 +90,8 @@ STRIKES = [
      "Nápoles, Bari, Milán-Linate y Padua (Italia)", "atc", "Convocada", "Scheduled", SRC_IT),
     ("2027-01-15", "15 ene 2027, 24 h", "15 Jan 2027, 24 h", "Mantenimiento de los sistemas de control aéreo (Techno Sky, grupo ENAV)", "Air traffic control systems maintenance staff (Techno Sky, ENAV group)",
      "Toda Italia", "atc", "Convocada", "Scheduled", SRC_IT),
+    ("2027-02-03", "3 feb 2027, 10:00–14:00", "3 Feb 2027, 10:00–14:00", "Personal del transporte aéreo (USB), dentro de la huelga de todo el transporte del 1 al 3 de febrero", "Air transport staff (USB), part of the 1–3 February strike across all transport",
+     "Toda Italia", "general", "Convocada: el sindicato confirma los días 1, 2 y 3; el día y las horas del sector aéreo, pendientes de confirmación por ENAC", "Called: the union confirms 1, 2 and 3 Feb; the day and hours for air transport are yet to be confirmed by ENAC", SRC_USB),
 ]
 
 # English for the "where" column (the table above keeps it in Spanish); every place must have a translation (test_mantenimiento.py)
