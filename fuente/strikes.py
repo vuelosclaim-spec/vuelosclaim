@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "21 de diciembre de 2026", "en": "21 December 2026", "iso": "2026-12-21"}
+UPDATED = {"es": "22 de diciembre de 2026", "en": "22 December 2026", "iso": "2026-12-22"}
 # Aer Lingus: the union that called the strike (Fórsa, 16 Dec 2026). It gives both dates and the hours of the 26th; the hours of the 23rd come from the press.
 SRC_FORSA = "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/"
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
@@ -76,7 +76,7 @@ STRIKES = [
      "Francia (vuelos de Air France)", "airline", "Desconvocada: SPAF y SNPL levantaron el preaviso el 12 dic", "Called off: SPAF and SNPL lifted the strike notice on 12 Dec", SRC_SPAF),
     ("2026-12-17", "17–31 dic", "17–31 Dec", "Personal de la autoridad de aviación civil argentina (ANAC), sindicato ATE: guiado de aviones en tierra, bomberos e inspección",
      "Argentine civil aviation authority (ANAC) staff, ATE union: aircraft marshalling, fire crews and inspection",
-     "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)", "airport", "Convocada por el sindicato; el 18 dic publicó una lista de 101 vuelos internos que podrían verse afectados del 22 al 31 dic, sin cancelaciones confirmadas", "Called by the union; on 18 Dec it listed 101 domestic flights that could be affected from 22 to 31 Dec, no cancellations confirmed", SRC_ATE),
+     "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)", "airport", "Suspendida: el Gobierno dictó el 21 dic la conciliación obligatoria por 15 días y ATE la acata; próxima audiencia el 4 ene, según la prensa argentina", "Suspended: on 21 Dec the Government ordered 15 days of compulsory conciliation and ATE is complying; next hearing on 4 Jan, according to the Argentine press", SRC_ATE),
     ("2026-12-19", "19–23 dic", "19–23 Dec", "Tripulantes de cabina de easyJet con base en Portugal (SNPVAC)", "easyJet cabin crew based in Portugal (SNPVAC)",
      "Lisboa, Oporto y Faro (Portugal)", "airline", "Desconvocada por el sindicato el 18 nov; puede convocar nuevas acciones", "Called off by the union on 18 Nov; it may call new action", SRC_DGERT,
      ("/huelga-easyjet-portugal-diciembre/", "/en/easyjet-portugal-strike-december/")),
