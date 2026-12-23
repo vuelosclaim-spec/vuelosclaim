@@ -111,6 +111,10 @@ ROWS = {
         "it": ("15 gen 2027, 24 h", "Controllo del traffico aereo (ENAV), sciopero nazionale (UILT-UIL)", "Proclamato"),
         "de": ("15. Jan. 2027, 24 Std.", "Italienische Flugsicherung (ENAV), landesweiter Streik (UILT-UIL)", "Angekündigt"),
         "pt": ("15 jan 2027, 24 h", "Controlo de tráfego aéreo de Itália (ENAV), greve nacional (UILT-UIL)", "Convocada")},
+    ("2027-02-03", "Air transport staff (USB), part of the 1–3 February strike across all transport"): {
+        "it": ("3 feb 2027, 10:00–14:00", "Personale del trasporto aereo (USB), nell'ambito dello sciopero di tutti i trasporti dall'1 al 3 febbraio", "Proclamato; il calendario ufficiale del MIT conferma il settore aereo il 3 feb dalle 10:00 alle 14:00"),
+        "de": ("3. Feb. 2027, 10:00–14:00", "Personal des Luftverkehrs (USB), im Rahmen des Streiks im gesamten Verkehrssektor vom 1. bis 3. Februar", "Angekündigt; der offizielle Kalender des italienischen Verkehrsministeriums bestätigt den Luftverkehr am 3. Feb., 10:00–14:00"),
+        "pt": ("3 fev 2027, 10:00–14:00", "Pessoal do transporte aéreo (USB), no âmbito da greve de todos os transportes de 1 a 3 de fevereiro", "Convocada; o calendário oficial do Ministério dos Transportes italiano confirma o setor aéreo a 3 fev, das 10:00 às 14:00")},
     ("2027-01-15", "Air traffic control systems maintenance staff (Techno Sky, ENAV group)"): {
         "it": ("15 gen 2027, 24 h", "Personale di manutenzione dei sistemi di controllo del traffico aereo (Techno Sky, gruppo ENAV)", "Proclamato"),
         "de": ("15. Jan. 2027, 24 Std.", "Wartungspersonal der Flugsicherungssysteme (Techno Sky, ENAV-Gruppe)", "Angekündigt"),
