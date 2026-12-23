@@ -115,10 +115,18 @@ ROWS = {
         "it": ("15 gen 2027, 24 h", "Personale di manutenzione dei sistemi di controllo del traffico aereo (Techno Sky, gruppo ENAV)", "Proclamato"),
         "de": ("15. Jan. 2027, 24 Std.", "Wartungspersonal der Flugsicherungssysteme (Techno Sky, ENAV-Gruppe)", "Angekündigt"),
         "pt": ("15 jan 2027, 24 h", "Pessoal de manutenção dos sistemas de controlo de tráfego aéreo (Techno Sky, grupo ENAV)", "Convocada")},
-    ("2027-01-15", "Air traffic control (ENAV) at Naples, Bari, Linate and the Padua control centre (UILT-UIL)"): {
-        "it": ("15 gen 2027, 24 h (Padova: 13:00–17:00)", "Controllo del traffico aereo (ENAV) a Napoli, Bari, Linate e centro di controllo di Padova (UILT-UIL)", "Proclamato"),
-        "de": ("15. Jan. 2027, 24 Std. (Padua: 13:00–17:00)", "Flugsicherung (ENAV) in Neapel, Bari, Linate und im Kontrollzentrum Padua (UILT-UIL)", "Angekündigt"),
-        "pt": ("15 jan 2027, 24 h (Pádua: 13:00–17:00)", "Controlo de tráfego aéreo (ENAV) em Nápoles, Bari, Linate e no centro de controlo de Pádua (UILT-UIL)", "Convocada")},
+    ("2027-01-15", "Air traffic control (ENAV) at Naples, Bari, Linate and the Padua and Rome control centres (UILT-UIL)"): {
+        "it": ("15 gen 2027, 24 h (Padova e Roma: 13:00–17:00)", "Controllo del traffico aereo (ENAV) a Napoli, Bari, Linate e centri di controllo di Padova e Roma (UILT-UIL)", "Proclamato"),
+        "de": ("15. Jan. 2027, 24 Std. (Padua und Rom: 13:00–17:00)", "Flugsicherung (ENAV) in Neapel, Bari, Linate und in den Kontrollzentren Padua und Rom (UILT-UIL)", "Angekündigt"),
+        "pt": ("15 jan 2027, 24 h (Pádua e Roma: 13:00–17:00)", "Controlo de tráfego aéreo (ENAV) em Nápoles, Bari, Linate e nos centros de controlo de Pádua e Roma (UILT-UIL)", "Convocada")},
+    ("2027-01-15", "Airport security staff (Securpol), UILTUCS-UIL union"): {
+        "it": ("15 gen 2027, intera giornata", "Personale di vigilanza e sicurezza dell'aeroporto (Securpol), sindacato UILTUCS-UIL", "Proclamato"),
+        "de": ("15. Jan. 2027, ganztägig", "Sicherheitspersonal des Flughafens (Securpol), Gewerkschaft UILTUCS-UIL", "Angekündigt"),
+        "pt": ("15 jan 2027, todo o dia", "Pessoal de segurança do aeroporto (Securpol), sindicato UILTUCS-UIL", "Convocada")},
+    ("2027-02-19", "Airport security staff (Securpol), UILTUCS-UIL union, second day"): {
+        "it": ("19 feb 2027, 00:01–23:39", "Personale di vigilanza e sicurezza dell'aeroporto (Securpol), sindacato UILTUCS-UIL, seconda giornata", "Proclamato il 22 dic"),
+        "de": ("19. Feb. 2027, 00:01–23:39", "Sicherheitspersonal des Flughafens (Securpol), Gewerkschaft UILTUCS-UIL, zweiter Streiktag", "Am 22. Dez. angekündigt"),
+        "pt": ("19 fev 2027, 00:01–23:39", "Pessoal de segurança do aeroporto (Securpol), sindicato UILTUCS-UIL, segundo dia", "Convocada a 22 dez")},
 }
 
 WHERE = {
@@ -127,7 +135,7 @@ WHERE = {
                "Jerez, A Coruña, Siviglia, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Spagna)",
            "Irlanda (vuelos de Aer Lingus)": "Irlanda (voli Aer Lingus)", "Leeds Bradford (Reino Unido)": "Leeds Bradford (Regno Unito)", "Bari (Italia)": "Bari", "Toda Italia": "Tutta Italia",
            "Milán-Malpensa (Italia)": "Milano Malpensa", "Venecia (Italia)": "Venezia", "Pisa y Florencia (Italia)": "Pisa e Firenze",
-           "Roma-Fiumicino (Italia)": "Roma Fiumicino", "Bolonia (Italia)": "Bologna", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Napoli, Bari, Milano Linate e Padova",
+           "Roma-Fiumicino (Italia)": "Roma Fiumicino", "Bolonia (Italia)": "Bologna", "Nápoles, Bari, Milán-Linate, Padua y Roma (Italia)": "Napoli, Bari, Milano Linate, Padova e Roma", "Palermo (Italia)": "Palermo",
            "Lisboa, Oporto y Faro (Portugal)": "Lisbona, Porto e Faro (Portogallo)",
            "Azores (Portugal)": "Azzorre (Portogallo)", "Portugal (bases de Ryanair)": "Portogallo (basi Ryanair)", "Portugal (bases de easyJet)": "Portogallo (basi easyJet)", "Toda Grecia": "Tutta la Grecia", "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentina (24 aeroporti, inclusi Ezeiza e Aeroparque)", "Francia (vuelos de Air France)": "Francia (voli Air France)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Tutta la Spagna: possibile impatto a terra e sui trasporti per l'aeroporto"},
@@ -136,7 +144,7 @@ WHERE = {
                "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Spanien)",
            "Irlanda (vuelos de Aer Lingus)": "Irland (Aer-Lingus-Flüge)", "Leeds Bradford (Reino Unido)": "Leeds Bradford (Vereinigtes Königreich)", "Bari (Italia)": "Bari (Italien)", "Toda Italia": "Ganz Italien",
            "Milán-Malpensa (Italia)": "Mailand-Malpensa (Italien)", "Venecia (Italia)": "Venedig (Italien)", "Pisa y Florencia (Italia)": "Pisa und Florenz (Italien)",
-           "Roma-Fiumicino (Italia)": "Rom-Fiumicino (Italien)", "Bolonia (Italia)": "Bologna (Italien)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Neapel, Bari, Mailand-Linate und Padua (Italien)",
+           "Roma-Fiumicino (Italia)": "Rom-Fiumicino (Italien)", "Bolonia (Italia)": "Bologna (Italien)", "Nápoles, Bari, Milán-Linate, Padua y Roma (Italia)": "Neapel, Bari, Mailand-Linate, Padua und Rom (Italien)", "Palermo (Italia)": "Palermo (Italien)",
            "Lisboa, Oporto y Faro (Portugal)": "Lissabon, Porto und Faro (Portugal)",
            "Azores (Portugal)": "Azoren (Portugal)", "Portugal (bases de Ryanair)": "Portugal (Ryanair-Basen)", "Portugal (bases de easyJet)": "Portugal (easyJet-Basen)", "Toda Grecia": "Ganz Griechenland", "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentinien (24 Flughäfen, darunter Ezeiza und Aeroparque)", "Francia (vuelos de Air France)": "Frankreich (Air-France-Flüge)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Ganz Spanien: mögliche Auswirkungen am Boden und auf die Anreise zum Flughafen"},
@@ -145,7 +153,7 @@ WHERE = {
                "Jerez, Corunha, Sevilha, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos (Espanha)",
            "Irlanda (vuelos de Aer Lingus)": "Irlanda (voos da Aer Lingus)", "Leeds Bradford (Reino Unido)": "Leeds Bradford (Reino Unido)", "Bari (Italia)": "Bari (Itália)", "Toda Italia": "Toda a Itália",
            "Milán-Malpensa (Italia)": "Milão-Malpensa (Itália)", "Venecia (Italia)": "Veneza (Itália)", "Pisa y Florencia (Italia)": "Pisa e Florença (Itália)",
-           "Roma-Fiumicino (Italia)": "Roma-Fiumicino (Itália)", "Bolonia (Italia)": "Bolonha (Itália)", "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Nápoles, Bari, Milão-Linate e Pádua (Itália)",
+           "Roma-Fiumicino (Italia)": "Roma-Fiumicino (Itália)", "Bolonia (Italia)": "Bolonha (Itália)", "Nápoles, Bari, Milán-Linate, Padua y Roma (Italia)": "Nápoles, Bari, Milão-Linate, Pádua e Roma (Itália)", "Palermo (Italia)": "Palermo (Itália)",
            "Lisboa, Oporto y Faro (Portugal)": "Lisboa, Porto e Faro",
            "Azores (Portugal)": "Açores", "Portugal (bases de Ryanair)": "Portugal (bases da Ryanair)", "Portugal (bases de easyJet)": "Portugal (bases da easyJet)", "Toda Grecia": "Toda a Grécia", "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentina (24 aeroportos, incluindo Ezeiza e Aeroparque)", "Francia (vuelos de Air France)": "França (voos da Air France)",
            "Toda España: posible impacto en tierra y en el transporte al aeropuerto": "Toda a Espanha: possível impacto em terra e no transporte para o aeroporto"},

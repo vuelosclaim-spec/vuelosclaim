@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "22 de diciembre de 2026", "en": "22 December 2026", "iso": "2026-12-22"}
+UPDATED = {"es": "23 de diciembre de 2026", "en": "23 December 2026", "iso": "2026-12-23"}
 # Aer Lingus: the union that called the strike (Fórsa, 16 Dec 2026). It gives both dates and the hours of the 26th; the hours of the 23rd come from the press.
 SRC_FORSA = "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/"
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
@@ -94,9 +94,16 @@ STRIKES = [
      ("/huelga-easyjet-portugal-diciembre/", "/en/easyjet-portugal-strike-december/")),
     ("2027-01-15", "15 ene 2027, 24 h", "15 Jan 2027, 24 h", "Control aéreo de Italia (ENAV), huelga nacional (UILT-UIL)", "Italian air traffic control (ENAV), national strike (UILT-UIL)",
      "Toda Italia", "atc", "Convocada", "Scheduled", SRC_IT),
-    ("2027-01-15", "15 ene 2027, 24 h (Padua: 13:00–17:00)", "15 Jan 2027, 24 h (Padua: 13:00–17:00)", "Control aéreo (ENAV) en Nápoles, Bari, Linate y el centro de control de Padua (UILT-UIL)",
-     "Air traffic control (ENAV) at Naples, Bari, Linate and the Padua control centre (UILT-UIL)",
-     "Nápoles, Bari, Milán-Linate y Padua (Italia)", "atc", "Convocada", "Scheduled", SRC_IT),
+    ("2027-01-15", "15 ene 2027, 24 h (Padua y Roma: 13:00–17:00)", "15 Jan 2027, 24 h (Padua and Rome: 13:00–17:00)", "Control aéreo (ENAV) en Nápoles, Bari, Linate y los centros de control de Padua y Roma (UILT-UIL)",
+     "Air traffic control (ENAV) at Naples, Bari, Linate and the Padua and Rome control centres (UILT-UIL)",
+     "Nápoles, Bari, Milán-Linate, Padua y Roma (Italia)", "atc", "Convocada", "Scheduled", SRC_IT),
+    # Palermo airport security (Securpol, OSR UILTUCS-UIL): Italy's MIT strike calendar, proclaimed 9 Dec 2026 (15 Jan) and 22 Dec 2026 (19 Feb).
+    ("2027-01-15", "15 ene 2027, toda la jornada", "15 Jan 2027, all day", "Vigilantes de seguridad del aeropuerto (Securpol), sindicato UILTUCS-UIL",
+     "Airport security staff (Securpol), UILTUCS-UIL union",
+     "Palermo (Italia)", "airport", "Convocada", "Scheduled", SRC_IT),
+    ("2027-02-19", "19 feb 2027, 00:01–23:39", "19 Feb 2027, 00:01–23:39", "Vigilantes de seguridad del aeropuerto (Securpol), sindicato UILTUCS-UIL, segunda jornada",
+     "Airport security staff (Securpol), UILTUCS-UIL union, second day",
+     "Palermo (Italia)", "airport", "Convocada el 22 dic", "Called on 22 Dec", SRC_IT),
     ("2027-01-15", "15 ene 2027, 24 h", "15 Jan 2027, 24 h", "Mantenimiento de los sistemas de control aéreo (Techno Sky, grupo ENAV)", "Air traffic control systems maintenance staff (Techno Sky, ENAV group)",
      "Toda Italia", "atc", "Convocada", "Scheduled", SRC_IT),
 ]
@@ -110,7 +117,8 @@ WHERE_EN = {
     "Leeds Bradford (Reino Unido)": "Leeds Bradford (UK)", "Bari (Italia)": "Bari (Italy)", "Toda Italia": "All of Italy",
     "Milán-Malpensa (Italia)": "Milan Malpensa (Italy)", "Venecia (Italia)": "Venice (Italy)", "Pisa y Florencia (Italia)": "Pisa and Florence (Italy)",
     "Roma-Fiumicino (Italia)": "Rome Fiumicino (Italy)", "Bolonia (Italia)": "Bologna (Italy)",
-    "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Naples, Bari, Milan Linate and Padua (Italy)",
+    "Nápoles, Bari, Milán-Linate, Padua y Roma (Italia)": "Naples, Bari, Milan Linate, Padua and Rome (Italy)",
+    "Palermo (Italia)": "Palermo (Italy)",
     "Lisboa, Oporto y Faro (Portugal)": "Lisbon, Porto and Faro (Portugal)",
     "Azores (Portugal)": "Azores (Portugal)",
     "Portugal (bases de Ryanair)": "Portugal (Ryanair bases)",
