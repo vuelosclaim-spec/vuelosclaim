@@ -66,7 +66,7 @@ STRIKES = [
      "Toda Italia", "general", "Convocada; ENAC confirma 24 h en el transporte aéreo; garantizados los vuelos con salida de 7:00 a 10:00 y de 18:00 a 21:00 y los intercontinentales de llegada", "Called; ENAC confirms 24 h for air transport; flights departing 07:00–10:00 and 18:00–21:00 and incoming long-haul flights are guaranteed", "https://www.enac.gov.it/app/uploads/2026/11/Comunicazione-Sciopero-generale-del-4-dicembre-2026-24-ore-Handling.pdf"),
     ("2026-12-04", "4 dic – 7 ene 2027", "4 Dec – 7 Jan 2027", "Vigilantes de los filtros de seguridad (I-SEC, lote 4), huelga convocada por el comité con CSIF",
      "Security screening staff (I-SEC, lot 4), strike called by the works committee with CSIF",
-     "Barcelona-El Prat", "airport", "En curso; servicios mínimos del 90 %, según el sindicato CSIF", "Under way; minimum services of 90%, according to the CSIF union", SRC_CSIF_BCN2),
+     "Barcelona-El Prat", "airport", "Suspendida desde el 23 dic tras un acuerdo entre I-SEC y el comité (22 dic); será definitiva si la empresa cumple sus compromisos antes del 30 dic, según la prensa", "Suspended from 23 Dec after an agreement between I-SEC and the works committee (22 Dec); it becomes final if the company meets its commitments by 30 Dec, according to the press", SRC_CSIF_BCN2),
     ("2026-12-14", "14 dic, 24 h", "14 Dec, 24 h", "Handling de Aviation Services (FAST-CONFSAL)", "Aviation Services ground handling (FAST-CONFSAL)",
      "Roma-Fiumicino (Italia)", "airport", "Convocada", "Scheduled", SRC_IT),
     ("2026-12-15", "15 dic, 24 h", "15 Dec, 24 h", "Control aéreo (ENAV) en Bolonia (UILT-UIL)", "Air traffic control (ENAV) at Bologna (UILT-UIL)",
