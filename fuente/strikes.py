@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "18 de diciembre de 2026", "en": "18 December 2026", "iso": "2026-12-18"}
+UPDATED = {"es": "23 de diciembre de 2026", "en": "23 December 2026", "iso": "2026-12-23"}
 # Aer Lingus: the union that called the strike (Fórsa, 16 Dec 2026). It gives both dates and the hours of the 26th; the hours of the 23rd come from the press.
 SRC_FORSA = "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/"
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
@@ -15,14 +15,23 @@ SRC_IT = "https://www.mit.gov.it/come-fare-per/trasporti/calendario-scioperi-tra
 SRC_GEN = "https://huelga.ccoo.es/"
 # December: Portugal's labour ministry (DGERT) minimum-services order for the easyJet cabin crew strike.
 SRC_DGERT = "https://www.dgert.gov.pt/despacho-sm-n-o-51-25-09-easyjet_snpvac-greve-de-3-a-6-de-outubro-e-de-19-a-23-dezembro"
+# easyJet cabin crew, 30 Dec 2026 - 3 Jan 2027: government order no. 81 of 21 Dec 2026 (confirms the dates and sets minimum services; flight detail is in its PDF).
+SRC_DGERT81 = "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
 SRC_SATA = "https://www.azoresairlines.pt/en/handling_strike_contingency-plan"
 # El Prat security filters (I-SEC): notice of the strike by the union that called it (CSIF, 3 Dec 2026).
 SRC_CSIF_BCN = "https://www.csif.es/es/articulo/cataluna/general/101283"
+# CSIF, 9 Dec 2026: gives the 90% minimum services.
+SRC_CSIF_BCN2 = "https://www.csif.es/es/articulo/cataluna/general/101444"
+# Barajas baggage system: Transport Ministry order signed 4 Dec 2026, in force 11 Dec 2026 - 31 Jan 2027. New hours from 11 Dec; 50% minimum services.
+SRC_OUTSMART = "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_vi.pdf"
 SRC_SNPNC = "https://snpnc.org/ics-nos-specificites-enfin-reconnues-nous-levons-le-preavis/"
 SRC_SPAF = "https://syndicatspaf.com/wp-content/uploads/2026/12/Preavis-de-greve-du-SPAF-%E2%80%93-Defendons-nos-indemnites-de-fin-de-carriere-Mobilisation-du-17-au-26-decembre-2026_compressed.pdf"
 SRC_SITAVA = "https://www.sitava.pt/press_page/20/ryanair"  # SITAVA (union that called it), communiqué no. 3 of 11 Dec 2026
 # Argentina: the union that called the strike (ATE, 9 Dec 2026). ATE says 15–31 Dec; its secretary general put the start back to 17 Dec (press, 14 Dec).
 SRC_ATE = "https://ate.org.ar/261208-paro-aeropuertos/"
+# Italy, 1-3 Feb 2027: USB Trasporti (union that called it, 30 Nov 2026) confirms the three days for every transport sector. The air slot
+# (3 Feb, 10:00-14:00) is on Italy's MIT calendar (scioperi.mit.gov.it, USB Lavoro Privato, proclaimed 22 Nov 2026; checked 23 Dec 2026).
+SRC_USB = "https://www.usb.it/leggi-notizia/diritto-di-sciopero-arrivano-le-prime-contestazioni-ai-lavoratori-usb-trasporti-non-si-ferma-e-rilancia-4-dicembre-sciopero-nazionale-24-ore-12-dicembre-manifestazione-nazionale-a-roma-1253.html"
 SRC_LBA = "https://www.unitetheunion.org/news-events/news/2026/october/leeds-bradford-airport-strikes-suspended-for-talks"
 
 # date_sort, ES when, EN when, ES what, EN what, where, kind(airline|atc|airport|general), status ES, status EN, source[, (guide ES, guide EN)]
@@ -31,8 +40,8 @@ STRIKES = [
      "Jerez, A Coruña, Sevilla, Vigo, Fuerteventura, Lanzarote, La Palma, Madrid-Cuatro Vientos", "atc", "Con servicios mínimos (prorrogados hasta el 31 ene 2027)", "Minimum services set (extended to 31 Jan 2027)", SRC_MIN),
     ("2026-10-01", "Hasta el 30 nov", "Until 30 Nov", "Handling de Groundforce en El Prat (CGT), indefinida", "Groundforce ground handling at El Prat (CGT), open-ended",
      "Barcelona-El Prat", "airport", "Con servicios mínimos hasta el 30 nov; sin prórroga publicada", "Minimum services until 30 Nov; no extension published", SRC_MIN),
-    ("2026-10-01", "Hasta el 31 ene 2027 (lun, jue, vie, sáb, dom)", "Until 31 Jan 2027 (Mon, Thu, Fri, Sat, Sun)", "Sistema de equipajes de Barajas (Outsmart), paros de 05:00–07:00 y 13:00–15:00",
-     "Barajas baggage system (Outsmart), stoppages 05:00–07:00 and 13:00–15:00", "Madrid-Barajas", "airport", "Con servicios mínimos (prorrogados hasta el 31 ene 2027)", "Minimum services set (extended to 31 Jan 2027)", SRC_MIN),
+    ("2026-10-01", "Hasta el 31 ene 2027 (lun, jue, vie, sáb, dom)", "Until 31 Jan 2027 (Mon, Thu, Fri, Sat, Sun)", "Sistema de equipajes de Barajas (Outsmart), paros de 06:00–07:00, 14:00–15:00 y 22:00–23:00",
+     "Barajas baggage system (Outsmart), stoppages 06:00–07:00, 14:00–15:00 and 22:00–23:00", "Madrid-Barajas", "airport", "Horario nuevo desde el 11 dic; servicios mínimos del 50 % de la plantilla de mantenimiento hasta el 31 ene 2027", "New hours since 11 Dec; minimum services of 50% of maintenance staff until 31 Jan 2027", SRC_OUTSMART),
     ("2026-11-25", "Desde el 25 nov (23:00)", "From 25 Nov (23:00)", "Limpieza de las terminales T1, T2 y T3 (Serveo), comité de empresa",
      "Cleaning staff at terminals T1, T2 and T3 (Serveo), works council", "Madrid-Barajas", "airport", "Desconvocada el 26 nov tras un preacuerdo con Serveo, según el sindicato USO", "Called off on 26 Nov after a preliminary deal with Serveo, according to the USO union", SRC_MIN),
     ("2026-11-17", "17–20 nov, toda la jornada", "17–20 Nov, all day", "Limpieza del aeropuerto (huelga del sector de limpieza de Bizkaia, ELA)", "Airport cleaning staff (Bizkaia cleaning sector strike, ELA union)",
@@ -57,7 +66,7 @@ STRIKES = [
      "Toda Italia", "general", "Convocada; ENAC confirma 24 h en el transporte aéreo; garantizados los vuelos con salida de 7:00 a 10:00 y de 18:00 a 21:00 y los intercontinentales de llegada", "Called; ENAC confirms 24 h for air transport; flights departing 07:00–10:00 and 18:00–21:00 and incoming long-haul flights are guaranteed", "https://www.enac.gov.it/app/uploads/2026/11/Comunicazione-Sciopero-generale-del-4-dicembre-2026-24-ore-Handling.pdf"),
     ("2026-12-04", "4 dic – 7 ene 2027", "4 Dec – 7 Jan 2027", "Vigilantes de los filtros de seguridad (I-SEC, lote 4), huelga convocada por el comité con CSIF",
      "Security screening staff (I-SEC, lot 4), strike called by the works committee with CSIF",
-     "Barcelona-El Prat", "airport", "Convocada; servicios mínimos aún sin publicar en fuente oficial", "Called; minimum services not yet published by an official source", SRC_CSIF_BCN),
+     "Barcelona-El Prat", "airport", "En curso; servicios mínimos del 90 %, según el sindicato CSIF", "Under way; minimum services of 90%, according to the CSIF union", SRC_CSIF_BCN2),
     ("2026-12-14", "14 dic, 24 h", "14 Dec, 24 h", "Handling de Aviation Services (FAST-CONFSAL)", "Aviation Services ground handling (FAST-CONFSAL)",
      "Roma-Fiumicino (Italia)", "airport", "Convocada", "Scheduled", SRC_IT),
     ("2026-12-15", "15 dic, 24 h", "15 Dec, 24 h", "Control aéreo (ENAV) en Bolonia (UILT-UIL)", "Air traffic control (ENAV) at Bologna (UILT-UIL)",
@@ -70,23 +79,38 @@ STRIKES = [
      "Francia (vuelos de Air France)", "airline", "Desconvocada: SPAF y SNPL levantaron el preaviso el 12 dic", "Called off: SPAF and SNPL lifted the strike notice on 12 Dec", SRC_SPAF),
     ("2026-12-17", "17–31 dic", "17–31 Dec", "Personal de la autoridad de aviación civil argentina (ANAC), sindicato ATE: guiado de aviones en tierra, bomberos e inspección",
      "Argentine civil aviation authority (ANAC) staff, ATE union: aircraft marshalling, fire crews and inspection",
-     "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)", "airport", "Convocada por el sindicato; el 18 dic publicó una lista de 101 vuelos internos que podrían verse afectados del 22 al 31 dic, sin cancelaciones confirmadas", "Called by the union; on 18 Dec it listed 101 domestic flights that could be affected from 22 to 31 Dec, no cancellations confirmed", SRC_ATE),
+     "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)", "airport", "Suspendida: el Gobierno dictó el 21 dic la conciliación obligatoria por 15 días y ATE la acata; próxima audiencia el 4 ene, según la prensa argentina", "Suspended: on 21 Dec the Government ordered 15 days of compulsory conciliation and ATE is complying; next hearing on 4 Jan, according to the Argentine press", SRC_ATE),
     ("2026-12-19", "19–23 dic", "19–23 Dec", "Tripulantes de cabina de easyJet con base en Portugal (SNPVAC)", "easyJet cabin crew based in Portugal (SNPVAC)",
      "Lisboa, Oporto y Faro (Portugal)", "airline", "Desconvocada por el sindicato el 18 nov; puede convocar nuevas acciones", "Called off by the union on 18 Nov; it may call new action", SRC_DGERT,
      ("/huelga-easyjet-portugal-diciembre/", "/en/easyjet-portugal-strike-december/")),
     ("2026-12-23", "23 dic, 5:00–17:00 (hora de Irlanda)", "23 Dec, 05:00–17:00 (Irish time)", "Tripulantes de cabina y personal de oficinas de Aer Lingus (Fórsa), 12 horas; trabajo a reglamento desde ese día", "Aer Lingus cabin crew and office staff (Fórsa), 12 hours; work-to-rule from this day",
      "Irlanda (vuelos de Aer Lingus)", "airline", "Desconvocada: Fórsa la retiró el 18 dic tras un acuerdo en la WRC, según la prensa irlandesa", "Called off: Fórsa withdrew it on 18 Dec after an agreement at the WRC, according to the Irish press", SRC_FORSA),
+    # Overtime strike: same SITAVA communiqué as the 27–28 Dec row; its dates come from the Lusa news agency report on it (Observador, 11 Dec 2026).
+    ("2026-12-25", "25 dic – 31 ene 2027, solo horas extra", "25 Dec – 31 Jan 2027, overtime only", "Horas extra del personal de tierra (handling) de Ryanair y Groundlink en Portugal (SITAVA)", "Overtime by Ryanair and Groundlink ground handling staff in Portugal (SITAVA)",
+     "Portugal (bases de Ryanair)", "airport", "Convocada por el sindicato el 11 dic, según la agencia Lusa; servicios mínimos aún no publicados", "Called by the union on 11 Dec, according to the Lusa news agency; minimum services not yet published", SRC_SITAVA),
     ("2026-12-26", "26 dic, 5:00–19:00 (hora de Irlanda)", "26 Dec, 05:00–19:00 (Irish time)", "Tripulantes de cabina y personal de oficinas de Aer Lingus (Fórsa), 14 horas", "Aer Lingus cabin crew and office staff (Fórsa), 14 hours",
      "Irlanda (vuelos de Aer Lingus)", "airline", "Desconvocada: Fórsa la retiró el 18 dic tras un acuerdo en la WRC, según la prensa irlandesa", "Called off: Fórsa withdrew it on 18 Dec after an agreement at the WRC, according to the Irish press", SRC_FORSA),
     ("2026-12-27", "27–28 dic, 48 h", "27–28 Dec, 48 h", "Personal de tierra (handling) de Ryanair y Groundlink en Portugal (SITAVA)", "Ryanair and Groundlink ground handling staff in Portugal (SITAVA)",
      "Portugal (bases de Ryanair)", "airport", "Convocada por el sindicato el 11 dic; servicios mínimos aún no publicados", "Called by the union on 11 Dec; minimum services not yet published", SRC_SITAVA),
+    ("2026-12-30", "30 dic – 3 ene 2027", "30 Dec – 3 Jan 2027", "Tripulantes de cabina de easyJet en Portugal (SNPVAC), cinco días", "easyJet cabin crew in Portugal (SNPVAC), five days",
+     "Portugal (bases de easyJet)", "airline", "Convocada; el Gobierno portugués fijó servicios mínimos el 21 dic; sin lista de vuelos cancelados", "Called; the Portuguese government set minimum services on 21 Dec; no list of cancelled flights", SRC_DGERT81,
+     ("/huelga-easyjet-portugal-diciembre/", "/en/easyjet-portugal-strike-december/")),
     ("2027-01-15", "15 ene 2027, 24 h", "15 Jan 2027, 24 h", "Control aéreo de Italia (ENAV), huelga nacional (UILT-UIL)", "Italian air traffic control (ENAV), national strike (UILT-UIL)",
      "Toda Italia", "atc", "Convocada", "Scheduled", SRC_IT),
-    ("2027-01-15", "15 ene 2027, 24 h (Padua: 13:00–17:00)", "15 Jan 2027, 24 h (Padua: 13:00–17:00)", "Control aéreo (ENAV) en Nápoles, Bari, Linate y el centro de control de Padua (UILT-UIL)",
-     "Air traffic control (ENAV) at Naples, Bari, Linate and the Padua control centre (UILT-UIL)",
-     "Nápoles, Bari, Milán-Linate y Padua (Italia)", "atc", "Convocada", "Scheduled", SRC_IT),
+    ("2027-01-15", "15 ene 2027, 24 h (Padua y Roma: 13:00–17:00)", "15 Jan 2027, 24 h (Padua and Rome: 13:00–17:00)", "Control aéreo (ENAV) en Nápoles, Bari, Linate y los centros de control de Padua y Roma (UILT-UIL)",
+     "Air traffic control (ENAV) at Naples, Bari, Linate and the Padua and Rome control centres (UILT-UIL)",
+     "Nápoles, Bari, Milán-Linate, Padua y Roma (Italia)", "atc", "Convocada", "Scheduled", SRC_IT),
+    # Palermo airport security (Securpol, OSR UILTUCS-UIL): Italy's MIT strike calendar, proclaimed 9 Dec 2026 (15 Jan) and 22 Dec 2026 (19 Feb).
+    ("2027-01-15", "15 ene 2027, toda la jornada", "15 Jan 2027, all day", "Vigilantes de seguridad del aeropuerto (Securpol), sindicato UILTUCS-UIL",
+     "Airport security staff (Securpol), UILTUCS-UIL union",
+     "Palermo (Italia)", "airport", "Convocada", "Scheduled", SRC_IT),
+    ("2027-02-19", "19 feb 2027, 00:01–23:39", "19 Feb 2027, 00:01–23:39", "Vigilantes de seguridad del aeropuerto (Securpol), sindicato UILTUCS-UIL, segunda jornada",
+     "Airport security staff (Securpol), UILTUCS-UIL union, second day",
+     "Palermo (Italia)", "airport", "Convocada el 22 dic", "Called on 22 Dec", SRC_IT),
     ("2027-01-15", "15 ene 2027, 24 h", "15 Jan 2027, 24 h", "Mantenimiento de los sistemas de control aéreo (Techno Sky, grupo ENAV)", "Air traffic control systems maintenance staff (Techno Sky, ENAV group)",
      "Toda Italia", "atc", "Convocada", "Scheduled", SRC_IT),
+    ("2027-02-03", "3 feb 2027, 10:00–14:00", "3 Feb 2027, 10:00–14:00", "Personal del transporte aéreo (USB), dentro de la huelga de todo el transporte del 1 al 3 de febrero", "Air transport staff (USB), part of the 1–3 February strike across all transport",
+     "Toda Italia", "general", "Convocada; el calendario oficial del Ministerio de Transportes italiano confirma el sector aéreo el 3 feb de 10:00 a 14:00", "Called; Italy's official Transport Ministry calendar confirms air transport on 3 Feb, 10:00–14:00", SRC_IT),
 ]
 
 # English for the "where" column (the table above keeps it in Spanish); every place must have a translation (test_mantenimiento.py)
@@ -98,10 +122,12 @@ WHERE_EN = {
     "Leeds Bradford (Reino Unido)": "Leeds Bradford (UK)", "Bari (Italia)": "Bari (Italy)", "Toda Italia": "All of Italy",
     "Milán-Malpensa (Italia)": "Milan Malpensa (Italy)", "Venecia (Italia)": "Venice (Italy)", "Pisa y Florencia (Italia)": "Pisa and Florence (Italy)",
     "Roma-Fiumicino (Italia)": "Rome Fiumicino (Italy)", "Bolonia (Italia)": "Bologna (Italy)",
-    "Nápoles, Bari, Milán-Linate y Padua (Italia)": "Naples, Bari, Milan Linate and Padua (Italy)",
+    "Nápoles, Bari, Milán-Linate, Padua y Roma (Italia)": "Naples, Bari, Milan Linate, Padua and Rome (Italy)",
+    "Palermo (Italia)": "Palermo (Italy)",
     "Lisboa, Oporto y Faro (Portugal)": "Lisbon, Porto and Faro (Portugal)",
     "Azores (Portugal)": "Azores (Portugal)",
     "Portugal (bases de Ryanair)": "Portugal (Ryanair bases)",
+    "Portugal (bases de easyJet)": "Portugal (easyJet bases)",
     "Toda Grecia": "All of Greece",
     "Argentina (24 aeropuertos, incluidos Ezeiza y Aeroparque)": "Argentina (24 airports, including Ezeiza and Aeroparque)",
     "Francia (vuelos de Air France)": "France (Air France flights)",
@@ -223,7 +249,7 @@ def build(ctx):
         other = "en" if l == "es" else "es"
         if l == "es":
             title = "Huelgas de vuelos noviembre y diciembre 2026: calendario"
-            desc = "Huelgas de aviones en España, Italia y Portugal (easyJet 19–23 dic, desconvocada): calendario con fuentes oficiales y cuándo te pagan 250–600 €."
+            desc = "Huelgas de aviones en España, Italia y Portugal (easyJet, 30 dic–3 ene): calendario con fuentes oficiales y cuándo te pagan 250–600 €."
             h1 = "Huelgas que afectan a vuelos en España: calendario y tus derechos"
             lead = (f"Actualizado el {UPDATED['es']}. Estas son las huelgas convocadas que pueden afectar a vuelos con salida o llegada en España y a los destinos europeos más habituales. "
                     "Si te cancelan el vuelo con menos de 14 días de aviso, lo que decide si cobras 250–600 € es <strong>quién hace la huelga</strong>.")
@@ -234,20 +260,20 @@ def build(ctx):
 <li><strong>Huelga de aeropuerto, handling o huelga general</strong>: <strong>depende</strong> de si la aerolínea podía haber evitado la cancelación. Pídele la causa por escrito.</li>
 <li><strong>Siempre</strong>, sea cual sea la huelga: reembolso completo en 7 días o vuelo alternativo, y comida, bebida y hotel mientras esperas.</li>
 <li><strong>Si te avisan con 14 días o más</strong>, no hay compensación fija por la cancelación. Por ejemplo, para la huelga general del 11 de noviembre, una cancelación avisada el 28 de octubre o antes no daría compensación.</li></ul>
-<p>Guías: <a href="/huelga-general-11-noviembre-vuelos/">huelga general del 11 de noviembre y tu vuelo</a> · <a href="/huelga-easyjet-portugal-diciembre/">huelga de easyJet en Portugal: la del 19 al 23 de diciembre, desconvocada, y la anunciada del 30 de diciembre al 3 de enero</a> · <a href="/huelgas-vuelos-navidad/">huelgas en Navidad</a> · <a href="/huelga-vueling/">¿hay huelga de Vueling?</a> · <a href="/huelga-ryanair/">¿y de Ryanair?</a> · <a href="/huelga-iberia/">¿y de Iberia?</a>.</p>"""
+<p>Guías: <a href="/huelga-general-11-noviembre-vuelos/">huelga general del 11 de noviembre y tu vuelo</a> · <a href="/huelga-easyjet-portugal-diciembre/">huelga de easyJet en Portugal: la del 19 al 23 de diciembre, desconvocada, y la convocada del 30 de diciembre al 3 de enero</a> · <a href="/huelgas-vuelos-navidad/">huelgas en Navidad</a> · <a href="/huelga-vueling/">¿hay huelga de Vueling?</a> · <a href="/huelga-ryanair/">¿y de Ryanair?</a> · <a href="/huelga-iberia/">¿y de Iberia?</a>.</p>"""
             checker = """<h2>¿Tengo derecho a algo? Compruébalo</h2>
 <form id="sk-form" class="sk"><label>Fecha del vuelo <input type="date" id="sk-flight" required></label>
 <label>Fecha en que te avisaron de la cancelación <input type="date" id="sk-notice" required></label>
 <label>¿Quién hacía huelga? <select id="sk-kind"><option value="airline">La plantilla de la aerolínea</option><option value="atc">Control aéreo</option><option value="airport">Aeropuerto o handling</option><option value="general">Huelga general</option></select></label>
 <button class="btn btn-sign" type="submit">Comprobar</button></form><p id="sk-out" class="lead" aria-live="polite"></p>
 <p>¿Retraso en vez de cancelación? <a href="/">Calcula el importe exacto de tu ruta aquí</a>.</p>"""
-            src = f"<p><small>Fuentes: <a href=\"{SRC_MIN}\">Ministerio de Transportes, servicios mínimos</a> · <a href=\"{SRC_IT}\">Ministerio de Infraestructuras y Transportes de Italia, calendario de huelgas</a> · <a href=\"{SRC_GEN}\">CCOO, huelga general del 11 de noviembre</a> · <a href=\"{SRC_LBA}\">Unite, aeropuerto de Leeds Bradford</a> · <a href=\"{SRC_DGERT}\">DGERT (Portugal), servicios mínimos de easyJet</a>. Las convocatorias pueden cambiar o desconvocarse; revisa con tu aerolínea.</small></p>"
+            src = f"<p><small>Fuentes: <a href=\"{SRC_MIN}\">Ministerio de Transportes, servicios mínimos</a> · <a href=\"{SRC_IT}\">Ministerio de Infraestructuras y Transportes de Italia, calendario de huelgas</a> · <a href=\"{SRC_GEN}\">CCOO, huelga general del 11 de noviembre</a> · <a href=\"{SRC_LBA}\">Unite, aeropuerto de Leeds Bradford</a> · <a href=\"{SRC_DGERT81}\">DGERT (Portugal), servicios mínimos de easyJet</a>. Las convocatorias pueden cambiar o desconvocarse; revisa con tu aerolínea.</small></p>"
             faq = [("¿Me devuelven el dinero si cancelan mi vuelo por huelga?", "Sí. Sea cual sea la huelga, puedes elegir el reembolso completo del billete en 7 días o un vuelo alternativo, y la aerolínea debe darte comida y hotel si tienes que esperar."),
                    ("¿Me pagan compensación si la huelga es de controladores?", "Normalmente no: las huelgas de control aéreo se consideran circunstancias extraordinarias. Sí tienes derecho al reembolso o a un vuelo alternativo y a asistencia."),
                    ("¿Y si la huelga es de los pilotos o tripulantes de la aerolínea?", "Entonces normalmente sí: el Tribunal de Justicia de la UE considera que la huelga de la propia plantilla no es extraordinaria, así que te corresponden 250, 400 o 600 € si te avisan con menos de 14 días.")]
         else:
             title = "Spain flight strikes Nov–Dec 2026: dates and your rights"
-            desc = "Flight strikes in Spain, Italy and Portugal (the easyJet 19–23 Dec strike has been called off): calendar with official sources and when you're owed €250–600."
+            desc = "Flight strikes in Spain, Italy and Portugal (easyJet, 30 Dec–3 Jan): calendar with official sources and when you're owed €250–600."
             h1 = "Strikes affecting flights to and from Spain: calendar and your rights"
             lead = (f"Updated {UPDATED['en']}. These are the strikes called that may affect flights to and from Spain and the most common European connections. "
                     "If your flight is cancelled with less than 14 days' notice, what decides whether you get €250–€600 is <strong>who is on strike</strong>.")
@@ -258,14 +284,14 @@ def build(ctx):
 <li><strong>Airport, ground handling or general strike</strong>: <strong>it depends</strong> on whether the airline could have avoided the cancellation. Ask it for the cause in writing.</li>
 <li><strong>Always</strong>, whatever the strike: a full refund within 7 days or a new flight, plus meals, drinks and a hotel while you wait.</li>
 <li><strong>Told 14 days or more in advance</strong>: no fixed compensation for the cancellation. For the 11 November general strike, a cancellation notified on or before 28 October would not carry compensation.</li></ul>
-<p>Guides: <a href="/en/spain-general-strike-11-november-flights/">Spain general strike on 11 November and your flight</a> · <a href="/en/easyjet-portugal-strike-december/">easyJet Portugal cabin crew strikes: 19–23 December, called off, and the one announced for 30 December to 3 January</a> · <a href="/en/christmas-flight-strikes/">Christmas strikes</a> · <a href="/en/vueling-strike/">is there a Vueling strike?</a> · <a href="/en/ryanair-strike/">Ryanair?</a> · <a href="/en/iberia-strike/">Iberia?</a>.</p>"""
+<p>Guides: <a href="/en/spain-general-strike-11-november-flights/">Spain general strike on 11 November and your flight</a> · <a href="/en/easyjet-portugal-strike-december/">easyJet Portugal cabin crew strikes: 19–23 December, called off, and the one called for 30 December to 3 January</a> · <a href="/en/christmas-flight-strikes/">Christmas strikes</a> · <a href="/en/vueling-strike/">is there a Vueling strike?</a> · <a href="/en/ryanair-strike/">Ryanair?</a> · <a href="/en/iberia-strike/">Iberia?</a>.</p>"""
             checker = """<h2>Am I owed anything? Check it</h2>
 <form id="sk-form" class="sk"><label>Flight date <input type="date" id="sk-flight" required></label>
 <label>Date you were told about the cancellation <input type="date" id="sk-notice" required></label>
 <label>Who was on strike? <select id="sk-kind"><option value="airline">The airline's own staff</option><option value="atc">Air traffic control</option><option value="airport">Airport or ground handling</option><option value="general">General strike</option></select></label>
 <button class="btn btn-sign" type="submit">Check</button></form><p id="sk-out" class="lead" aria-live="polite"></p>
 <p>Delayed rather than cancelled? <a href="/en/">Work out the exact amount for your route here</a>.</p>"""
-            src = f"<p><small>Sources: <a href=\"{SRC_MIN}\">Spanish Ministry of Transport, minimum services</a> · <a href=\"{SRC_IT}\">Italian Ministry of Infrastructure and Transport, strike calendar</a> · <a href=\"{SRC_GEN}\">CCOO, 11 November general strike</a> · <a href=\"{SRC_LBA}\">Unite, Leeds Bradford Airport</a> · <a href=\"{SRC_DGERT}\">DGERT (Portugal), easyJet minimum services</a>. Strikes can change or be called off; check with your airline.</small></p>"
+            src = f"<p><small>Sources: <a href=\"{SRC_MIN}\">Spanish Ministry of Transport, minimum services</a> · <a href=\"{SRC_IT}\">Italian Ministry of Infrastructure and Transport, strike calendar</a> · <a href=\"{SRC_GEN}\">CCOO, 11 November general strike</a> · <a href=\"{SRC_LBA}\">Unite, Leeds Bradford Airport</a> · <a href=\"{SRC_DGERT81}\">DGERT (Portugal), easyJet minimum services</a>. Strikes can change or be called off; check with your airline.</small></p>"
             faq = [("Do I get a refund if my flight is cancelled by a strike?", "Yes. Whatever the strike, you can choose a full refund within 7 days or a new flight, and the airline must provide meals and a hotel if you have to wait."),
                    ("Do I get compensation for an air traffic control strike?", "Usually not: ATC strikes count as extraordinary circumstances. You are still owed a refund or rerouting and care while you wait."),
                    ("What if the airline's pilots or cabin crew are on strike?", "Then usually yes: the EU Court of Justice treats an airline's own staff strike as not extraordinary, so you're owed €250, €400 or €600 if told less than 14 days before.")]
@@ -301,7 +327,7 @@ def build_x(ctx):
     upd = {"it": f"{d} {MESI['it'][m - 1]} {y}", "de": f"{d}. {MESI['de'][m - 1]} {y}", "pt": f"{d} de {MESI['pt'][m - 1]} de {y}"}
     for l in ("it", "de", "pt"):
         P = X.PAGE[l]
-        srcs = (SRC_MIN, SRC_IT, SRC_GEN, SRC_LBA, SRC_DGERT)
+        srcs = (SRC_MIN, SRC_IT, SRC_GEN, SRC_LBA, SRC_DGERT81)
         src = f"<p><small>{P['sources']}: " + " · ".join(f'<a href="{u}">{n}</a>' for u, n in zip(srcs, P["src_names"])) + "</small></p>"
         faq_html = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in P["faq"])
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
