@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "24 de diciembre de 2026", "en": "24 December 2026", "iso": "2026-12-24"}
+UPDATED = {"es": "25 de diciembre de 2026", "en": "25 December 2026", "iso": "2026-12-25"}
 # Aer Lingus: the union that called the strike (Fórsa, 16 Dec 2026). It gives both dates and the hours of the 26th; the hours of the 23rd come from the press.
 SRC_FORSA = "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/"
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
@@ -17,6 +17,7 @@ SRC_GEN = "https://huelga.ccoo.es/"
 SRC_DGERT = "https://www.dgert.gov.pt/despacho-sm-n-o-51-25-09-easyjet_snpvac-greve-de-3-a-6-de-outubro-e-de-19-a-23-dezembro"
 # easyJet cabin crew, 30 Dec 2026 - 3 Jan 2027: government order no. 81 of 21 Dec 2026 (confirms the dates and sets minimum services; flight detail is in its PDF).
 SRC_DGERT81 = "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027"
+SRC_DGERT83 = "https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026"
 SRC_SATA = "https://www.azoresairlines.pt/en/handling_strike_contingency-plan"
 # El Prat security filters (I-SEC): notice of the strike by the union that called it (CSIF, 3 Dec 2026).
 SRC_CSIF_BCN = "https://www.csif.es/es/articulo/cataluna/general/101283"
@@ -91,7 +92,7 @@ STRIKES = [
     ("2026-12-26", "26 dic, 5:00–19:00 (hora de Irlanda)", "26 Dec, 05:00–19:00 (Irish time)", "Tripulantes de cabina y personal de oficinas de Aer Lingus (Fórsa), 14 horas", "Aer Lingus cabin crew and office staff (Fórsa), 14 hours",
      "Irlanda (vuelos de Aer Lingus)", "airline", "Desconvocada: Fórsa la retiró el 18 dic tras un acuerdo en la WRC, según la prensa irlandesa", "Called off: Fórsa withdrew it on 18 Dec after an agreement at the WRC, according to the Irish press", SRC_FORSA),
     ("2026-12-27", "27–28 dic, 48 h", "27–28 Dec, 48 h", "Personal de tierra (handling) de Ryanair y Groundlink en Portugal (SITAVA)", "Ryanair and Groundlink ground handling staff in Portugal (SITAVA)",
-     "Portugal (bases de Ryanair)", "airport", "Convocada; el Gobierno portugués fijó servicios mínimos de 86 vuelos (43 rotaciones) en Lisboa, Oporto, Faro y Funchal, según el sindicato (24 dic)", "Called; the Portuguese government set minimum services of 86 flights (43 rotations) at Lisbon, Porto, Faro and Funchal, according to the union (24 Dec)", SRC_SITAVA),
+     "Portugal (bases de Ryanair)", "airport", "Convocada; el Gobierno portugués fijó servicios mínimos el 24 dic (despacho n.º 83 de la DGERT): 86 vuelos (43 rotaciones) en Lisboa, Oporto, Faro y Funchal, según el sindicato", "Called; the Portuguese government set minimum services on 24 Dec (DGERT order no. 83): 86 flights (43 rotations) at Lisbon, Porto, Faro and Funchal, according to the union", SRC_DGERT83),
     ("2026-12-30", "30 dic – 3 ene 2027", "30 Dec – 3 Jan 2027", "Tripulantes de cabina de easyJet en Portugal (SNPVAC), cinco días", "easyJet cabin crew in Portugal (SNPVAC), five days",
      "Portugal (bases de easyJet)", "airline", "Convocada; el Gobierno portugués fijó servicios mínimos el 21 dic; sin lista de vuelos cancelados", "Called; the Portuguese government set minimum services on 21 Dec; no list of cancelled flights", SRC_DGERT81,
      ("/huelga-easyjet-portugal-diciembre/", "/en/easyjet-portugal-strike-december/")),
