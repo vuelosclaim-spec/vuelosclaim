@@ -383,9 +383,9 @@ NAVIDAD2 = [
  {"paths": {"es": "/vuelo-cancelado-conflicto-cierre-espacio-aereo/", "en": "/en/flight-cancelled-conflict-airspace-closure/"},
   "es": {
    "title": "Vuelo cancelado por un conflicto o cierre del espacio aéreo",
-   "desc": "Tu vuelo se cancela por un conflicto armado, ataques o cierre del espacio aéreo, como en el Golfo: reembolso, otro vuelo, asistencia y cuándo hay compensación.",
+   "desc": "Tu vuelo se cancela por un conflicto, ataques o cierre del espacio aéreo, como en Cuba o el Golfo: reembolso, otro vuelo, asistencia y cuándo hay compensación.",
    "h1": "Vuelo cancelado por un conflicto o un cierre del espacio aéreo: qué te corresponde",
-   "lead": "En noviembre de 2026, los ataques en Arabia Saudí y en el Golfo han llevado a varias aerolíneas, también europeas, a suspender rutas a la región durante semanas. Si tu vuelo se cancela por un conflicto armado, por riesgos de seguridad o porque se cierra el espacio aéreo, la aerolínea normalmente no te debe compensación, pero sí el reembolso o un vuelo alternativo y, mientras esperas, asistencia.",
+   "lead": "El 28 de diciembre de 2026, tras el ataque de Estados Unidos en La Habana, la Agencia Europea de Seguridad Aérea (EASA) recomendó a las aerolíneas no volar en el espacio aéreo de Cuba (región de información de vuelo de La Habana) hasta el 4 de enero de 2027, y se han cancelado vuelos entre Europa y Cuba, entre ellos los de Air Europa entre Madrid y La Habana del 28 y el 29 de diciembre, según la prensa. En noviembre de 2026, los ataques en Arabia Saudí y en el Golfo llevaron a varias aerolíneas, también europeas, a suspender rutas a la región durante semanas. Si tu vuelo se cancela por un conflicto armado, por riesgos de seguridad o porque se cierra el espacio aéreo, la aerolínea normalmente no te debe compensación, pero sí el reembolso o un vuelo alternativo y, mientras esperas, asistencia.",
    "body": f"""<h2>Qué te corresponde</h2>
 <ul><li><strong>Reembolso u otro vuelo</strong>: si tu vuelo sale de la UE, o llega a la UE con una aerolínea europea, tienes derecho a elegir entre el reembolso del billete en 7 días o un transporte alternativo hasta tu destino lo antes posible, en condiciones de transporte comparables (arts. 5 y 8 del <a href="{R261["es"]}" rel="noopener">Reglamento (CE) 261/2004</a>). Este derecho no depende de la causa de la cancelación.</li>
 <li><strong>Asistencia</strong>: si te quedas esperando un vuelo alternativo, la aerolínea te debe comida, bebida y, si hace falta, hotel y traslados (art. 9). Tampoco depende de la causa.</li>
@@ -407,14 +407,15 @@ NAVIDAD2 = [
    "faq": [
     ("¿Me devuelven el dinero si cancelan mi vuelo por una guerra o un cierre del espacio aéreo?", "Sí. Si el vuelo está protegido por el Reglamento 261/2004, tienes derecho a elegir entre el reembolso en 7 días o un vuelo alternativo, sea cual sea la causa de la cancelación."),
     ("¿Tengo derecho a compensación?", "Normalmente no: la inestabilidad política y los riesgos de seguridad son circunstancias extraordinarias. Puede corresponderte si la aerolínea cancela por motivos comerciales y te avisa con menos de 14 días."),
+    ("¿Qué pasa si me cancelan un vuelo entre España y Cuba?", "Si sale de España, o sale de Cuba con una aerolínea europea como Air Europa, te protege el Reglamento 261/2004: tienes derecho a elegir entre el reembolso en 7 días o un vuelo alternativo, y a asistencia mientras esperas. La compensación normalmente no te corresponde, porque el cierre por riesgos de seguridad es una circunstancia extraordinaria."),
     ("¿Y si la aerolínea desvía el vuelo y llega tarde?", "Un desvío por un espacio aéreo cerrado también suele ser una circunstancia extraordinaria, así que no da derecho a compensación por retraso, aunque sí a asistencia mientras esperas."),
    ],
   },
   "en": {
    "title": "Flight cancelled due to conflict or airspace closure",
-   "desc": "Your flight is cancelled because of armed conflict, attacks or an airspace closure, as in the Gulf: refund, rerouting, care and when compensation applies.",
+   "desc": "Your flight is cancelled due to conflict, attacks or airspace closure, as in Cuba or the Gulf: refund, rerouting, care and when compensation applies.",
    "h1": "Flight cancelled due to conflict or an airspace closure: what you're owed",
-   "lead": "In November 2026, attacks in Saudi Arabia and the Gulf led several airlines, European ones included, to suspend routes to the region for weeks. If your flight is cancelled because of armed conflict, security risks or a closed airspace, the airline usually doesn't owe you compensation, but it does owe you a refund or an alternative flight and, while you wait, care.",
+   "lead": "On 28 December 2026, after the US strike in Havana, the European Union Aviation Safety Agency (EASA) recommended that airlines not fly in Cuban airspace (the Havana flight information region) until 4 January 2027, and flights between Europe and Cuba have been cancelled, including Air Europa's Madrid–Havana flights on 28 and 29 December, according to press reports. In November 2026, attacks in Saudi Arabia and the Gulf led several airlines, European ones included, to suspend routes to the region for weeks. If your flight is cancelled because of armed conflict, security risks or a closed airspace, the airline usually doesn't owe you compensation, but it does owe you a refund or an alternative flight and, while you wait, care.",
    "body": f"""<h2>What you're owed</h2>
 <ul><li><strong>Refund or another flight</strong>: if your flight departs the EU, or arrives in the EU on a European airline, you can choose between a refund within 7 days or rerouting to your destination as soon as possible, under comparable transport conditions (Arts. 5 and 8 of <a href="{R261["en"]}" rel="noopener">Regulation (EC) 261/2004</a>). This right doesn't depend on why the flight was cancelled.</li>
 <li><strong>Care</strong>: if you're left waiting for an alternative flight, the airline owes you meals, drinks and, if needed, a hotel and transfers (Art. 9). This doesn't depend on the cause either.</li>
@@ -436,6 +437,7 @@ NAVIDAD2 = [
    "faq": [
     ("Will I get my money back if my flight is cancelled because of a war or an airspace closure?", "Yes. If the flight is covered by Regulation 261/2004, you can choose between a refund within 7 days or an alternative flight, whatever the cause of the cancellation."),
     ("Am I owed compensation?", "Usually not: political instability and security risks are extraordinary circumstances. You may be owed it if the airline cancels for commercial reasons and tells you less than 14 days ahead."),
+    ("What happens if my flight between Spain and Cuba is cancelled?", "If it departs from Spain, or departs from Cuba on a European airline such as Air Europa, Regulation 261/2004 covers you: you can choose between a refund within 7 days or an alternative flight, and you're owed care while you wait. Compensation is usually not owed, because a closure due to security risks is an extraordinary circumstance."),
     ("What if the airline diverts the flight and I arrive late?", "A diversion around closed airspace is usually an extraordinary circumstance too, so it doesn't give a right to delay compensation, though you're still owed care while you wait."),
    ],
   },
