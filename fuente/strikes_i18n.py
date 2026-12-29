@@ -104,9 +104,9 @@ ROWS = {
         "de": ("27.–28. Dez., 48 Std.", "Bodenpersonal (Abfertigung) von Ryanair und Groundlink in Portugal (SITAVA)", "Angekündigt; die portugiesische Regierung hat am 24. Dez. Mindestdienste festgelegt (DGERT-Bescheid Nr. 83): laut Gewerkschaft 86 Flüge (43 Umläufe) in Lissabon, Porto, Faro und Funchal"),
         "pt": ("27–28 dez, 48 h", "Pessoal de terra (handling) da Ryanair e da Groundlink em Portugal (SITAVA)", "Convocada; o Governo fixou serviços mínimos a 24 dez (despacho n.º 83 da DGERT): 86 voos (43 rotações) em Lisboa, Porto, Faro e Funchal, segundo o sindicato")},
     ("2026-12-30", "easyJet cabin crew in Portugal (SNPVAC), five days"): {
-        "it": ("30 dic – 3 gen 2027", "Assistenti di volo di easyJet in Portogallo (SNPVAC), cinque giorni", "Proclamato; il governo portoghese ha fissato i servizi minimi il 21 dic; nessun elenco di voli cancellati"),
-        "de": ("30. Dez. – 3. Jan. 2027", "Kabinenpersonal von easyJet in Portugal (SNPVAC), fünf Tage", "Angekündigt; die portugiesische Regierung hat am 21. Dez. Mindestdienste festgelegt; keine Liste gestrichener Flüge"),
-        "pt": ("30 dez – 3 jan 2027", "Tripulantes de cabine da easyJet em Portugal (SNPVAC), cinco dias", "Convocada; o Governo fixou serviços mínimos a 21 dez; sem lista de voos cancelados")},
+        "it": ("30 dic – 3 gen 2027", "Assistenti di volo di easyJet in Portogallo (SNPVAC), cinque giorni", "In corso; servizi minimi fissati il 21 dic; easyJet ha cancellato 280 voli e prevede di operare circa il 61 % dei voli programmati, secondo la compagnia (Lusa, 29 dic)"),
+        "de": ("30. Dez. – 3. Jan. 2027", "Kabinenpersonal von easyJet in Portugal (SNPVAC), fünf Tage", "Läuft; Mindestdienste am 21. Dez. festgelegt; easyJet hat 280 Flüge gestrichen und will rund 61 % der geplanten Flüge durchführen, laut der Airline (Lusa, 29. Dez.)"),
+        "pt": ("30 dez – 3 jan 2027", "Tripulantes de cabine da easyJet em Portugal (SNPVAC), cinco dias", "Em curso; serviços mínimos fixados a 21 dez; a easyJet cancelou 280 voos e prevê operar cerca de 61 % dos voos programados, segundo a companhia (Lusa, 29 dez)")},
     ("2027-01-15", "Italian air traffic control (ENAV), national strike (UILT-UIL)"): {
         "it": ("15 gen 2027, 24 h", "Controllo del traffico aereo (ENAV), sciopero nazionale (UILT-UIL)", "Proclamato"),
         "de": ("15. Jan. 2027, 24 Std.", "Italienische Flugsicherung (ENAV), landesweiter Streik (UILT-UIL)", "Angekündigt"),

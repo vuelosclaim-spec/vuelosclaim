@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "25 de diciembre de 2026", "en": "25 December 2026", "iso": "2026-12-25"}
+UPDATED = {"es": "30 de diciembre de 2026", "en": "30 December 2026", "iso": "2026-12-30"}
 # Aer Lingus: the union that called the strike (Fórsa, 16 Dec 2026). It gives both dates and the hours of the 26th; the hours of the 23rd come from the press.
 SRC_FORSA = "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/"
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
@@ -94,7 +94,7 @@ STRIKES = [
     ("2026-12-27", "27–28 dic, 48 h", "27–28 Dec, 48 h", "Personal de tierra (handling) de Ryanair y Groundlink en Portugal (SITAVA)", "Ryanair and Groundlink ground handling staff in Portugal (SITAVA)",
      "Portugal (bases de Ryanair)", "airport", "Convocada; el Gobierno portugués fijó servicios mínimos el 24 dic (despacho n.º 83 de la DGERT): 86 vuelos (43 rotaciones) en Lisboa, Oporto, Faro y Funchal, según el sindicato", "Called; the Portuguese government set minimum services on 24 Dec (DGERT order no. 83): 86 flights (43 rotations) at Lisbon, Porto, Faro and Funchal, according to the union", SRC_DGERT83),
     ("2026-12-30", "30 dic – 3 ene 2027", "30 Dec – 3 Jan 2027", "Tripulantes de cabina de easyJet en Portugal (SNPVAC), cinco días", "easyJet cabin crew in Portugal (SNPVAC), five days",
-     "Portugal (bases de easyJet)", "airline", "Convocada; el Gobierno portugués fijó servicios mínimos el 21 dic; sin lista de vuelos cancelados", "Called; the Portuguese government set minimum services on 21 Dec; no list of cancelled flights", SRC_DGERT81,
+     "Portugal (bases de easyJet)", "airline", "En curso; servicios mínimos fijados el 21 dic; easyJet ha cancelado 280 vuelos y prevé operar en torno al 61 % de los programados, según la aerolínea (Lusa, 29 dic)", "Under way; minimum services set on 21 Dec; easyJet has cancelled 280 flights and expects to operate about 61% of its schedule, according to the airline (Lusa, 29 Dec)", SRC_DGERT81,
      ("/huelga-easyjet-portugal-diciembre/", "/en/easyjet-portugal-strike-december/")),
     ("2027-01-15", "15 ene 2027, 24 h", "15 Jan 2027, 24 h", "Control aéreo de Italia (ENAV), huelga nacional (UILT-UIL)", "Italian air traffic control (ENAV), national strike (UILT-UIL)",
      "Toda Italia", "atc", "Convocada", "Scheduled", SRC_IT),
