@@ -5,7 +5,7 @@ import json
 import strikes_i18n as X
 from html import escape as e
 
-UPDATED = {"es": "30 de diciembre de 2026", "en": "30 December 2026", "iso": "2026-12-30"}
+UPDATED = {"es": "1 de enero de 2027", "en": "1 January 2027", "iso": "2027-01-01"}
 # Aer Lingus: the union that called the strike (Fórsa, 16 Dec 2026). It gives both dates and the hours of the 26th; the hours of the 23rd come from the press.
 SRC_FORSA = "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/"
 SRC_MIN = "https://www.transportes.gob.es/aviacion-civil/informacion-util-al-pasajero/huelga-servicios-minimos"
@@ -67,7 +67,7 @@ STRIKES = [
      "Toda Italia", "general", "Convocada; ENAC confirma 24 h en el transporte aéreo; garantizados los vuelos con salida de 7:00 a 10:00 y de 18:00 a 21:00 y los intercontinentales de llegada", "Called; ENAC confirms 24 h for air transport; flights departing 07:00–10:00 and 18:00–21:00 and incoming long-haul flights are guaranteed", "https://www.enac.gov.it/app/uploads/2026/11/Comunicazione-Sciopero-generale-del-4-dicembre-2026-24-ore-Handling.pdf"),
     ("2026-12-04", "4 dic – 7 ene 2027", "4 Dec – 7 Jan 2027", "Vigilantes de los filtros de seguridad (I-SEC, lote 4), huelga convocada por el comité con CSIF",
      "Security screening staff (I-SEC, lot 4), strike called by the works committee with CSIF",
-     "Barcelona-El Prat", "airport", "Suspendida desde el 23 dic tras un acuerdo entre I-SEC y el comité (22 dic); será definitiva si la empresa cumple sus compromisos antes del 30 dic, según la prensa", "Suspended from 23 Dec after an agreement between I-SEC and the works committee (22 Dec); it becomes final if the company meets its commitments by 30 Dec, according to the press", SRC_CSIF_BCN2),
+     "Barcelona-El Prat", "airport", "Huelga de nuevo el 1 ene pese al acuerdo del 22 dic; servicios mínimos del 90 %; I-SEC espera desconvocar de forma definitiva los paros del 5, 6 y 7 ene, según EFE (1 ene)", "On strike again on 1 Jan despite the 22 Dec agreement; minimum services of 90%; I-SEC expects the stoppages on 5, 6 and 7 Jan to be called off for good, according to EFE (1 Jan)", SRC_CSIF_BCN2),
     ("2026-12-14", "14 dic, 24 h", "14 Dec, 24 h", "Handling de Aviation Services (FAST-CONFSAL)", "Aviation Services ground handling (FAST-CONFSAL)",
      "Roma-Fiumicino (Italia)", "airport", "Convocada", "Scheduled", SRC_IT),
     ("2026-12-15", "15 dic, 24 h", "15 Dec, 24 h", "Control aéreo (ENAV) en Bolonia (UILT-UIL)", "Air traffic control (ENAV) at Bologna (UILT-UIL)",
